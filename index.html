@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#06080d" />
+  <title>美联储及美元政策</title>
+  <meta name="description" content="A bilingual mobile reader on the Federal Reserve, the dollar, and how U.S. monetary policy is implemented." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23090c12'/><text x='32' y='40' text-anchor='middle' font-size='26' fill='%23f59e0b' font-family='Georgia,serif'>$</text></svg>" />
+  <link rel="stylesheet" href="styles.css?v=20261230" />
+</head>
+<body>
+  <div class="reading-progress-track" aria-hidden="true">
+    <div class="reading-progress-bar" id="progressBar"></div>
+  </div>
+
+  <div class="app-shell">
+    <header class="top-nav">
+      <div class="brand-box">
+        <div class="brand-badge" id="brandBadge">FED · USD POLICY</div>
+        <div class="brand-title" id="brandTitle">美联储及美元政策</div>
+      </div>
+      <button class="lang-btn" id="langBtn" type="button">EN</button>
+    </header>
+
+    <section class="hero-section" id="overview">
+      <div class="hero-image-wrap">
+        <img class="hero-img" id="heroImg" src="images/hero-eccles.jpg" alt="" />
+        <div class="img-fallback-box" id="heroFallback">
+          <div class="fallback-tag" id="heroFallbackTag">ECCLES BUILDING</div>
+        </div>
+        <div class="hero-overlay">
+          <div class="hero-kicker" id="heroKicker"></div>
+          <h1 class="hero-heading" id="heroHeading"></h1>
+          <p class="hero-sub" id="heroSub"></p>
+        </div>
+      </div>
+      <div class="macro-grid" id="macroGrid"></div>
+      <p class="snapshot-note" id="snapshotNote"></p>
+    </section>
+
+    <nav class="chapter-pills-wrap" aria-label="Chapters">
+      <div class="chapter-pills" id="chapterPills"></div>
+    </nav>
+
+    <section class="panel-box" id="simulator">
+      <div class="panel-header">
+        <div>
+          <span class="panel-tag" id="simTag"></span>
+          <h2 class="panel-title" id="simTitle"></h2>
+        </div>
+        <div class="score-badge" id="simScore"></div>
+      </div>
+      <p class="panel-desc" id="simDesc"></p>
+
+      <div class="slider-group">
+        <div class="slider-label-row">
+          <span id="sliderRateLabel"></span>
+          <strong id="sliderRateVal">4.13%</strong>
+        </div>
+        <input class="fin-slider" id="sliderRate" type="range" min="0" max="8" step="0.125" value="4.125" />
+      </div>
+      <div class="slider-group">
+        <div class="slider-label-row">
+          <span id="sliderInflationLabel"></span>
+          <strong id="sliderInflationVal">3.8%</strong>
+        </div>
+        <input class="fin-slider" id="sliderInflation" type="range" min="0" max="8" step="0.1" value="3.8" />
+      </div>
+      <div class="slider-group">
+        <div class="slider-label-row">
+          <span id="sliderBalanceLabel"></span>
+          <strong id="sliderBalanceVal">6.76T</strong>
+        </div>
+        <input class="fin-slider" id="sliderBalance" type="range" min="4" max="9" step="0.01" value="6.76" />
+      </div>
+
+      <div class="tank-container">
+        <div class="tank-header">
+          <span id="tankLabel"></span>
+          <span id="tankState"></span>
+        </div>
+        <div class="tank-track">
+          <div class="tank-fill" id="tankFill"></div>
+        </div>
+      </div>
+      <p class="sim-readout" id="simReadout"></p>
+      <div class="sim-asset-grid" id="simAssets"></div>
+      <p class="sim-disclaimer" id="simDisclaimer"></p>
+    </section>
+
+    <section class="panel-box" id="tools">
+      <div class="panel-header">
+        <div>
+          <span class="panel-tag" id="toolsTag"></span>
+          <h2 class="panel-title" id="toolsTitle"></h2>
+        </div>
+      </div>
+      <p class="panel-desc" id="toolsDesc"></p>
+      <table class="mini-table" id="toolsTable"></table>
+      <p class="snapshot-note" id="toolsNote"></p>
+    </section>
+
+    <section class="panel-box" id="calendar">
+      <div class="panel-header">
+        <div>
+          <span class="panel-tag" id="calendarTag"></span>
+          <h2 class="panel-title" id="calendarTitle"></h2>
+        </div>
+      </div>
+      <p class="panel-desc" id="calendarDesc"></p>
+      <table class="mini-table" id="calendarTable"></table>
+    </section>
+
+    <section class="panel-box" id="sep">
+      <div class="panel-header">
+        <div>
+          <span class="panel-tag" id="sepTag"></span>
+          <h2 class="panel-title" id="sepTitle"></h2>
+        </div>
+      </div>
+      <p class="panel-desc" id="sepDesc"></p>
+      <table class="mini-table" id="sepTable"></table>
+    </section>
+
+    <div class="articles-container" id="articles"></div>
+
+    <section class="panel-box" id="chairs">
+      <div class="panel-header">
+        <div>
+          <span class="panel-tag" id="chairsTag"></span>
+          <h2 class="panel-title" id="chairsTitle"></h2>
+        </div>
+      </div>
+      <p class="panel-desc" id="chairsDesc"></p>
+      <div class="chairs-carousel" id="chairsCarousel"></div>
+      <p class="chair-photo-note" id="chairsPhotoNote"></p>
+    </section>
+
+    <section class="panel-box" id="glossary">
+      <div class="panel-header">
+        <div>
+          <span class="panel-tag" id="glossaryTag"></span>
+          <h2 class="panel-title" id="glossaryTitle"></h2>
+        </div>
+      </div>
+      <p class="panel-desc" id="glossaryDesc"></p>
+      <div class="glossary-list" id="glossaryList"></div>
+    </section>
+
+    <footer class="site-footer">
+      <p id="footerText"></p>
+      <p><strong id="sourcesLabel"></strong> <span id="sourcesText"></span></p>
+    </footer>
+  </div>
+
+  <div class="sheet-backdrop" id="sheetBackdrop"></div>
+  <aside class="glossary-sheet" id="glossarySheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheet-kicker" id="sheetKicker"></div>
+    <h3 class="sheet-title" id="sheetTitle"></h3>
+    <p class="sheet-body" id="sheetBody"></p>
+    <button class="sheet-close" id="sheetClose" type="button"></button>
+  </aside>
+
+  <script src="data.js?v=20261230"></script>
+  <script src="app.js?v=20261230"></script>
+</body>
+</html>
