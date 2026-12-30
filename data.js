@@ -217,7 +217,9 @@ window.FED_DATA = {
       ["实际 GDP 2026 / 2027", "2.9% / 2.5%"],
       ["长期利率中枢", "3.4%"]
     ],
-    articlesTitle: "深度阅读",
+    articlesTag: "NEWS & READS",
+    articlesTitle: "政策与新闻深读",
+    articlesDesc: "下面 13 篇按制度、工具、数据和美元新闻展开。默认先看摘要，点开后是更长的正文。数字截至 2026-12-30，纪要若尚未发布，文中会标明仍在等待。",
     expand: "展开全文",
     collapse: "收起",
     chairsTag: "CHAIRS",
@@ -236,106 +238,307 @@ window.FED_DATA = {
       {
         id: "ch-fed",
         num: "01",
+        kicker: "制度",
+        readTime: "约 6 分钟",
         img: "images/hero-eccles.jpg",
         alt: "埃克尔斯大楼外景",
         title: "美联储到底管什么",
         summary: "它不是财政部，也不是商业银行。它是美国的中央银行体系，核心任务写在法律里：最大就业、物价稳定，以及温和的长期利率。",
         fact: "1913年《联邦储备法》建立联邦储备体系。今天的理事会位于华盛顿埃克尔斯大楼，12家地区联储银行分布在全国。",
         html: `
-          <p>很多人把“美联储加息”理解成某一位主席拍板。实际决策机构是<span class="glossary-term" data-term="fomc">FOMC</span>：7名理事，加上纽约联储主席，以及其他地区联储主席中轮流出任的4名票委。沟通可以很个人化，投票仍是委员会行为。</p>
-          <p>法律交给它的目标通常被概括为<span class="glossary-term" data-term="dual">双重使命</span>：最大就业和物价稳定。长期利率条款也在法条里，但日常讨论几乎都围绕前两项。就业太弱时，宽松政策更容易被接受；通胀持续高于目标时，加息或推迟降息就成为主线。</p>
-          <p>美联储还有银行监管、支付清算和最后贷款人职能。2008年和2020年，市场最先感到的往往不是目标利率变了几个点，而是流动性突然消失。这时贴现窗、互换额度和紧急贷款工具，比新闻标题里的“降息”更接近现场。</p>
-          <p>独立性是这套制度的另一根柱子。主席由总统提名、参议院确认，任期与选举周期错开。独立并不等于不受监督：主席每年要向国会作证，解释政策如何服务法定目标。市场交易的，常常就是这种“独立但仍需解释”的张力。</p>
+          <h3>先把三个容易混在一起的机构分开</h3>
+          <p>新闻标题常把“美国政府”“财政部”和“美联储”写成同一个声音。三者分工不同。财政部管税收、支出和国债发行，也是美元汇率政策的主责部门。商业银行吸收存款、发放贷款。美联储则是中央银行体系：它不向家庭直接放房贷，也不替国会决定预算，但它能改变准备金的价格和数量，从而影响全社会的资金成本。</p>
+          <p>很多人把“美联储加息”理解成某一位主席拍板。实际决策机构是<span class="glossary-term" data-term="fomc">FOMC</span>：7名理事，加上纽约联储主席，以及其他地区联储主席中轮流出任的4名票委。沟通可以很个人化，投票仍是委员会行为。2026年12月9日那次加息，声明写明是12比0通过，这比主席个人表态更接近制度本身。</p>
+          <h3>双重使命不是一句口号</h3>
+          <p>法律交给它的目标通常被概括为<span class="glossary-term" data-term="dual">双重使命</span>：最大就业和物价稳定。长期利率条款也在法条里，但日常讨论几乎都围绕前两项。物价稳定目前以PCE通胀2%作为长期目标。就业没有单一数字目标，委员会会看失业率、招聘、工资、劳动参与率和职位空缺等一组指标。</p>
+          <p>就业太弱时，宽松政策更容易被接受；通胀持续高于目标时，加息或推迟降息就成为主线。2026年末的组合比较别扭：失业率在4.0%附近，声明也说就业增长跟上了劳动力增长，但PCE仍在3.8%，核心PCE到了3.4%。对一个以2%为目标的央行，后一组数字比“失业率看起来还行”更抢眼。</p>
+          <h3>监管、支付和最后贷款人</h3>
+          <p>美联储还有银行监管、支付清算和最后贷款人职能。2008年和2020年，市场最先感到的往往不是目标利率变了几个点，而是流动性突然消失。这时贴现窗、互换额度和紧急贷款工具，比新闻标题里的“降息”更接近现场。利率决定资金贵不贵；这些工具决定资金够不够、来得及来不及。</p>
+          <p>独立性是这套制度的另一根柱子。主席由总统提名、参议院确认，任期与选举周期错开。独立并不等于不受监督：主席每年要向国会作证，解释政策如何服务法定目标。市场交易的，常常就是这种“独立但仍需解释”的张力。沃什在2026年12月发布会上也被问到外界要求更快降息的压力，他的制度位置仍然是：委员会对国会负责的是就业和物价，不是某一天的民调或某一档汇率。</p>
+          <h3>读新闻时可以先问的三句话</h3>
+          <p>第一，这件事动的是利率、资产负债表，还是紧急流动性？第二，它服务的是通胀、就业，还是金融稳定？第三，表态来自FOMC声明、主席发布会，还是某位地区联储主席的个人讲话？把这三句分开，后面的利率走廊、点阵图和美元新闻会清楚很多。</p>
         `
       },
       {
         id: "ch-rate",
         num: "02",
+        kicker: "利率",
+        readTime: "约 7 分钟",
         img: "images/fomc-2026.jpg",
         alt: "2026年6月联邦公开市场委员会会议现场",
         title: "一个目标区间，如何变成全社会的资金价格",
         summary: "美联储并不直接规定房贷利率或美元汇率。它先钉住银行间隔夜拆借的价格，再让其他利率跟着重新定价。",
         fact: "2026年12月9日，FOMC以12比0将联邦基金利率目标区间上调至4.00%–4.25%。准备金利率升至4.15%，一级信贷利率升至4.25%。",
         html: `
-          <p><span class="glossary-term" data-term="ffr">联邦基金利率</span>是银行用准备金相互拆借的隔夜利率。委员会给出的是一个25个基点宽的目标区间，而不是一个精确到小数点后两位的单点。</p>
-          <p>今天的操作框架依赖充裕准备金。银行把多余资金放在美联储，可以拿到<span class="glossary-term" data-term="iorb">IORB</span>。货币市场基金等机构可以把现金放入<span class="glossary-term" data-term="onrrp">隔夜逆回购</span>。这两档管理利率构成走廊底部；贴现窗和常备回购则提供顶部附近的天花板。只要准备金仍充裕，联邦基金利率通常会停在走廊内部，不必再靠每天精确抽补准备金来“拧”利率。</p>
-          <p>目标利率一变，国债收益率、商业票据、按揭贷款和企业债的定价基准都会移动。移动幅度并不相等：短端更听美联储的，长端还要消化增长、通胀预期和国债供给。所以会出现“美联储加息，长债利率却未必同步上行”的情况。</p>
-          <p>对普通人，传导往往滞后。信用卡和部分贷款跟得快，固定利率房贷跟得慢。企业投资和招聘更慢。政策因此总被说成有时滞：今天加的息，可能要几个季度后才充分进入物价和就业数据。</p>
+          <h3>委员会给的是一段区间，不是一个报价</h3>
+          <p><span class="glossary-term" data-term="ffr">联邦基金利率</span>是银行用准备金相互拆借的隔夜利率。委员会给出的是一个25个基点宽的目标区间，而不是一个精确到小数点后两位的单点。12月9日之后，这段区间是4.00%到4.25%。市场口头上常说“利率4.125%”，那是区间中枢，方便比较，并不是美联储每天公布的成交指令。</p>
+          <p>今天的操作框架依赖<span class="glossary-term" data-term="ample">充裕准备金</span>。银行把多余资金放在美联储，可以拿到<span class="glossary-term" data-term="iorb">IORB</span>，12月10日起是4.15%。货币市场基金等机构可以把现金放入<span class="glossary-term" data-term="onrrp">隔夜逆回购</span>，利率是4.00%，每个对手方每日上限1600亿美元。这两档管理利率构成走廊底部；贴现窗一级信贷和常备回购利率都是4.25%，提供顶部附近的天花板。</p>
+          <h3>为什么不必每天抽补准备金</h3>
+          <p>只要准备金仍充裕，联邦基金利率通常会停在走廊内部，不必再靠每天精确抽补准备金来“拧”利率。纽约联储公开市场操作台的任务，是在需要时做交易，把联邦基金利率维持在目标区间里。12月实施说明还写明：必要时购买短期国债，以及剩余期限不超过3年的其他国债，以维持充裕准备金；国债到期本金继续滚续；机构证券本金再投资到短期国债。</p>
+          <p>这意味着当前框架既不是危机高峰时的无限扩表，也还没有回到稀缺准备金时代。读“加息”新闻时，最好同时看实施说明，因为真正把利率留在区间里的，是这些管理利率和日常操作，而不是声明里的那一句决定。</p>
+          <h3>短端先动，长端还要算别的账</h3>
+          <p>目标利率一变，国债收益率、商业票据、按揭贷款和企业债的定价基准都会移动。移动幅度并不相等：短端更听美联储的，长端还要消化增长、通胀预期和国债供给。所以会出现“美联储加息，长债利率却未必同步上行”的情况。2026年12月30日前后，10年期美债收益率在5.07%附近，明显高于联邦基金目标区间，说明长端还在交易增长、通胀黏性和期限溢价。</p>
+          <p>对普通人，传导往往滞后。信用卡和部分贷款跟得快，固定利率房贷跟得慢。企业投资和招聘更慢。政策因此总被说成有时滞：今天加的息，可能要几个季度后才充分进入物价和就业数据。这也是为什么委员会在一次加息之后，不会立刻用下周的CPI来宣布胜利或失败。</p>
+          <h3>把12月决议放回操作语言</h3>
+          <p>声明说，这次行动是为了支持双重使命，并帮助通胀及时回到2%。实施说明则把这句话翻译成具体利率：IORB 4.15%，ON RRP 4.00%，SRF和一级信贷4.25%。看懂这两层，就不会把“加息25个基点”误读成所有贷款合同在同一天改写。</p>
         `
       },
       {
         id: "ch-tools",
         num: "03",
+        kicker: "工具箱",
+        readTime: "约 7 分钟",
         img: "images/boardroom.jpg",
         alt: "埃克尔斯大楼理事会会议室",
         title: "工具箱：利率之外，还有资产负债表",
         summary: "利率是油门和刹车，资产负债表是另一套水量阀门。量化宽松把水放进体系，缩表则让持仓自然到期、减少再投资。",
-        fact: "截至2026年12月23日，美联储总资产约6.758万亿美元，其中美国国债约4.61万亿、机构抵押贷款支持证券约1.87万亿。",
+        fact: "截至2026年12月23日，美联储总资产约6.758万亿美元，其中美国国债约4.61万亿、机构抵押贷款支持证券约1.87万亿。银行准备金约2.95万亿美元。",
         html: `
-          <p>当政策利率降到接近零，继续降息的空间会变窄。危机时期，美联储转向大规模购买国债和机构抵押贷款支持证券，也就是常说的<span class="glossary-term" data-term="qe">量化宽松</span>。购买压低长期利率，并向市场注入准备金。</p>
-          <p>反过来，停止再投资或主动减持，就是缩表。持仓到期后不再全部买回，资产负债表慢慢变小，准备金也随之下降。缩表通常比加息更安静，但对流动性敏感的市场同样重要。</p>
-          <p>2026年12月的操作指令显示，委员会仍以充裕准备金为目标。它要求在必要时购买短期国债以维持充裕准备金，并继续把机构证券本金再投资到短期国债。这说明当前框架已经不是危机高峰时的无限扩表，也还没有回到稀缺准备金时代。</p>
-          <p>贴现窗仍是银行向央行借钱的传统窗口。它带有一定的污名成本，所以美联储还设置了常备回购等更市场化的工具。对读者来说，记住一件事就够：利率决定资金贵不贵，资产负债表和紧急工具决定资金够不够、来得及来不及。</p>
+          <h3>利率管价格，资产负债表管数量</h3>
+          <p>当政策利率降到接近零，继续降息的空间会变窄。危机时期，美联储转向大规模购买国债和机构抵押贷款支持证券，也就是常说的<span class="glossary-term" data-term="qe">量化宽松</span>。购买压低长期利率，并向市场注入准备金。反过来，停止再投资或主动减持，就是缩表。持仓到期后不再全部买回，资产负债表慢慢变小，准备金也随之下降。</p>
+          <p>缩表通常比加息更安静，但对流动性敏感的市场同样重要。准备金少到一定程度，银行会更珍惜手头现金，回购利率更容易顶到走廊上沿。所以委员会反复强调“充裕准备金”，不是修辞，而是告诉市场：现在仍靠管理利率定价，而不是靠把准备金抽到很紧。</p>
+          <h3>12月23日的资产负债表里有什么</h3>
+          <p>美联储12月28日发布的H.4.1显示，截至12月23日当周，总资产约6.758万亿美元，比一周前增加约84亿美元，比一年前增加约1768亿美元。持有的美国国债约4.61万亿，机构MBS约1.87万亿。流通中货币约2.53万亿，隔夜逆回购约3250亿，财政部一般账户约9000亿，银行准备金约2.95万亿。</p>
+          <p>这些数字说明两件事。第一，国债和MBS仍是资产端主体，利率工具之外，持仓结构仍会影响长期利率和抵押贷款市场。第二，准备金仍以万亿计，和“稀缺准备金”不是同一个世界。读缩表或扩表新闻时，先看准备金和逆回购有没有一起变，不要只看总资产涨了几十亿。</p>
+          <h3>12月操作指令其实写得很具体</h3>
+          <p>2026年12月的操作指令显示，委员会仍以充裕准备金为目标。它要求操作台在必要时购买短期国债，以及剩余期限3年及以内的其他国债，以维持充裕准备金；国债本金全部滚续；机构证券本金全部再投资到短期国债。这不是重新启动危机式QE的措辞，而是防止准备金滑向不够用的预防条款。</p>
+          <p>贴现窗仍是银行向央行借钱的传统窗口。它带有一定的污名成本，所以美联储还设置了常备回购等更市场化的工具。12月10日起，一级信贷利率和常备回购利率都在4.25%，与目标区间上限对齐。对读者来说，记住一件事就够：利率决定资金贵不贵，资产负债表和紧急工具决定资金够不够、来得及来不及。</p>
+          <h3>新闻里出现“流动性”时怎么读</h3>
+          <p>如果标题说流动性紧张，先分清是价格问题还是数量问题。价格问题看联邦基金、回购和信用利差；数量问题看准备金、逆回购、财政部现金账户和贴现窗用量。2026年末的主线仍是通胀和利率，但资产负债表没有退场。它只是从舞台中央退到后台，一旦市场再度缺美元或缺准备金，后台会立刻被推回前台。</p>
         `
       },
       {
         id: "ch-dollar",
         num: "04",
+        kicker: "美元",
+        readTime: "约 7 分钟",
         img: "images/eccles-front.jpg",
         alt: "埃克尔斯大楼正立面与国旗",
         title: "美元为什么总在加息新闻里出现",
         summary: "美元是全球贸易、大宗商品和跨境债务的主要计价货币。美国利率一变，全球资金会重新计算“持有美元资产值不值”。",
-        fact: "2026年12月30日，美元指数在106.8附近交易，接近21个月高位；同日10年期美债收益率约5.07%。",
+        fact: "2026年12月30日，美元指数在106.8附近交易，接近21个月高位；同日10年期美债收益率约5.07%。沃什称，自9月议息以来，美元贸易加权汇率升值近5%。",
         html: `
-          <p><span class="glossary-term" data-term="dxy">美元指数</span>衡量美元对一篮子主要货币的强弱，权重最高的是欧元，其次是日元、英镑等。它不是全球所有汇率的平均值，更不是人民币兑美元的直接报价，但常被当作美元整体动能的温度计。</p>
-          <p>利率上升通常提高美元资产的相对回报，吸引跨境资金流入，美元因此更容易走强。反过来，市场若相信美国将更快降息，美元就可能提前走弱。汇率交易的是预期，不只是已经公布的那一次决议。</p>
+          <h3>美元指数不是全世界汇率的平均值</h3>
+          <p><span class="glossary-term" data-term="dxy">美元指数</span>衡量美元对一篮子主要货币的强弱，权重最高的是欧元，其次是日元、英镑等。它不是全球所有汇率的平均值，更不是人民币兑美元的直接报价，但常被当作美元整体动能的温度计。美联储自己更常看贸易加权美元指数，因为它覆盖的贸易伙伴更宽。两套指数方向通常一致，数字不能直接互换。</p>
+          <p>利率上升通常提高美元资产的相对回报，吸引跨境资金流入，美元因此更容易走强。反过来，市场若相信美国将更快降息，美元就可能提前走弱。汇率交易的是预期，不只是已经公布的那一次决议。12月加息之后，市场继续交易2027年还会不会再加，这本身就能托住美元，不必等到下一次声明落地。</p>
+          <h3>美元走强会走哪几条回家的路</h3>
           <p>美元走强会通过几条渠道传回美国和世界。进口商品相对更便宜，有助于压低美国通胀；美国出口商则更难卖货。对借入美元债务的新兴市场，本币贬值会加重偿债负担。大宗商品多以美元计价，美元走强也常压制以本币衡量的购买力。</p>
-          <p>还要区分周期性强弱和结构性角色。<span class="glossary-term" data-term="reserve">储备货币</span>地位来自美国国债市场深度、法治、军事与金融基础设施，不会因为一次议息会议就改写。短线美元可以大涨大跌，长线“世界仍用美元结算”是另一层问题。</p>
+          <p>沃什在12月9日发布会上说，美联储会监测美元汇率对产出、就业和通胀的含义。他提到，自9月利率决议以来，美元按贸易加权计算升值近5%，主要通过更低的进口价格给通胀带来下行压力。这说明美元不是美联储的目标，却已经进入它对通胀路径的观察清单。</p>
+          <h3>周期强弱和储备地位要分开</h3>
+          <p>还要区分周期性强弱和结构性角色。<span class="glossary-term" data-term="reserve">储备货币</span>地位来自美国国债市场深度、法治、军事与金融基础设施，不会因为一次议息会议就改写。短线美元可以大涨大跌，长线“世界仍用美元结算”是另一层问题。2026年美元走强，首先是利差和增长预期的故事；储备货币地位是更慢的制度故事。</p>
+          <p>12月23日前后，美元指数已在106附近、接近21个月高位，欧元兑美元跌到1.0668附近，英镑在1.2739附近。到12月30日，本页快照把DXY记在106.8。读这些数字时，不必纠结某一小时的跳动，更该问：推动它的是美国利率预期、避险，还是其他经济体自己的问题。</p>
+          <h3>对非美读者，美元新闻从来不只是汇率</h3>
+          <p>美元升值会改变进口成本、外债负担和资本流向。一家新兴市场企业借的是美元，收入却是本币时，美国加息等于同时抬高利息和汇兑压力。大宗商品进口国即使没有加息，也会因为美元计价而感到购买力变化。所以“美联储加息”会登上别国报纸，不是因为那些国家的央行改了决定，而是因为美元把美国的货币条件送了出去。</p>
         `
       },
       {
         id: "ch-usdpolicy",
         num: "05",
+        kicker: "政策分工",
+        readTime: "约 6 分钟",
         img: "images/martin-bldg.jpg",
         alt: "马丁大楼外景",
         title: "美元政策不只是美联储的事",
         summary: "利率由美联储主导，汇率表态和外汇干预传统上更多属于财政部。读美元，要把货币政策和汇率政策分开看。",
         fact: "美国财政部负责汇率政策的对外表述；纽约联储可作为财政代理人执行外汇操作。美联储的法定目标并不包含某一水平的美元汇率。",
         html: `
-          <p>新闻里常把“强势美元”直接写成美联储的目标。这不准确。美联储盯的是就业和物价。美元升值如果压低进口价格，可能间接帮助抗通胀；美元贬值如果推高进口成本，也可能让通胀更黏。汇率是传导渠道，不是法定目标本身。</p>
-          <p>美国财政部才是汇率政策的主责部门。强势美元、汇率操纵评估、主要贸易伙伴的汇率报告，通常由财政部发布。真正入市买卖外汇的情况在当代美国很少见，但制度分工仍然清楚：央行管货币条件，财政部管汇率立场。</p>
-          <p>跨境美元流动性还有一条容易被忽略的管道：央行互换额度。当离岸市场美元荒出现，美联储可通过与其他央行的互换，把美元借出去，再由对方央行转贷给本地机构。这不是“操纵汇率”，而是防止美元融资市场冻结后冲击美国本土金融条件。</p>
-          <p>因此，分析一则“美元大涨”新闻时，至少问三个问题：是美国利率预期变了，是避险资金涌入，还是其他经济体自己出了问题？三种力量都可以推高美元，政策含义完全不同。</p>
+          <h3>强势美元不是美联储的法定目标</h3>
+          <p>新闻里常把“强势美元”直接写成美联储的目标。这不准确。美联储盯的是就业和物价。美元升值如果压低进口价格，可能间接帮助抗通胀；美元贬值如果推高进口成本，也可能让通胀更黏。汇率是传导渠道，不是法定目标本身。沃什也说，委员会会监测美元，但那是因为它影响产出、就业和通胀，不是因为委员会要保卫某一个点位。</p>
+          <p>美国财政部才是汇率政策的主责部门。强势美元、汇率操纵评估、主要贸易伙伴的汇率报告，通常由财政部发布。真正入市买卖外汇的情况在当代美国很少见，但制度分工仍然清楚：央行管货币条件，财政部管汇率立场。纽约联储可以在操作上充当财政代理人，这不改变谁对汇率政策负责。</p>
+          <h3>互换额度管的是美元荒，不是汇率点位</h3>
+          <p>跨境美元流动性还有一条容易被忽略的管道：<span class="glossary-term" data-term="swap">央行互换</span>额度。当离岸市场美元荒出现，美联储可通过与其他央行的互换，把美元借出去，再由对方央行转贷给本地机构。这不是“操纵汇率”，而是防止美元融资市场冻结后冲击美国本土金融条件。H.4.1里的央行流动性互换余额通常不大，真正紧张时才会被市场盯上。</p>
+          <p>把互换和加息放在同一条新闻里时，先问它解决的是利率预期，还是美元流动性短缺。前者改变的是持有美元资产的回报，后者改变的是“有没有美元可用”。两种情况都可能让美元相关资产剧烈波动，政策含义完全不同。</p>
+          <h3>三问法，避免把所有美元上涨写成同一件事</h3>
+          <p>分析一则“美元大涨”新闻时，至少问三个问题：是美国利率预期变了，是避险资金涌入，还是其他经济体自己出了问题？三种力量都可以推高美元。第一种通常伴随美债收益率上行；第二种可能在风险资产下跌时出现；第三种则要看对方的增长、政治或金融压力。</p>
+          <p>2026年末的主线更接近第一种：通胀仍高、委员会继续加息、点阵图显示2027年利率中枢上移。避险因素并没有消失，但若只把美元上涨写成“全球避险”，就会漏掉美国自身的货币条件。反过来，若把所有上涨都写成美联储想要强势美元，又会把财政部和美联储的分工抹掉。</p>
+          <h3>贸易加权升值近5%，该怎么放进通胀故事</h3>
+          <p>美元升值可以通过进口价格帮助抗通胀，但这不是免费的。出口、海外利润折算和部分制造业订单会感到压力。对美联储来说，这是观察项，不是可以精确调控的旋钮。对财政部来说，汇率立场仍要放在贸易和盟友关系里表述。读者若把两套语言混成一句“美国要强美元”，后面就会看不懂为什么加息声明里一个字都没提DXY目标。</p>
         `
       },
       {
         id: "ch-read",
         num: "06",
+        kicker: "读会议",
+        readTime: "约 7 分钟",
         img: "images/warsh-press.jpg",
         alt: "主席沃什在2026年12月9日议息新闻发布会上",
         title: "怎样读懂一次议息会议",
         summary: "声明只有几段，真正让市场重新定价的，往往是措辞变化、点阵图和发布会问答。按固定顺序读，噪音会少很多。",
-        fact: "2026年12月声明强调经济活动强劲扩张、通胀仍然偏高。经济预测摘要显示，2027年底联邦基金利率中位数升至4.6%，意味着官员整体仍看到进一步收紧的可能。",
+        fact: "2026年12月声明强调经济活动强劲扩张、通胀仍然偏高。经济预测摘要显示，2027年底联邦基金利率中位数升至4.6%，9月时这一中位数还是4.1%。",
         html: `
-          <p>先读决议本身：加息、降息还是按兵不动，票数是否一致。然后对比上一份声明，找出被删掉或新加上的句子。2026年12月的文本把重点放在通胀仍高、以及让物价及时回到2%目标。</p>
-          <p>接着看<span class="glossary-term" data-term="sep">经济预测摘要</span>和点阵图。中位数告诉你官员整体把利率、通胀、失业和增长放在哪里；离散程度告诉你委员会内部有多齐。点阵图不是未来路径的承诺，官员自己也常提醒市场不要把它当成既定计划。</p>
-          <p>发布会上，记者会追问反应函数：如果通胀回落更快，会不会停止加息；如果就业明显转弱，优先顺序会不会变。主席通常避免给出具体路径，但会暴露他更担心哪一侧风险。</p>
-          <p>三周后公布的会议纪要，能看到更多“多数人认为”“一些人认为”的分布。对美元交易者，纪要有时比决议当天更能确认：这次行动是一次性调整，还是一轮周期的中间站。2026年12月会议纪要安排在12月30日发布，正好落在下一次议息之前的观察窗口。</p>
+          <h3>第一层：决议、票数、声明原文</h3>
+          <p>先读决议本身：加息、降息还是按兵不动，票数是否一致。12月9日的答案很干脆：上调25个基点至4%至4.25%，12比0。然后对比上一份声明，找出被删掉或新加上的句子。12月文本写明经济活动正以强劲步伐扩张，国内支出有韧性，生产率增长强、资本投资稳健；就业增长跟上劳动力，失业率变化不大。同时写明通胀仍然偏高，今日行动将帮助通胀及时回到2%，委员会将实现物价稳定。</p>
+          <p>这些句子比“加息”两个字信息更多。它告诉市场：委员会没有把就业写成正在恶化，也没有把通胀写成已经回到轨道。不确定性仍高，部分来自地缘政治，但国内需求被写成有韧性。读声明时，先圈出对增长、就业、通胀的三个判断，再看政策决定，顺序反了就容易只记住利率数字。</p>
+          <h3>第二层：点阵图是分布，不是一条路</h3>
+          <p>接着看<span class="glossary-term" data-term="sep">经济预测摘要</span>和点阵图。中位数告诉你官员整体把利率、通胀、失业和增长放在哪里；离散程度告诉你委员会内部有多齐。12月中位数是：2026年GDP 2.9%、失业率4.1%、PCE 3.7%、核心PCE 3.3%、联邦基金利率4.1%；2027年分别是2.5%、4.2%、2.4%、2.7%、4.6%。长期利率中枢从9月的3.2%升到3.4%。</p>
+          <p>点阵图不是未来路径的承诺，官员自己也常提醒市场不要把它当成既定计划。但中位数从9月的2027年利率4.1%跳到4.6%，意味着官员整体把“明年还要再紧”写进了预测。2027年底利率区间的中枢看法落在4.6%到4.9%，上沿已经贴近再加三次的位置。投票可以全票一致，预测仍可以分成两派。</p>
+          <h3>第三层：发布会问的是反应函数</h3>
+          <p>发布会上，记者会追问反应函数：如果通胀回落更快，会不会停止加息；如果就业明显转弱，优先顺序会不会变。主席通常避免给出具体路径，但会暴露他更担心哪一侧风险。沃什在12月发布会上说，劳动力市场接近充分就业，通胀仍然过高；进入会议前的趋势显示需要进一步行动，所以委员会全票再收紧一次。他还说，自己并不认为通胀形势正在恶化，但当前水平就是太高。</p>
+          <p>这类表述很重要。它没有承诺1月一定再加，却也没有给出“已经够了”的信号。市场随后提高对1月加息的定价，交易的正是这种“门还开着”的反应函数。</p>
+          <h3>第四层：三周后的纪要</h3>
+          <p>三周后公布的会议纪要，能看到更多“多数人认为”“一些人认为”的分布。对美元交易者，纪要有时比决议当天更能确认：这次行动是一次性调整，还是一轮周期的中间站。2026年12月会议纪要安排在12月30日美东下午发布，正好落在下一次议息之前的观察窗口。纪要记录的是12月9日前的讨论，不会包含会后才公布的11月PCE。读纪要时，要记得它已经旧了三周。</p>
         `
       },
       {
         id: "ch-now",
         num: "07",
+        kicker: "年末拼图",
+        readTime: "约 6 分钟",
         img: "images/eccles-1937.jpg",
         alt: "1937年落成时的埃克尔斯大楼",
         title: "把2026年末的拼图放在一起",
         summary: "通胀仍高于目标，增长和就业并未失速，委员会选择继续加息。美元和长端美债已经按“更高更久”重新计价。",
-        fact: "11月CPI同比3.7%、核心CPI 2.9%；11月PCE同比3.8%、核心PCE 3.4%；11月失业率4.0%。这些读数仍明显高于2%通胀目标。",
+        fact: "11月CPI同比3.7%、核心CPI 2.9%；11月PCE同比3.8%、核心PCE 3.4%；11月失业率4.0%，非农就业几乎未增。三季度GDP年化增长4.3%。",
         html: `
-          <p>把最新数据并排放，图景比较清楚。增长有韧性，失业率处在4%附近，通胀却还停在3%以上。对一个以2%为目标的央行，这种组合很难支持快速转向宽松。</p>
-          <p>2026年9月启动本轮加息后，12月再次上调25个基点。主席凯文·沃什在发布会上表示通胀仍然过高，并称当前趋势显示需要进一步采取措施。市场随后提高了对2027年1月继续加息的定价。</p>
+          <h3>把增长、就业、通胀放在同一张桌上</h3>
+          <p>把最新数据并排放，图景比较清楚。三季度GDP最终估计年化增长4.3%，是近三年较快的增速。11月失业率4.0%，比一年前的4.5%更低；劳动参与率61.8%。但非农就业几乎未增，减少6000人，前两个月还合计下修7.8万人。通胀方面，11月CPI同比3.7%、核心CPI 2.9%；PCE同比3.8%、核心PCE 3.4%。对一个以2%为目标的央行，增长和失业率并没有给出“必须马上停手”的信号，通胀却还停在3%以上。</p>
+          <p>这也是声明能同时写下“经济活动强劲扩张”和“通胀仍然偏高”的原因。就业增长被描述为跟上劳动力，失业率变化不大。委员会没有把11月非农几乎为零读成衰退信号，至少在12月9日的公开文本里是这样。</p>
+          <h3>9月重启加息，12月再加一次</h3>
+          <p>2026年9月启动本轮加息后，12月再次上调25个基点。主席凯文·沃什在发布会上表示通胀仍然过高，并称当前趋势显示需要进一步采取措施。经济预测摘要把2027年底联邦基金利率中位数从9月的4.1%上修到4.6%，长期中枢从3.2%上修到3.4%。市场随后提高了对2027年1月继续加息的定价。12月下旬，期货市场对1月再加息的定价已升至八成以上。</p>
           <p>美元走强与这一组合一致：美国短端利率预期抬升，长端收益率回到5%附近，避险需求也还在。对非美资产，这意味着融资成本、汇率折算和风险偏好会同时变化。对美国国内，更高利率继续抑制对利率敏感的部门，同时给抗通胀提供额外约束。</p>
-          <p>学习这一页，不必预测下一次一定加息或停止。更有用的练习是：每次数据公布后，先判断它改变的是通胀路径、就业路径，还是仅仅改变了市场仓位。美联储反应的是前两者；美元短线波动里，第三者也常常插一脚。</p>
+          <h3>接下来三周，数据会比口号更响</h3>
+          <p>12月会议纪要安排在12月30日美东下午。之后是1月8日前后的就业报告、1月13日的12月CPI、1月26日至27日的FOMC，以及1月28日的12月PCE。学习这一页，不必预测下一次一定加息或停止。更有用的练习是：每次数据公布后，先判断它改变的是通胀路径、就业路径，还是仅仅改变了市场仓位。美联储反应的是前两者；美元短线波动里，第三者也常常插一脚。</p>
+          <p>若核心通胀继续停在3%以上，而失业率仍在4%附近，委员会很难突然改口谈宽松。若就业明显转弱、通胀回落速度加快，反应函数才会被重新测试。2026年末的拼图还没有拼完，但边框已经清楚：抗通胀仍是主线，增长韧性给了委员会继续收紧的空间，美元则把这套美国条件传向全球。</p>
+        `
+      },
+      {
+        id: "ch-inflation",
+        num: "08",
+        kicker: "数据速读",
+        readTime: "约 7 分钟",
+        img: "images/eccles-fountain.jpg",
+        alt: "埃克尔斯大楼庭院喷泉",
+        title: "11月通胀：CPI月率回落，核心PCE却到三年高位",
+        summary: "汽油价格把CPI月率拉成负数，并不等于通胀问题结束。美联储更盯PCE，尤其是剔除食品和能源的核心读数。",
+        fact: "11月CPI环比下降0.1%，同比上涨3.7%，核心CPI同比2.9%。11月PCE同比3.8%，核心PCE同比3.4%，高于市场预期，并创三年高位。",
+        html: `
+          <h3>先看CPI：月率下降，主要是汽油</h3>
+          <p>美国劳工统计局12月10日公布，11月CPI环比下降0.1%，此前10月上涨0.4%、9月上涨0.6%。同比仍上涨3.7%。核心CPI同比上涨2.9%。月率转负，最大贡献来自能源：能源指数当月下降4.6%，汽油下降8.6%，足以抵消其他分项的上涨。食品指数当月上涨0.5%，住房租金上涨0.4%。</p>
+          <p>这组数字很容易被读成“通胀已经掉头”。更准确的读法是：波动大的能源把总体CPI月率拉低了，核心环比仍上涨0.2%，住房等黏性分项没有一起降温。同比3.7%也仍明显高于2%。对美联储来说，一个月的汽油下跌可以改善 headline，却很难单独改写政策。</p>
+          <h3>再看PCE：这才是委员会的主尺子</h3>
+          <p>美联储偏好的通胀指标是<span class="glossary-term" data-term="pce">PCE</span>，由经济分析局发布。11月PCE同比上涨3.8%，高于市场预期的3.7%；10月数字还被上修到3.9%。核心PCE同比上涨3.4%，高于预期的3.3%，并创下三年高位。12月23日数据公布后，美债收益率上行，10年期一度升破5.02%。</p>
+          <p>PCE和CPI经常不一致，因为篮子、权重和统计方法不同。住房在CPI里权重更高，医疗和部分服务在PCE里的处理也不一样。所以会出现“CPI月率下降、核心PCE同比走高”同时成立。读通胀新闻时，先确认标题用的是哪一把尺子，再决定它能不能改写美联储的判断。</p>
+          <h3>为什么核心读数比总体读数更要紧</h3>
+          <p>总体通胀容易被能源和食品推来推去。核心通胀更接近工资、房租和服务价格这些较慢变量。核心PCE到3.4%，意味着即便汽油继续下跌，底层价格压力仍在。沃什在发布会上也把通胀说成“仍然过高”，并强调委员会需要确信底层通胀正以足够速度回到目标。核心读数走高，会让这种确信更难建立。</p>
+          <p>经济预测摘要里，官员对2026年PCE和核心PCE的中位数分别是3.7%和3.3%，2027年回落到2.4%和2.7%。11月核心PCE已经到3.4%，说明年底前通胀回落的任务并不轻松。若1月公布的12月数据继续偏热，1月议息的门槛会更低；若核心读数明显降温，市场对“连续加息”的定价才会松动。</p>
+          <h3>把通胀新闻翻译成政策问题</h3>
+          <p>看到通胀标题，可以按四步读。第一，这是CPI还是PCE，同比还是环比。第二，变动来自能源，还是来自核心。第三，它改变的是当前水平，还是未来几个月的路径。第四，它是否足以让委员会修改对2027年利率中枢的看法。11月这组数据里，真正刺眼的是核心PCE，而不是CPI那一个月的负增长。</p>
+        `
+      },
+      {
+        id: "ch-jobs",
+        num: "09",
+        kicker: "数据速读",
+        readTime: "约 6 分钟",
+        img: "images/powell-press.jpg",
+        alt: "美联储新闻发布会现场",
+        title: "失业率4.0%，非农却几乎没增：劳动力市场怎么读",
+        summary: "失业率下降或持稳，并不自动等于招聘很旺。11月就业报告把“失业率好看”和“非农几乎为零”放在了同一页。",
+        fact: "2026年12月4日，劳工统计局公布11月非农就业减少6000人，失业率4.0%；一年前失业率是4.5%。平均时薪同比上涨3.0%。",
+        html: `
+          <h3>两套调查，两个故事</h3>
+          <p>就业报告同时来自家庭调查和企业调查。11月失业率4.0%，失业人数约690万，这两项变化都不大，且低于一年前的4.5%和780万。劳动参与率61.8%，就业人口比59.3%。从失业率看，劳动力市场仍紧、仍稳。</p>
+          <p>企业调查给出另一面：11月非农就业减少6000人，官方表述是“几乎未变”。此前12个月平均每月增加6.7万人。医疗保健继续增加1.7万人，但慢于过去一年月均3万人的速度；制造业增加1.3万人。9月和10月就业还合计下修7.8万人。只看失业率，会以为招聘很轻松；只看非农，又会以为就业已经停住。两边都要看。</p>
+          <h3>声明为什么仍写“就业增长跟上劳动力”</h3>
+          <p>12月9日FOMC声明说，就业增长跟上了劳动力增长，失业率变化不大。这和11月失业率4.0%是对得上的。沃什在发布会上也说，劳动力市场接近充分就业，委员会没有过度解读最近的一些读数。换句话说，12月加息时，委员会把通胀放在比“非农少了六千人”更靠前的位置。</p>
+          <p>这不代表就业从此可以忽略。若后续报告连续显示招聘停滞、失业率抬头，双重使命的天平会移动。SEP中位数预计2026年四季度失业率4.1%，2027年4.2%，说明官员已经假设失业率会略升，但仍处在他们眼中相对稳定的区间。</p>
+          <h3>工资还在涨，但没有热到失控</h3>
+          <p>11月平均时薪环比上涨0.2%，至38.10美元，同比上涨3.0%。工资同比仍高于疫情前常见的温和水平，却没有重新加速到足以单独解释核心通胀的程度。对美联储来说，工资是通胀黏性的线索之一，不是唯一线索。房租、服务价格和企业定价权同样重要。</p>
+          <p>初次申请失业救济人数在12月中旬仍处在低位附近，一周约18.1万。这和“大规模裁员潮”不是一幅图。当前更像是：失业率还低，招聘速度明显放缓，通胀却没有同步回到目标。这种组合允许委员会继续谈抗通胀，也要求它继续盯就业有没有从放缓变成恶化。</p>
+          <h3>下次就业报告为什么排在议息前面</h3>
+          <p>12月就业报告将在1月议息前公布。若非农继续接近零、失业率升到4.2%以上，市场会重新争论委员会还能否按点阵图继续加息。若失业率仍在4%附近、通胀数据偏热，就业报告就很难单独阻止收紧。读就业新闻时，先看失业率、非农、工资和修正值，再决定它改变的是“劳动力市场是否失衡”，还是只改变了一天的交易情绪。</p>
+        `
+      },
+      {
+        id: "ch-dots",
+        num: "10",
+        kicker: "点阵图",
+        readTime: "约 6 分钟",
+        img: "images/fomc-2026.jpg",
+        alt: "联邦公开市场委员会会议现场",
+        title: "12比0很整齐，点阵图却几乎对半开",
+        summary: "全票加息只说明这一次行动没有反对票。对2027年要加两次还是三次，官员自己的预测几乎分成两营。",
+        fact: "12月SEP中，2027年底联邦基金利率中位数为4.6%，中枢倾向区间为4.6%至4.9%。9月时，2027年利率中位数还是4.1%。18位与会者提交了预测。",
+        html: `
+          <h3>投票一致，不等于心里只有一条路</h3>
+          <p>12月9日的声明是12比0。这只覆盖“今天要不要加25个基点”。点阵图问的是另一件事：每位与会者认为，在自己看来合适的政策下，年底利率应停在哪里。12月有18位与会者提交预测。中位数显示2026年底利率4.1%，2027年底4.6%，2028年回到4.1%，2029年3.6%，长期3.4%。</p>
+          <p>和9月相比，变化集中在2027年和长期。9月时2027年利率中位数是4.1%，等于当时已经到达的位置附近；12月一下子上修到4.6%。长期中枢从3.2%升到3.4%。增长预测也上修：2026年GDP从2.3%到2.9%，2027年从2.4%到2.5%。通胀方面，2027年PCE中位数从2.3%升到2.4%，核心PCE从2.5%升到2.7%。委员会一边看到更强的增长，一边看到更慢的核心通胀回落，于是把利率路径抬高。</p>
+          <h3>中位数掩盖了上沿已经很近</h3>
+          <p>2027年利率的中枢倾向区间是4.6%到4.9%。4.6%大约对应从当前中枢再加两次，4.9%大约对应再加三次。市场和研究机构对点阵的拆分显示，主张再加两次和再加三次的人数非常接近，只有一位与会者看到2027年底利率低于当前水平。全票声明听起来像一堵墙，点阵图其实是一条窄缝：只要边际上再多一位官员改看三次加息，中位数本身就可能再上一个台阶。</p>
+          <p>这就是为什么交易员读完声明还要立刻翻点阵图。声明告诉你今天做了什么；点阵图告诉你官员把明年放在哪里。两者可以同时成立：今天必须加，明年路径仍有分歧。</p>
+          <h3>主席不画点，不等于没有立场</h3>
+          <p>沃什没有像其他与会者那样提交点阵，但这不表示发布会没有信息。他说中位数参与者预计明年年底合适的联邦基金利率是4.6%，并强调通胀过高、需要进一步行动。主席的工作之一，是解释中位数，而不是把自己的点画进图里。市场听的是：委员会整体是否还认为限制性政策要维持更久。</p>
+          <h3>怎么用点阵图，而不是被它绑架</h3>
+          <p>点阵图有三个正确用法。第一，看中位数有没有移动。第二，看区间是收窄还是拉宽。第三，看它和声明、发布会是否同向。它不能用来精确预测某一次会议。官员自己也常说，预测建立在“各自认为合适的政策”上，不是委员会投票通过的计划。2026年12月这张图最有用的信息是：抗通胀还没结束，2027年利率中枢已经被抬高，而且内部对还要加两次还是三次，几乎一样坚持。</p>
+        `
+      },
+      {
+        id: "ch-minutes",
+        num: "11",
+        kicker: "会议纪要",
+        readTime: "约 6 分钟",
+        img: "images/boardroom.jpg",
+        alt: "美联储理事会会议室",
+        title: "12月30日纪要：声明没写的争论，要到下午才揭开",
+        summary: "纪要比声明更长，也更旧。它记录12月9日前的讨论，不会包含会后公布的11月PCE。读它是为了看分歧，不是为了找新决议。",
+        fact: "12月会议纪要安排在2026年12月30日美东下午2点发布。截至当天中国时间傍晚，公开页面尚未放出12月9日纪要文本。下次FOMC是2027年1月26日至27日。",
+        html: `
+          <h3>纪要能给什么，不能给什么</h3>
+          <p>FOMC声明只有几段，纪要则把讨论写成“多数人”“许多人”“一些人”“少数人”。它不点名谁说了什么，却能显示某种看法有多宽。12月声明已经告诉市场：加息25个基点，通胀仍高，增长强劲。纪要若能补充的，是会场上有没有人主张一次加50个基点，有没有人想等到1月再动，以及对就业放缓有多担心。</p>
+          <p>它不能提供新的利率决定，也不能改写已经公布的点阵图。它记录的会议在12月9日结束，而11月PCE是12月23日才公布。所以即便纪要语气偏鹰，也只代表会前信息下的讨论。会后核心通胀创三年高位，这件事要到1月会议才会被正式纳入新一轮判断。</p>
+          <h3>今天读纪要，先盯四个问题</h3>
+          <p>第一，有没有更多人认为，如果通胀数据不利，可以考虑大于25个基点的行动。10月会议纪要曾出现“少数与会者提到，若通胀数据不利，下次会议可以考虑大于25个基点的上调”。若12月纪要里这群人变多，市场会把它读成1月或之后的上行风险。</p>
+          <p>第二，1月加息是被写成顺理成章，还是被写成需要更多数据。期货市场在12月下旬已把1月再加息的概率打到八成以上，单纯确认“可能再加”的惊喜有限。真正能推动美元和美债的，是纪要是否显示委员会想放慢，或想加快。</p>
+          <p>第三，就业。11月非农几乎未增，失业率仍是4.0%。若纪要把就业写成基本平衡、不必过度解读，通胀优先的主线就更清楚。若纪要显示更多人开始担心招聘停滞，1月会议的门槛会被重新评估。</p>
+          <p>第四，对2027年路径的分歧有没有被写出来。点阵图已经显示中位数4.6%，上沿接近4.9%。纪要若强调“许多”官员认为限制性立场还要维持更久，就等于给中位数加上语气。</p>
+          <h3>纪要之后，日历并没有结束</h3>
+          <p>1月轮值后，地区联储票委将更换，做决定的委员会和留下纪要的委员会并不完全是同一批人。1月8日前后的就业报告、1月13日的CPI，都排在1月议息之前。纪要是观察窗口，不是终点。对中国时间的读者来说，美东12月30日下午，大约是12月31日凌晨。若页面刷新后仍看不到官方纪要，就说明文本尚未发布，任何“纪要已经说了什么”的转述都还不能当原文用。</p>
+        `
+      },
+      {
+        id: "ch-yields",
+        num: "12",
+        kicker: "市场新闻",
+        readTime: "约 6 分钟",
+        img: "images/eccles-eagle.jpg",
+        alt: "埃克尔斯大楼外墙鹰徽",
+        title: "美元靠近21个月高位，长端美债重新站上5%",
+        summary: "加息新闻落地后，市场继续交易的是2027年还会不会再紧。美元、欧元和10年期美债，把这种预期写成了价格。",
+        fact: "12月23日，美元指数升至106.42附近，欧元兑美元约1.0668，英镑约1.2739；10年期美债收益率升破5.02%。12月30日快照中，DXY约106.8，10年期约5.07%。",
+        html: `
+          <h3>短端听会议，长端听一整年的路径</h3>
+          <p>联邦基金利率上调25个基点，最先反映在短端国债和融资利率上。10年期美债却不是联邦基金的影子。它还要消化增长、通胀预期、期限溢价和国债供给。12月下旬，10年期收益率重新站上5%，12月30日快照在5.07%附近。这比政策利率中枢高出近1个百分点，说明投资者要求的不只是“今晚的隔夜利率”，还包括未来几年通胀和增长的补偿。</p>
+          <p>12月23日，PCE数据公布后收益率上行，和“核心通胀仍热、1月加息更可能”的交易是一致的。若之后通胀回落、增长放缓，长端可以在美联储尚未降息时先下来；若核心通胀黏住，长端也可以在一次加息后继续停在高位。所以“美联储加息，债券价格怎么走”没有单一答案，要看长端原先定价的是什么。</p>
+          <h3>美元指数和欧元，是同一枚硬币的两面</h3>
+          <p>12月23日，美元指数上涨0.3%至106.42，接近21个月高位；欧元下跌0.28%至1.0668美元，英镑跌至1.2739美元。报道称美元当年有望上涨约8.3%，当季上涨约4.9%；欧元则面临2015年以来最差的年度表现之一。到12月30日，本页把DXY记在106.8。假期交易清淡时，点位容易跳，方向却清楚：市场仍按美国利率更高、更久来给美元定价。</p>
+          <p>美元走强对美国通胀有帮助，对其他经济体则是金融条件收紧。欧元区、英国和新兴市场进口能源与原材料时，本币变弱会把美元计价的商品变得更贵。这就是为什么美联储的国内使命，会变成全球市场的共同新闻。</p>
+          <h3>增长数据也在给美元撑腰</h3>
+          <p>同一周，美国三季度GDP最终估计维持年化4.3%，为近三年较快增速。增长强、通胀热、央行还在加息，这三件事叠在一起，通常不利于“美国将很快转向宽松”的交易。CNBC等报道提到，期货市场对1月加息的定价升至约85%，交易员整体预期明年还有两次25个基点的上调，并保留第三次的可能。这与SEP中位数4.6%、上沿接近4.9%是同一方向的故事。</p>
+          <h3>读市场新闻时，把价格和官方文本对上</h3>
+          <p>价格会跑在官方文本前面。声明说通胀仍高，市场就去交易下一次会议；点阵图把2027年中枢抬到4.6%，美元和长端美债就去交易更长的限制期。价格也会过度。一次CPI回落、一次就业走弱，都可能让拥挤的美元多头迅速平仓。所以本页把行情写成快照，而不是预测：它记录2026年末市场如何给“更高更久”定价，不保证下一周仍是这个价。</p>
+        `
+      },
+      {
+        id: "ch-household",
+        num: "13",
+        kicker: "生活传导",
+        readTime: "约 6 分钟",
+        img: "images/eccles-statue.jpg",
+        alt: "埃克尔斯大楼前的雕像",
+        title: "加息怎样进到房贷、信用卡和每月账单",
+        summary: "联邦基金利率不是房贷利率，也不是超市标价。它先改写批发资金价格，再慢慢传到家庭能感觉到的合同和账单上。",
+        fact: "11月CPI同比3.7%，食品同比3.4%，能源同比13.9%。平均时薪同比3.0%。政策利率上调后，浮动利率贷款通常快于固定利率房贷作出反应。",
+        html: `
+          <h3>批发利率先动，零售合同后动</h3>
+          <p>银行间隔夜拆借变贵之后，回购、商业票据和短期国债收益率通常先调整。银行给企业和家庭贷款时，会参考这些批发成本，再加上信用风险和自身费用。所以加息当天，新闻里的4.00%–4.25%不会自动变成你的房贷合同利率。固定利率房贷更多跟着长期国债和按揭抵押市场走，调整可以滞后数周甚至更久；信用卡、房屋净值贷款和部分企业贷款则跟得更快。</p>
+          <p>这也是政策有时滞的原因之一。委员会今天收紧，是希望未来几个季度的需求和价格降温，而不是指望明天早上所有账单同时改写。对家庭来说，体感往往先出现在浮动利率债务，再出现在再融资成本和耐用品贷款，最后才更清楚地进入就业和工资。</p>
+          <h3>通胀本身就是每月账单</h3>
+          <p>沃什在发布会上说，通胀侵蚀人们的幸福感，也让付账变得更难。11月CPI同比3.7%，食品同比3.4%，能源同比13.9%。即便当月汽油大跌，过去一年能源仍大幅上涨。核心通胀停在高位时，房租、保险、外出就餐这些项目会继续挤压实际购买力。加息的政策目标，是让这些价格上涨速度回到2%附近，而不是让物价水平回到多年以前。</p>
+          <p>工资同比上涨3.0%，低于总体CPI的3.7%。若名义工资跟不上物价，实际工资就会缩水。劳动力市场仍有韧性，并不等于每个家庭都感觉宽裕。这也是抗通胀被写成公共目标的原因：通胀不是抽象的指数，而是同一笔收入能买到的东西变少了。</p>
+          <h3>美元和进口商品也会进账单</h3>
+          <p>美元走强会让部分进口商品相对便宜，这是美国通胀能从汇率渠道得到的缓冲。但对依赖进口能源、食品或中间品的其他国家，美元走强可能让账单更贵。同一轮加息，在美国国内和海外家庭那里，体感可以完全不同。读“加息影响民生”时，要先问自己站在哪一种货币收入里。</p>
+          <h3>普通人能用的观察清单</h3>
+          <p>不必每天盯联邦基金。更有用的是四件事：自己的贷款是固定还是浮动；下次再融资或到期续贷大概在什么时候；本地房租和食品价格有没有跟着总体通胀走；就业收入是否稳定。美联储看的是全国的就业和物价，家庭承受的是合同、账单和工资。把这两层分开，就不会把一次25个基点的决议，误读成第二天所有生活成本同步跳升，也不会低估它在随后几个季度里慢慢累积的力量。</p>
         `
       }
     ],
@@ -566,7 +769,9 @@ window.FED_DATA = {
       ["Real GDP 2026 / 2027", "2.9% / 2.5%"],
       ["Longer-run funds rate", "3.4%"]
     ],
-    articlesTitle: "Deep reads",
+    articlesTag: "NEWS & READS",
+    articlesTitle: "Policy and news deep reads",
+    articlesDesc: "Thirteen pieces cover the institution, the tools, the latest data, and the dollar. Open a card for the longer text. Figures are as of 30 December 2026; if the minutes are not out yet, the essay says so.",
     expand: "Read more",
     collapse: "Show less",
     chairsTag: "CHAIRS",
@@ -585,106 +790,307 @@ window.FED_DATA = {
       {
         id: "ch-fed",
         num: "01",
+        kicker: "INSTITUTION",
+        readTime: "6 min",
         img: "images/hero-eccles.jpg",
         alt: "Exterior of the Eccles Building",
         title: "What the Federal Reserve actually does",
         summary: "It is not the Treasury and not a commercial bank. It is the U.S. central-bank system, with a legal job: maximum employment, stable prices, and moderate long-term rates.",
         fact: "The Federal Reserve Act of 1913 created the System. The Board sits in the Eccles Building in Washington; twelve Reserve Banks operate across the country.",
         html: `
-          <p>People often talk as if one chair “sets” the funds rate. The decision body is the <span class="glossary-term" data-term="fomc">FOMC</span>: seven governors, the New York Fed president, and four rotating votes from the other Reserve Bank presidents. Communication can sound personal. The vote is still a committee act.</p>
-          <p>Congress assigned a <span class="glossary-term" data-term="dual">dual mandate</span>: maximum employment and stable prices. Moderate long-term rates are also in the statute, but daily debate almost always orbits the first two. When jobs look weak, easier policy is easier to defend. When inflation stays above target, hikes or delayed cuts become the main story.</p>
-          <p>The Fed also supervises banks, runs payment rails, and acts as lender of last resort. In 2008 and 2020, markets first felt disappearing liquidity, not a 25-basis-point headline. Discount-window loans, swap lines, and emergency facilities sat closer to the scene than the phrase “rate cut.”</p>
-          <p>Independence is the other pillar. The chair is nominated by the president and confirmed by the Senate, on a clock that does not match the election cycle. Independence is not the same as being unsupervised: the chair testifies to Congress and must explain how policy serves the legal goals. Markets often trade that tension between independence and accountability.</p>
+          <h3>Separate three institutions that headlines often merge</h3>
+          <p>News copy often writes the U.S. government, the Treasury, and the Fed as if they were one voice. They are not. The Treasury collects taxes, spends, issues debt, and speaks for exchange-rate policy. Commercial banks take deposits and make loans. The Fed is the central-bank system: it does not write household mortgages or vote the budget, but it can change the price and quantity of reserves and thereby the economy’s funding cost.</p>
+          <p>People often talk as if one chair “sets” the funds rate. The decision body is the <span class="glossary-term" data-term="fomc">FOMC</span>: seven governors, the New York Fed president, and four rotating votes from the other Reserve Bank presidents. Communication can sound personal. The vote is still a committee act. The 9 December 2026 hike was recorded as 12–0, which is closer to the institution than any one press-conference line.</p>
+          <h3>The dual mandate is a legal assignment, not a slogan</h3>
+          <p>Congress assigned a <span class="glossary-term" data-term="dual">dual mandate</span>: maximum employment and stable prices. Moderate long-term rates are also in the statute, but daily debate almost always orbits the first two. Stable prices currently means 2 percent PCE inflation over the longer run. There is no single numeric employment target; the Committee reads unemployment, hiring, wages, participation, and vacancies together.</p>
+          <p>When jobs look weak, easier policy is easier to defend. When inflation stays above target, hikes or delayed cuts become the main story. Late 2026 is an awkward mix: unemployment is near 4.0 percent and the statement said job gains kept pace with the workforce, yet PCE is still 3.8 percent and core PCE is 3.4 percent. For a central bank with a 2 percent goal, the inflation numbers speak louder than a jobless rate that still looks steady.</p>
+          <h3>Supervision, payments, and lender of last resort</h3>
+          <p>The Fed also supervises banks, runs payment rails, and acts as lender of last resort. In 2008 and 2020, markets first felt disappearing liquidity, not a 25-basis-point headline. Discount-window loans, swap lines, and emergency facilities sat closer to the scene than the phrase “rate cut.” Rates decide how expensive money is. These tools decide whether money is there in time.</p>
+          <p>Independence is the other pillar. The chair is nominated by the president and confirmed by the Senate, on a clock that does not match the election cycle. Independence is not the same as being unsupervised: the chair testifies to Congress and must explain how policy serves the legal goals. Markets often trade that tension. In December 2026 Warsh was also asked about outside pressure for easier policy. The institutional answer remains the same: the Committee answers to Congress on jobs and prices, not on a poll or a chosen dollar level.</p>
+          <h3>Three questions that make later stories easier</h3>
+          <p>First, does this move rates, the balance sheet, or emergency liquidity? Second, is it aimed at inflation, jobs, or financial stability? Third, did the words come from the FOMC statement, the chair’s press conference, or one Reserve Bank president? Keep those three apart, and the corridor, the dots, and the dollar stories become easier to read.</p>
         `
       },
       {
         id: "ch-rate",
         num: "02",
+        kicker: "RATES",
+        readTime: "7 min",
         img: "images/fomc-2026.jpg",
         alt: "FOMC meeting in June 2026",
         title: "How a target range becomes the economy’s funding price",
         summary: "The Fed does not set mortgage rates or the dollar exchange rate by decree. It pins the overnight price of reserves, and other rates reprice around that anchor.",
         fact: "On 9 December 2026 the FOMC voted 12–0 to lift the funds target to 4.00%–4.25%. Interest on reserves rose to 4.15%, and the primary credit rate rose to 4.25%.",
         html: `
-          <p>The <span class="glossary-term" data-term="ffr">federal funds rate</span> is the overnight rate on reserve loans between banks. The Committee sets a 25-basis-point target range, not a single print to two decimal places.</p>
-          <p>Today’s framework relies on ample reserves. Banks can leave extra cash at the Fed and earn <span class="glossary-term" data-term="iorb">IORB</span>. Money funds and other eligible firms can place cash in the <span class="glossary-term" data-term="onrrp">overnight reverse repo</span> facility. Those administered rates form the floor of the corridor. The discount window and standing repo facility help cap the top. While reserves stay ample, fed funds usually sit inside the corridor without day-to-day fine-tuning of reserve scarcity.</p>
-          <p>When the target moves, Treasury yields, commercial paper, mortgages, and corporate bonds reprice. They do not move one-for-one. The front end listens to the Fed. The long end also digests growth, inflation expectations, and Treasury supply. That is why a hike can arrive while long yields do not rise in lockstep.</p>
-          <p>For households, transmission lags. Credit cards and some loans move quickly. Fixed-rate mortgages move slowly. Business investment and hiring move slower still. Policy works with lags: a hike decided today may take several quarters to show up fully in prices and jobs.</p>
+          <h3>The Committee sets a band, not a single quote</h3>
+          <p>The <span class="glossary-term" data-term="ffr">federal funds rate</span> is the overnight rate on reserve loans between banks. The Committee sets a 25-basis-point target range, not a single print to two decimal places. After 9 December that band is 4.00 to 4.25 percent. Markets often say “4.125 percent.” That is the midpoint, useful for comparison, not a daily trading instruction from the Fed.</p>
+          <p>Today’s framework relies on <span class="glossary-term" data-term="ample">ample reserves</span>. Banks can leave extra cash at the Fed and earn <span class="glossary-term" data-term="iorb">IORB</span>, 4.15 percent from 10 December. Money funds and other eligible firms can place cash in the <span class="glossary-term" data-term="onrrp">overnight reverse repo</span> facility at 4.00 percent, with a per-counterparty limit of $160 billion a day. Those administered rates form the floor. Primary credit and standing repo, both at 4.25 percent, help cap the top.</p>
+          <h3>Why the Desk does not drain reserves every day</h3>
+          <p>While reserves stay ample, fed funds usually sit inside the corridor without day-to-day fine-tuning of reserve scarcity. The New York Fed’s Open Market Desk is directed to keep the funds rate in the target range. The December implementation note also tells the Desk, when appropriate, to buy Treasury bills and, if needed, other Treasuries with remaining maturities of three years or less to maintain ample reserves; to roll over all Treasury principal; and to reinvest agency principal into bills.</p>
+          <p>That is neither crisis-peak unlimited expansion nor a return to scarce-reserve plumbing. A hike story is incomplete without the implementation note, because the administered rates and daily operations are what keep trades inside the range.</p>
+          <h3>The front end listens first; the long end keeps other books</h3>
+          <p>When the target moves, Treasury yields, commercial paper, mortgages, and corporate bonds reprice. They do not move one-for-one. The front end listens to the Fed. The long end also digests growth, inflation expectations, and Treasury supply. That is why a hike can arrive while long yields do not rise in lockstep. Around 30 December 2026 the 10-year yield was near 5.07 percent, well above the funds range, a sign that the long end was still pricing growth, sticky inflation, and term premium.</p>
+          <p>For households, transmission lags. Credit cards and some loans move quickly. Fixed-rate mortgages move slowly. Business investment and hiring move slower still. Policy works with lags: a hike decided today may take several quarters to show up fully in prices and jobs. That is also why the Committee does not declare victory or defeat on the next CPI print.</p>
+          <h3>Translate the December decision into operating language</h3>
+          <p>The statement said the action supported the dual mandate and a timely return of inflation to 2 percent. The implementation note translated that into rates: IORB 4.15 percent, ON RRP 4.00 percent, standing repo and primary credit 4.25 percent. Read both layers, and a 25-basis-point hike stops looking like a same-day rewrite of every loan contract.</p>
         `
       },
       {
         id: "ch-tools",
         num: "03",
+        kicker: "TOOLKIT",
+        readTime: "7 min",
         img: "images/boardroom.jpg",
         alt: "Board Room inside the Eccles Building",
         title: "The toolkit: rates, plus the balance sheet",
         summary: "The policy rate is the accelerator and brake. The balance sheet is a second valve. QE adds reserves; runoff lets holdings mature without full reinvestment.",
-        fact: "On 23 December 2026, Federal Reserve total assets were about $6.758 trillion, including about $4.61 trillion of Treasuries and $1.87 trillion of agency mortgage-backed securities.",
+        fact: "On 23 December 2026, Federal Reserve total assets were about $6.758 trillion, including about $4.61 trillion of Treasuries and $1.87 trillion of agency MBS. Reserve balances were about $2.95 trillion.",
         html: `
-          <p>When the policy rate is already near zero, further cuts have less room. In crises the Fed turned to large purchases of Treasuries and agency MBS, the program known as <span class="glossary-term" data-term="qe">quantitative easing</span>. Purchases pushed down longer-term yields and added reserves.</p>
-          <p>The reverse is balance-sheet runoff. If maturing principal is not fully reinvested, the portfolio shrinks and reserves decline. Runoff is quieter than a hike, but liquidity-sensitive markets still notice.</p>
-          <p>The December 2026 directive still aims at ample reserves. It tells the Desk to buy Treasury bills when needed to keep reserves ample, and to keep reinvesting agency principal into bills. That is neither crisis-peak unlimited expansion nor a return to scarce-reserve plumbing.</p>
-          <p>The discount window remains the classic way for banks to borrow from the central bank. It still carries some stigma, which is why standing repo facilities exist as a more market-like backstop. One sentence is enough: rates decide how expensive money is; the balance sheet and emergency tools decide whether money is there in time.</p>
+          <h3>Rates price money; the balance sheet sizes it</h3>
+          <p>When the policy rate is already near zero, further cuts have less room. In crises the Fed turned to large purchases of Treasuries and agency MBS, the program known as <span class="glossary-term" data-term="qe">quantitative easing</span>. Purchases pushed down longer-term yields and added reserves. The reverse is runoff. If maturing principal is not fully reinvested, the portfolio shrinks and reserves decline.</p>
+          <p>Runoff is quieter than a hike, but liquidity-sensitive markets still notice. If reserves become scarce, banks hoard cash and repo rates are more likely to press against the top of the corridor. That is why “ample reserves” is an operating statement, not a slogan: rates are still set by administered tools, not by making reserves scarce.</p>
+          <h3>What sat on the 23 December balance sheet</h3>
+          <p>The H.4.1 released on 28 December showed total assets of about $6.758 trillion for the week ended 23 December, up about $8.4 billion from the prior week and about $176.8 billion from a year earlier. Treasury holdings were about $4.61 trillion and agency MBS about $1.87 trillion. Currency in circulation was about $2.53 trillion, overnight reverse repo about $325 billion, the Treasury General Account about $900 billion, and reserve balances about $2.95 trillion.</p>
+          <p>Two points follow. First, Treasuries and MBS are still the bulk of the asset side, so holdings still matter for long rates and mortgage markets. Second, reserves are still measured in trillions, which is not a scarce-reserves world. When a story says the balance sheet rose by a few billion, also check reserves and reverse repo.</p>
+          <h3>The December directive is specific</h3>
+          <p>The December 2026 directive still aims at ample reserves. It tells the Desk, when appropriate, to buy bills and, if needed, other Treasuries with three years or less remaining maturity; to roll over all Treasury principal; and to reinvest all agency principal into bills. That is a safeguard against reserves becoming less than ample, not a restart of crisis QE.</p>
+          <p>The discount window remains the classic way for banks to borrow from the central bank. It still carries some stigma, which is why standing repo exists as a more market-like backstop. From 10 December, both primary credit and standing repo sit at 4.25 percent, aligned with the top of the target range. One sentence is enough: rates decide how expensive money is; the balance sheet and emergency tools decide whether money is there in time.</p>
+          <h3>How to read a “liquidity” headline</h3>
+          <p>If a headline says liquidity is tight, ask whether the problem is price or quantity. Price shows up in fed funds, repo, and credit spreads. Quantity shows up in reserves, reverse repo, the Treasury cash account, and discount-window use. Late 2026 is still an inflation-and-rates story, but the balance sheet has not left the building. It has stepped backstage. If dollars or reserves run short again, the backstage crew is pushed forward immediately.</p>
         `
       },
       {
         id: "ch-dollar",
         num: "04",
+        kicker: "DOLLAR",
+        readTime: "7 min",
         img: "images/eccles-front.jpg",
         alt: "Front facade of the Eccles Building with the U.S. flag",
         title: "Why the dollar shows up in every rate story",
         summary: "The dollar invoices trade, commodities, and a large share of cross-border debt. When U.S. rates move, global capital recalculates whether dollar assets still pay enough.",
-        fact: "On 30 December 2026 the dollar index traded near 106.8, close to a 21-month high, while the 10-year Treasury yield was about 5.07%.",
+        fact: "On 30 December 2026 the dollar index traded near 106.8, close to a 21-month high, while the 10-year Treasury yield was about 5.07%. Warsh said the dollar had appreciated nearly 5 percent on a trade-weighted basis since the September decision.",
         html: `
-          <p>The <span class="glossary-term" data-term="dxy">dollar index</span> measures the dollar against a basket of major currencies. The euro has the largest weight, followed by the yen, sterling, and others. It is not an average of every exchange rate, and it is not the yuan-dollar quote, but it is a useful thermometer for broad dollar momentum.</p>
-          <p>Higher U.S. rates usually raise the relative return on dollar assets and attract inflows, which can firm the currency. If markets come to believe cuts will arrive sooner, the dollar can weaken in advance. FX trades expectations, not only the decision that has already been announced.</p>
+          <h3>The dollar index is not an average of every exchange rate</h3>
+          <p>The <span class="glossary-term" data-term="dxy">dollar index</span> measures the dollar against a basket of major currencies. The euro has the largest weight, followed by the yen, sterling, and others. It is not an average of every exchange rate, and it is not the yuan-dollar quote, but it is a useful thermometer for broad dollar momentum. The Fed itself more often watches a trade-weighted dollar index with a wider set of partners. The two usually move together; the numbers are not interchangeable.</p>
+          <p>Higher U.S. rates usually raise the relative return on dollar assets and attract inflows, which can firm the currency. If markets come to believe cuts will arrive sooner, the dollar can weaken in advance. FX trades expectations, not only the decision that has already been announced. After the December hike, markets kept trading whether 2027 would bring more tightening. That expectation alone can support the dollar before the next statement.</p>
+          <h3>The ways a firmer dollar travels home</h3>
           <p>A stronger dollar travels through several pipes. Imports become cheaper in the United States, which can help disinflation. U.S. exporters find foreign sales harder. Emerging markets with dollar debt see repayment burdens rise when their currencies fall. Because many commodities are priced in dollars, a firmer dollar also squeezes local purchasing power.</p>
-          <p>Separate cyclical strength from structural role. <span class="glossary-term" data-term="reserve">Reserve-currency</span> status rests on Treasury-market depth, legal institutions, and financial plumbing. One FOMC meeting does not rewrite that. The dollar can swing hard in the short run. Whether the world still invoices in dollars is a slower question.</p>
+          <p>At the 9 December press conference, Warsh said the Fed monitors the dollar’s implications for output, employment, and inflation. He noted that since the September rate decision the dollar had appreciated by nearly 5 percent on a trade-weighted basis, putting downward pressure on inflation largely through lower import prices. The dollar is not a Fed target, but it is already on the inflation watch list.</p>
+          <h3>Separate cyclical strength from reserve-currency status</h3>
+          <p>Separate cyclical strength from structural role. <span class="glossary-term" data-term="reserve">Reserve-currency</span> status rests on Treasury-market depth, legal institutions, and financial plumbing. One FOMC meeting does not rewrite that. The dollar can swing hard in the short run. Whether the world still invoices in dollars is a slower question. The 2026 dollar rally is first a story about rate gaps and growth expectations; reserve status is a slower institutional story.</p>
+          <p>Around 23 December the dollar index was already near 106 and a 21-month high, with the euro near $1.0668 and sterling near $1.2739. This page’s 30 December snapshot marks DXY at 106.8. The useful question is not the last tick. It is whether the move came from U.S. rate expectations, haven demand, or trouble in another economy.</p>
+          <h3>For non-U.S. readers, a dollar story is never only FX</h3>
+          <p>A firmer dollar changes import costs, debt burdens, and capital flows. If a firm borrows in dollars and earns local currency, a U.S. hike can raise both the interest bill and the FX burden. Commodity importers can feel a purchasing-power squeeze even if their own central bank did not hike. That is why “the Fed hiked” lands on other countries’ front pages: not because those central banks changed their decision, but because the dollar exports U.S. monetary conditions.</p>
         `
       },
       {
         id: "ch-usdpolicy",
         num: "05",
+        kicker: "POLICY SPLIT",
+        readTime: "6 min",
         img: "images/martin-bldg.jpg",
         alt: "Exterior of the Martin Building",
         title: "Dollar policy is not only the Fed’s job",
         summary: "The Fed leads on interest rates. Exchange-rate language and any intervention tradition sit more with the Treasury. Read monetary policy and FX policy as separate tracks.",
         fact: "The Treasury is responsible for the official U.S. stance on the dollar. The New York Fed can execute FX operations as fiscal agent. The Fed’s legal goals do not include a chosen level for the dollar.",
         html: `
-          <p>Headlines often write “strong dollar” as if it were a Fed target. It is not. The Fed targets jobs and prices. Dollar appreciation can lower import prices and help disinflation; depreciation can lift import costs and make inflation stickier. The exchange rate is a transmission channel, not the legal objective.</p>
-          <p>The Treasury owns the official exchange-rate voice. Strong-dollar language, currency-manipulation assessments, and reports on major trading partners usually come from Treasury. Actual U.S. intervention is rare in the modern era, but the split remains: the central bank manages monetary conditions; Treasury speaks for FX policy.</p>
-          <p>A quieter pipe is the central-bank swap line. When offshore dollar funding seizes up, the Fed can lend dollars to other central banks, which then on-lend at home. That is not “managing the exchange rate.” It is a way to stop a dollar squeeze from feeding back into U.S. financial conditions.</p>
-          <p>When the dollar jumps, ask three questions. Did U.S. rate expectations change? Did haven demand surge? Or did another economy stumble on its own? All three can lift the dollar. The policy meaning is different in each case.</p>
+          <h3>A strong dollar is not the Fed’s legal target</h3>
+          <p>Headlines often write “strong dollar” as if it were a Fed target. It is not. The Fed targets jobs and prices. Dollar appreciation can lower import prices and help disinflation; depreciation can lift import costs and make inflation stickier. The exchange rate is a transmission channel, not the legal objective. Warsh also said the Committee monitors the dollar because it affects output, employment, and inflation, not because the Committee is defending a chosen print.</p>
+          <p>The Treasury owns the official exchange-rate voice. Strong-dollar language, currency-manipulation assessments, and reports on major trading partners usually come from Treasury. Actual U.S. intervention is rare in the modern era, but the split remains: the central bank manages monetary conditions; Treasury speaks for FX policy. The New York Fed can act as fiscal agent in operations. That does not move responsibility for the exchange-rate stance.</p>
+          <h3>Swap lines treat a dollar shortage, not an FX level</h3>
+          <p>A quieter pipe is the <span class="glossary-term" data-term="swap">central-bank swap line</span>. When offshore dollar funding seizes up, the Fed can lend dollars to other central banks, which then on-lend at home. That is not “managing the exchange rate.” It is a way to stop a dollar squeeze from feeding back into U.S. financial conditions. Swap balances on the H.4.1 are usually small; markets watch them when funding is actually tight.</p>
+          <p>If a story mixes swaps and a hike, ask whether the issue is the expected return on dollar assets or a shortage of dollars themselves. The first changes relative yields. The second changes whether dollars are available at all. Both can move dollar assets hard. The policy meaning is different.</p>
+          <h3>Three questions keep every dollar rally from becoming one story</h3>
+          <p>When the dollar jumps, ask three questions. Did U.S. rate expectations change? Did haven demand surge? Or did another economy stumble on its own? All three can lift the dollar. The first often comes with higher Treasury yields. The second can appear when risk assets fall. The third requires a look at the other economy’s growth, politics, or financial stress.</p>
+          <p>The late-2026 main line is closer to the first: inflation is still high, the Committee is still hiking, and the dots lifted the 2027 rate midpoint. Haven demand has not disappeared, but writing every dollar gain as “global fear” misses U.S. monetary conditions. Writing every gain as “the Fed wants a strong dollar” erases the Treasury–Fed split.</p>
+          <h3>A nearly 5 percent trade-weighted rise, placed in the inflation story</h3>
+          <p>A firmer dollar can help disinflation through import prices, but it is not free. Exporters, overseas earnings translation, and some manufacturing orders feel the other side. For the Fed this is an observation, not a dial it can set precisely. For the Treasury, FX language still sits inside trade and alliance politics. Merge the two dialects into “America wants a strong dollar,” and the absence of a DXY target in the FOMC statement will stop making sense.</p>
         `
       },
       {
         id: "ch-read",
         num: "06",
+        kicker: "HOW TO READ",
+        readTime: "7 min",
         img: "images/warsh-press.jpg",
         alt: "Chair Warsh at the 9 December 2026 FOMC press conference",
         title: "How to read an FOMC meeting",
         summary: "The statement is short. Repricing usually comes from changed wording, the dots, and the press conference. A fixed reading order cuts through the noise.",
-        fact: "The December 2026 statement described strong growth and still-elevated inflation. The SEP median for the funds rate at the end of 2027 rose to 4.6%, a sign that officials still saw room for further tightening.",
+        fact: "The December 2026 statement described strong growth and still-elevated inflation. The SEP median for the funds rate at the end of 2027 rose to 4.6%, from 4.1% in September.",
         html: `
-          <p>Start with the decision: hike, cut, or hold, and whether the vote was unanimous. Then compare the statement with the previous one and mark deleted or added sentences. The December 2026 text kept the focus on inflation remaining elevated and on returning inflation to the 2 percent goal in a timely way.</p>
-          <p>Next read the <span class="glossary-term" data-term="sep">Summary of Economic Projections</span> and the dots. The median shows where officials collectively place rates, inflation, unemployment, and growth. The spread shows how aligned the Committee is. The dots are not a promised path, and officials often warn markets not to treat them as a plan.</p>
-          <p>In the press conference, reporters probe the reaction function. If inflation falls faster, would hikes stop? If jobs weaken clearly, would the priority shift? Chairs usually refuse a calendar path, but they do reveal which risk they fear more.</p>
-          <p>Minutes arrive three weeks later and show how many participants held each view. For dollar traders, minutes sometimes confirm whether a move was a one-off or a midpoint in a cycle. The December 2026 minutes are scheduled for 30 December, inside the watch window before the next meeting.</p>
+          <h3>Layer one: the decision, the vote, the statement</h3>
+          <p>Start with the decision: hike, cut, or hold, and whether the vote was unanimous. On 9 December the answer was a 25-basis-point increase to 4 to 4-1/4 percent, by 12–0. Then compare the statement with the previous one. The December text said economic activity is expanding at a strong pace, domestic spending has been resilient, productivity growth is strong, and capital investment is robust. Job gains kept pace with the workforce, and unemployment changed little. It also said inflation remains elevated, that the action would support a timely return to 2 percent, and that the Committee will deliver price stability.</p>
+          <p>Those sentences carry more information than the word “hike.” They tell markets the Committee did not describe jobs as deteriorating, and did not describe inflation as already back on track. Uncertainty remains elevated, in part because of geopolitical developments, but domestic demand was written as resilient. Circle the three judgments on growth, jobs, and inflation before staring at the rate number.</p>
+          <h3>Layer two: the dots are a distribution, not a road</h3>
+          <p>Next read the <span class="glossary-term" data-term="sep">Summary of Economic Projections</span> and the dots. The median shows where officials collectively place rates, inflation, unemployment, and growth. The spread shows how aligned the Committee is. December medians were: 2026 GDP 2.9 percent, unemployment 4.1 percent, PCE 3.7 percent, core PCE 3.3 percent, funds rate 4.1 percent; for 2027, 2.5, 4.2, 2.4, 2.7, and 4.6 percent. The longer-run funds rate rose from 3.2 percent in September to 3.4 percent.</p>
+          <p>The dots are not a promised path, and officials often warn markets not to treat them as a plan. Still, a jump in the 2027 median from 4.1 to 4.6 percent means officials collectively wrote further tightening into next year’s picture. The 2027 central tendency for the funds rate is 4.6 to 4.9 percent, with the top of that band close to three more hikes. A vote can be unanimous while the forecasts split into two camps.</p>
+          <h3>Layer three: the press conference is about the reaction function</h3>
+          <p>In the press conference, reporters probe the reaction function. If inflation falls faster, would hikes stop? If jobs weaken clearly, would the priority shift? Chairs usually refuse a calendar path, but they do reveal which risk they fear more. In December Warsh said the labor market was close to full employment and inflation remained too high. He said the trends going into the meeting showed that further action was needed, so the Committee tightened again by unanimous vote. He also said he did not think the inflation situation was deteriorating, but that the current level was too high.</p>
+          <p>That wording matters. It did not promise another January hike, and it did not say the job was done. Markets then marked up January hike odds. They were trading a door that remained open.</p>
+          <h3>Layer four: the minutes, three weeks later</h3>
+          <p>Minutes arrive three weeks later and show how many participants held each view. For dollar traders, minutes sometimes confirm whether a move was a one-off or a midpoint in a cycle. The December 2026 minutes are scheduled for 2 p.m. Eastern on 30 December, inside the watch window before the next meeting. They record the discussion through 9 December and will not include the November PCE report released afterward. When you read them, remember they are already three weeks old.</p>
         `
       },
       {
         id: "ch-now",
         num: "07",
+        kicker: "YEAR-END",
+        readTime: "6 min",
         img: "images/eccles-1937.jpg",
         alt: "The Eccles Building at its 1937 opening",
         title: "Putting the late-2026 pieces together",
         summary: "Inflation is still above target, growth and jobs have not stalled, and the Committee chose to hike again. The dollar and long Treasuries have already repriced to a higher-for-longer mix.",
-        fact: "November CPI was 3.7% year over year and core CPI 2.9%. November PCE was 3.8% and core PCE 3.4%. November unemployment was 4.0%. Those inflation readings remain well above the 2% goal.",
+        fact: "November CPI was 3.7% year over year and core CPI 2.9%. November PCE was 3.8% and core PCE 3.4%. November unemployment was 4.0%, while payrolls were essentially unchanged. Third-quarter GDP grew at a 4.3% annual rate.",
         html: `
-          <p>Line up the latest prints and the picture is fairly clear. Growth is resilient, unemployment is near 4%, and inflation is still above 3%. For a central bank with a 2% goal, that mix is hard to square with a quick pivot to ease.</p>
-          <p>After the tightening restart in September 2026, the Committee raised rates another 25 basis points in December. Chair Kevin Warsh said inflation was still too high and that current trends pointed to the need for further action. Markets then marked up the odds of another hike in January 2027.</p>
-          <p>A firmer dollar fits that mix: front-end U.S. rate expectations rose, the long end moved back near 5%, and haven demand remained. For non-U.S. assets, funding costs, FX translation, and risk appetite can all shift at once. Inside the United States, higher rates keep leaning on interest-sensitive sectors while adding restraint to inflation.</p>
-          <p>You do not need to forecast the next meeting to use this page. A better drill is: after each release, ask whether it changed the inflation path, the jobs path, or only market positioning. The Fed reacts to the first two. Short-run dollar moves often include the third.</p>
+          <h3>Put growth, jobs, and inflation on one table</h3>
+          <p>Line up the latest prints and the picture is fairly clear. The final third-quarter GDP estimate showed 4.3 percent annualized growth, among the faster readings in three years. November unemployment was 4.0 percent, down from 4.5 percent a year earlier; participation was 61.8 percent. Yet payrolls were essentially unchanged, down 6,000, and September and October were revised down by a combined 78,000. On inflation, November CPI was 3.7 percent and core CPI 2.9 percent; PCE was 3.8 percent and core PCE 3.4 percent. For a central bank with a 2 percent goal, growth and unemployment did not deliver a “must stop now” signal, while inflation was still above 3 percent.</p>
+          <p>That is why the statement could say both that activity was expanding at a strong pace and that inflation remained elevated. Job gains were described as keeping pace with the workforce. In the public 9 December text, the Committee did not treat a near-zero payroll print as a recession signal.</p>
+          <h3>September restarted hikes; December added another</h3>
+          <p>After the tightening restart in September 2026, the Committee raised rates another 25 basis points in December. Chair Kevin Warsh said inflation was still too high and that current trends pointed to the need for further action. The SEP lifted the 2027 funds-rate median from 4.1 percent in September to 4.6 percent, and the longer-run rate from 3.2 to 3.4 percent. Markets then marked up the odds of another hike in January 2027. By late December, futures pricing for a January hike had moved above 80 percent.</p>
+          <p>A firmer dollar fits that mix: front-end U.S. rate expectations rose, the long end moved back near 5 percent, and haven demand remained. For non-U.S. assets, funding costs, FX translation, and risk appetite can all shift at once. Inside the United States, higher rates keep leaning on interest-sensitive sectors while adding restraint to inflation.</p>
+          <h3>The next three weeks will be louder than slogans</h3>
+          <p>The December minutes are scheduled for the afternoon of 30 December Eastern time. After that come the jobs report around 8 January, December CPI on 13 January, the FOMC on 26–27 January, and December PCE on 28 January. You do not need to forecast the next meeting to use this page. A better drill is: after each release, ask whether it changed the inflation path, the jobs path, or only market positioning. The Fed reacts to the first two. Short-run dollar moves often include the third.</p>
+          <p>If core inflation stays above 3 percent and unemployment stays near 4 percent, a sudden pivot to ease is hard to square with the mandate. If jobs weaken clearly and inflation cools faster, the reaction function will be tested again. The late-2026 puzzle is unfinished, but the frame is clear: disinflation is still the main line, resilient growth gives the Committee room to keep tightening, and the dollar carries those U.S. conditions abroad.</p>
+        `
+      },
+      {
+        id: "ch-inflation",
+        num: "08",
+        kicker: "DATA",
+        readTime: "7 min",
+        img: "images/eccles-fountain.jpg",
+        alt: "Courtyard fountain at the Eccles Building",
+        title: "November inflation: CPI fell on the month, core PCE hit a three-year high",
+        summary: "Gasoline pulled monthly CPI below zero. That is not the end of the inflation problem. The Fed watches PCE, especially the core measure that strips out food and energy.",
+        fact: "November CPI fell 0.1% on the month and rose 3.7% over the year; core CPI rose 2.9%. November PCE rose 3.8% and core PCE 3.4%, above forecasts and a three-year high.",
+        html: `
+          <h3>Start with CPI: the monthly drop was mostly gasoline</h3>
+          <p>The Bureau of Labor Statistics reported on 10 December that November CPI fell 0.1 percent after rising 0.4 percent in October and 0.6 percent in September. Over 12 months it still rose 3.7 percent. Core CPI rose 2.9 percent. The monthly decline came mainly from energy: the energy index fell 4.6 percent and gasoline fell 8.6 percent, more than offsetting increases elsewhere. Food rose 0.5 percent, and shelter rose 0.4 percent.</p>
+          <p>It is tempting to read that as inflation turning. The more accurate reading is narrower: volatile energy pulled headline CPI down for one month, while core CPI still rose 0.2 percent and sticky shelter did not cool with gasoline. A 3.7 percent yearly rate is still well above 2 percent. One month of cheaper gasoline can improve the headline. It rarely rewrites policy by itself.</p>
+          <h3>Then read PCE: the Committee’s main ruler</h3>
+          <p>The Fed’s preferred gauge is <span class="glossary-term" data-term="pce">PCE</span>, published by the Bureau of Economic Analysis. November PCE rose 3.8 percent from a year earlier, above the 3.7 percent forecast; October was revised up to 3.9 percent. Core PCE rose 3.4 percent, above the 3.3 percent forecast, and reached a three-year high. After the 23 December release, Treasury yields rose and the 10-year yield moved above 5.02 percent.</p>
+          <p>PCE and CPI often diverge because the baskets, weights, and methods differ. Shelter weighs more heavily in CPI; medical care and some services are treated differently in PCE. That is why “monthly CPI fell” and “yearly core PCE rose” can both be true. Before a inflation headline is allowed to rewrite the Fed story, check which ruler it used.</p>
+          <h3>Why the core reading matters more than the headline</h3>
+          <p>Headline inflation is easily pushed around by energy and food. Core inflation sits closer to wages, rents, and services. Core PCE at 3.4 percent means underlying pressure is still there even if gasoline keeps falling. At the press conference Warsh called inflation too high and said the Committee needed confidence that underlying inflation was moving to the goal at sufficient speed. A hotter core print makes that confidence harder to assemble.</p>
+          <p>In the SEP, the median 2026 projections for PCE and core PCE were 3.7 and 3.3 percent, easing to 2.4 and 2.7 percent in 2027. November core PCE was already 3.4 percent, so the year-end inflation job is not light. If December data in January stay hot, the bar for a January hike stays low. If core cools clearly, the market’s “back-to-back hike” pricing can loosen.</p>
+          <h3>Translate an inflation headline into a policy question</h3>
+          <p>Read inflation in four steps. First, is it CPI or PCE, yearly or monthly? Second, did the move come from energy or from the core? Third, did it change the current level or the path for the next few months? Fourth, is it large enough to change the Committee’s 2027 rate midpoint? In the November set, the striking number was core PCE, not one negative month of CPI.</p>
+        `
+      },
+      {
+        id: "ch-jobs",
+        num: "09",
+        kicker: "DATA",
+        readTime: "6 min",
+        img: "images/powell-press.jpg",
+        alt: "A Federal Reserve press-conference setting",
+        title: "Unemployment at 4.0%, payrolls barely changed: how to read the labor market",
+        summary: "A steady unemployment rate does not automatically mean hiring is strong. The November jobs report put a decent jobless rate and a near-zero payroll print on the same page.",
+        fact: "On 4 December 2026 the BLS reported that November payrolls fell by 6,000 and unemployment was 4.0%. A year earlier unemployment was 4.5%. Average hourly earnings rose 3.0% over the year.",
+        html: `
+          <h3>Two surveys, two stories</h3>
+          <p>The jobs report comes from a household survey and an establishment survey. In November the unemployment rate was 4.0 percent and the number of unemployed people was 6.9 million. Both changed little and were lower than a year earlier, when the rate was 4.5 percent and unemployment was 7.8 million. Participation was 61.8 percent and the employment-population ratio 59.3 percent. From the jobless rate alone, the labor market still looks tight and steady.</p>
+          <p>The establishment survey showed another face: payrolls fell by 6,000, which the BLS called essentially unchanged. Average monthly gains over the prior 12 months had been 67,000. Health care added 17,000 jobs, slower than its 30,000 monthly average over the year; manufacturing added 13,000. September and October were revised down by a combined 78,000. Read only the unemployment rate and hiring looks easy. Read only payrolls and hiring looks stalled. Both belong in the same paragraph.</p>
+          <h3>Why the statement still said job gains kept pace</h3>
+          <p>The 9 December FOMC statement said job gains had kept pace with the workforce and that unemployment had changed little. That fits a 4.0 percent jobless rate. At the press conference Warsh also described a labor market close to full employment and said the Committee had not over-read recent readings. In other words, at the December hike the Committee put inflation ahead of a 6,000 payroll decline.</p>
+          <p>That does not make jobs irrelevant. If later reports show hiring stalled and unemployment rising, the dual-mandate balance will shift. The SEP median has unemployment at 4.1 percent in the fourth quarter of 2026 and 4.2 percent in 2027, so officials already assume a slight rise, still inside what they treat as a relatively stable range.</p>
+          <h3>Wages are still rising, without looking runaway</h3>
+          <p>Average hourly earnings rose 0.2 percent in November to $38.10, and 3.0 percent over the year. Yearly wage growth is still firmer than many pre-pandemic norms, but it is not reaccelerating in a way that by itself explains core inflation. For the Fed, wages are one clue to sticky inflation, not the only one. Rents, services, and firms’ pricing power matter too.</p>
+          <p>Initial jobless claims around mid-December were still low, about 181,000 in one week. That is not a picture of mass layoffs. The current mix looks more like this: unemployment is still low, hiring has slowed sharply, and inflation has not returned to target. That mix lets the Committee keep talking about disinflation, and it requires the Committee to keep watching whether slower hiring becomes deterioration.</p>
+          <h3>Why the next jobs report sits in front of the meeting</h3>
+          <p>The December jobs report will arrive before the January FOMC. If payrolls stay near zero and unemployment rises through 4.2 percent, markets will reopen the question of whether the Committee can keep hiking along the dots. If unemployment stays near 4 percent and inflation stays hot, a jobs report alone is unlikely to stop tightening. Read jobs by checking unemployment, payrolls, wages, and revisions, then decide whether the print changed “is the labor market out of balance?” or only one day’s trading mood.</p>
+        `
+      },
+      {
+        id: "ch-dots",
+        num: "10",
+        kicker: "DOT PLOT",
+        readTime: "6 min",
+        img: "images/fomc-2026.jpg",
+        alt: "FOMC meeting scene",
+        title: "A 12–0 vote looked tidy. The dots were almost split down the middle",
+        summary: "A unanimous hike only means nobody dissented from today’s move. On whether 2027 brings two more hikes or three, officials’ own projections were nearly two camps.",
+        fact: "In the December SEP the median funds rate for the end of 2027 was 4.6%, with a central tendency of 4.6% to 4.9%. In September the 2027 median was 4.1%. Eighteen participants submitted projections.",
+        html: `
+          <h3>A unanimous vote is not a single path</h3>
+          <p>The 9 December statement was 12–0. That covers only whether to hike 25 basis points today. The dots ask something else: where each participant thinks the year-end rate should sit under policy they themselves see as appropriate. Eighteen participants submitted December projections. The medians put the funds rate at 4.1 percent at the end of 2026, 4.6 percent in 2027, 4.1 percent in 2028, 3.6 percent in 2029, and 3.4 percent in the longer run.</p>
+          <p>Compared with September, the changes sit in 2027 and the longer run. The September 2027 median was 4.1 percent, near the level already reached; December lifted it to 4.6 percent. The longer-run rate rose from 3.2 to 3.4 percent. Growth forecasts also rose: 2026 GDP from 2.3 to 2.9 percent, 2027 from 2.4 to 2.5 percent. For inflation, the 2027 PCE median rose from 2.3 to 2.4 percent and core PCE from 2.5 to 2.7 percent. The Committee saw stronger growth and a slower core disinflation, and it lifted the rate path.</p>
+          <h3>The median hides how close the top of the range already is</h3>
+          <p>The 2027 central tendency for the funds rate is 4.6 to 4.9 percent. About 4.6 percent corresponds to two more hikes from the current midpoint; about 4.9 percent corresponds to three. Market and research counts of the dots showed the two-hike and three-hike camps nearly equal, with only one participant seeing a lower rate at the end of 2027. The unanimous statement sounds like a wall. The dots are a narrow seam: if one more official had switched to three hikes, the median itself could have stepped up.</p>
+          <p>That is why traders flip to the dots as soon as they finish the statement. The statement says what happened today. The dots say where officials placed next year. Both can be true: today’s hike was necessary, and next year’s path is still disputed.</p>
+          <h3>The chair does not submit a dot, and still has a stance</h3>
+          <p>Warsh did not submit a dot like the other participants, but the press conference was not empty of information. He said the median participant expected an appropriate funds rate of 4.6 percent at the end of next year, and he stressed that inflation was too high and further action was needed. One of the chair’s jobs is to explain the median, not to draw a personal dot. Markets listen for whether the Committee as a whole still thinks restrictive policy has to last longer.</p>
+          <h3>Use the dots without being ruled by them</h3>
+          <p>The dots have three proper uses. First, did the median move? Second, did the range narrow or widen? Third, do they point the same way as the statement and the press conference? They cannot precisely forecast one meeting. Officials themselves say the projections rest on policy each person thinks appropriate, not on a voted Committee plan. The most useful message in the December 2026 chart is that disinflation is unfinished, the 2027 rate midpoint has been lifted, and the Committee is almost evenly split between two more hikes and three.</p>
+        `
+      },
+      {
+        id: "ch-minutes",
+        num: "11",
+        kicker: "MINUTES",
+        readTime: "6 min",
+        img: "images/boardroom.jpg",
+        alt: "Board Room of the Federal Reserve",
+        title: "30 December minutes: the argument the statement omitted arrives in the afternoon",
+        summary: "The minutes are longer than the statement, and older. They record the discussion through 9 December and will not include the November PCE report released later. Read them for disagreement, not for a new decision.",
+        fact: "The December minutes are scheduled for 2:00 p.m. Eastern on 30 December 2026. As of that evening in China time, the official 9 December minutes text was not yet posted. The next FOMC is 26–27 January 2027.",
+        html: `
+          <h3>What minutes can and cannot do</h3>
+          <p>The FOMC statement is a few paragraphs. The minutes write the discussion as “most,” “many,” “some,” and “a few.” They do not name speakers, but they show how wide a view was. The December statement already told markets the Committee hiked 25 basis points, inflation was still high, and growth was strong. What the minutes can add is whether anyone argued for a 50-basis-point move, whether anyone wanted to wait until January, and how worried the room was about slower hiring.</p>
+          <p>They cannot deliver a new rate decision or rewrite the published dots. The meeting ended on 9 December; November PCE arrived on 23 December. Even hawkish minutes would describe a discussion held before that inflation print. A three-year-high core reading is information for the January meeting, not for a document about early December.</p>
+          <h3>Four questions for today’s release</h3>
+          <p>First, did more participants say a move larger than 25 basis points could be considered if inflation data disappointed? The October minutes said a couple of participants noted that an increase of more than 25 basis points could warrant consideration at the next meeting if incoming inflation data were unfavorable. If that group grew in December, markets will read upside risk for January or later.</p>
+          <p>Second, was January written as the natural next step, or as a meeting that still needed more data? By late December, futures already priced a January hike above 80 percent, so a simple confirmation has limited surprise value. What can still move the dollar and Treasuries is evidence that the Committee wanted to slow down, or to speed up.</p>
+          <p>Third, jobs. November payrolls were essentially unchanged and unemployment was still 4.0 percent. If the minutes describe the labor market as broadly balanced and warn against over-reading recent prints, the inflation-first line looks clearer. If more participants started to worry about stalled hiring, the January bar will be reassessed.</p>
+          <p>Fourth, was the 2027 split written into the prose? The dots already show a 4.6 percent median and a top of the central tendency near 4.9 percent. If the minutes say many officials thought restraint had to last longer, that adds tone to the median.</p>
+          <h3>The calendar does not end with the minutes</h3>
+          <p>After the January rotation, the voting Reserve Bank presidents change, so the Committee that decides on 27 January is not identical to the one whose debate is being published. The jobs report around 8 January and CPI on 13 January both land before that meeting. The minutes are a watch window, not the finish line. For readers on China time, 2 p.m. Eastern on 30 December is the early hours of 31 December. If a refresh still shows no official minutes, the text is not out, and any paraphrase of “what the minutes said” is not yet a primary source.</p>
+        `
+      },
+      {
+        id: "ch-yields",
+        num: "12",
+        kicker: "MARKETS",
+        readTime: "6 min",
+        img: "images/eccles-eagle.jpg",
+        alt: "Eagle emblem on the Eccles Building",
+        title: "The dollar near a 21-month high, and the long bond back above 5%",
+        summary: "After the hike headline, markets kept trading whether 2027 would bring more restraint. The dollar, the euro, and the 10-year yield wrote that expectation as prices.",
+        fact: "On 23 December the dollar index rose to about 106.42, the euro to about $1.0668, and sterling to about $1.2739; the 10-year yield moved above 5.02%. This page’s 30 December snapshot marks DXY near 106.8 and the 10-year near 5.07%.",
+        html: `
+          <h3>The front end hears the meeting; the long end hears the year</h3>
+          <p>A 25-basis-point funds-rate increase shows up first in bills and funding rates. The 10-year yield is not a shadow of fed funds. It also digests growth, inflation expectations, term premium, and Treasury supply. In late December the 10-year yield moved back above 5 percent; this page’s 30 December snapshot is about 5.07 percent. That is nearly a full percentage point above the policy midpoint, a sign that investors wanted compensation for more than tonight’s overnight rate. They wanted compensation for inflation and growth over the next several years.</p>
+          <p>After the 23 December PCE release, yields rose in a trade that fit “core inflation is still hot, a January hike is more likely.” If inflation later cools and growth slows, the long end can fall before the Fed cuts. If core inflation sticks, the long end can stay high after a hike. “The Fed hiked, so what happens to bond prices?” has no single answer. It depends on what the long end had already priced.</p>
+          <h3>The dollar index and the euro are two sides of one coin</h3>
+          <p>On 23 December the dollar index rose 0.3 percent to 106.42, near a 21-month high; the euro fell 0.28 percent to $1.0668 and sterling fell to $1.2739. Reports said the dollar was on track for a gain of about 8.3 percent for the year and about 4.9 percent for the quarter, while the euro faced one of its worst yearly performances since 2015. This page marks DXY at 106.8 on 30 December. Holiday trading is thin and prints can jump, but the direction was clear: markets were still pricing a higher-for-longer U.S. rate path into the dollar.</p>
+          <p>A firmer dollar can help U.S. disinflation. For other economies it is tighter financial conditions. When the euro area, the UK, or emerging markets import energy and raw materials, a weaker local currency makes dollar-priced goods more expensive. That is how a domestic Fed mandate becomes a shared global headline.</p>
+          <h3>Growth data also propped up the dollar</h3>
+          <p>In the same week, the final third-quarter GDP estimate held at 4.3 percent annualized, among the faster readings in three years. Strong growth, hot inflation, and a hiking central bank usually work against the trade that “America will ease soon.” Reports noted that futures priced about an 85 percent chance of a January hike, with traders broadly expecting two more quarter-point increases next year and leaving room for a third. That points the same way as an SEP median of 4.6 percent and a central-tendency top near 4.9 percent.</p>
+          <h3>Match market prices to official text</h3>
+          <p>Prices run ahead of official text. The statement says inflation is still high, and markets trade the next meeting. The dots lift the 2027 midpoint to 4.6 percent, and the dollar and long Treasuries trade a longer restrictive period. Prices can also overshoot. One cooler CPI or one weaker jobs report can force a crowded dollar long to cover quickly. That is why this page writes market levels as a snapshot, not a forecast: it records how late 2026 priced “higher for longer,” not a promise that next week’s print will match.</p>
+        `
+      },
+      {
+        id: "ch-household",
+        num: "13",
+        kicker: "HOUSEHOLDS",
+        readTime: "6 min",
+        img: "images/eccles-statue.jpg",
+        alt: "Statue outside the Eccles Building",
+        title: "How a hike reaches mortgages, credit cards, and the monthly bill",
+        summary: "The funds rate is not a mortgage rate and not a supermarket price. It first rewrites wholesale funding costs, then slowly reaches the contracts and bills households feel.",
+        fact: "November CPI rose 3.7% over the year, food 3.4%, and energy 13.9%. Average hourly earnings rose 3.0%. After a policy-rate increase, floating-rate loans usually react faster than fixed-rate mortgages.",
+        html: `
+          <h3>Wholesale rates move first; retail contracts follow</h3>
+          <p>After overnight bank funding becomes more expensive, repo, commercial paper, and bill yields usually adjust first. When banks lend to firms and households, they start from those wholesale costs and add credit risk and their own expenses. So on hike day, the 4.00–4.25 percent headline does not automatically become the rate on a mortgage contract. Fixed-rate mortgages follow long Treasuries and the mortgage-backed market more closely, and can lag by weeks or longer. Credit cards, home-equity lines, and some business loans move faster.</p>
+          <p>That lag is one reason policy works slowly. The Committee tightens today in the hope that demand and prices cool over coming quarters, not because every bill should rewrite tomorrow morning. For households, the first sensation often appears in floating-rate debt, then in refinancing costs and durable-goods loans, and only later more clearly in jobs and wages.</p>
+          <h3>Inflation itself is the monthly bill</h3>
+          <p>At the press conference Warsh said inflation erodes people’s sense of well-being and makes it harder to pay bills. November CPI was up 3.7 percent from a year earlier, food 3.4 percent, and energy 13.9 percent. Even after a large monthly drop in gasoline, energy was still sharply higher over the year. When core inflation stays high, rent, insurance, and eating out keep squeezing real purchasing power. The policy goal of a hike is to bring the pace of those price increases back toward 2 percent, not to restore the price level of many years ago.</p>
+          <p>Wages rose 3.0 percent over the year, slower than the 3.7 percent CPI. If nominal pay lags prices, real wages shrink. A resilient labor market does not mean every household feels comfortable. That is why disinflation is a public goal: inflation is not an abstract index. It is the same paycheck buying less.</p>
+          <h3>The dollar and imported goods also enter the bill</h3>
+          <p>A firmer dollar can make some imported goods cheaper, which is the FX cushion U.S. inflation can receive. For other countries that import energy, food, or intermediate goods, a firmer dollar can make the bill more expensive. The same hike can feel entirely different to a household earning dollars and a household earning another currency. When a story says “the hike hits daily life,” first ask which currency the paycheck is in.</p>
+          <h3>A household watch list that does not require staring at fed funds</h3>
+          <p>You do not need to watch the funds rate every day. Four questions are more useful: is the loan fixed or floating; when does refinancing or rollover arrive; are local rents and food prices moving with headline inflation; is job income stable? The Fed watches national employment and prices. Households live inside contracts, bills, and wages. Keep those layers apart, and a 25-basis-point decision will not be misread as every living cost jumping the next morning — or underestimated as it accumulates over the following quarters.</p>
         `
       }
     ],

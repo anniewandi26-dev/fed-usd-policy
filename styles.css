@@ -500,8 +500,39 @@ img {
   text-align: justify;
 }
 
+.articles-section {
+  padding: 8px 0 0;
+  scroll-margin-top: 118px;
+}
+
+.articles-intro {
+  margin: 16px 16px 0;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+}
+
+.article-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  color: var(--gold);
+}
+
+.article-content h3 {
+  font-size: 15px;
+  font-weight: 800;
+  margin: 4px 0 10px;
+  color: var(--text-primary);
+}
+
 .article-content.collapsed {
-  max-height: 220px;
+  max-height: 280px;
   overflow: hidden;
   position: relative;
 }

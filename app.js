@@ -150,7 +150,7 @@
 
   function renderArticles() {
     const copy = t();
-    $("articles").innerHTML = copy.articles.map((article) => {
+    $("articlesList").innerHTML = copy.articles.map((article) => {
       const open = state.expanded.has(article.id);
       return (
         '<article class="article-card" id="' + article.id + '">' +
@@ -159,6 +159,7 @@
             '<div class="article-num-badge">' + article.num + "</div>" +
           "</div>" +
           '<div class="article-body">' +
+            '<div class="article-meta"><span>' + article.kicker + "</span><span>" + article.readTime + "</span></div>" +
             '<h2 class="article-title">' + article.title + "</h2>" +
             '<p class="article-summary">' + article.summary + "</p>" +
             '<div class="article-content' + (open ? "" : " collapsed") + '" data-article="' + article.id + '">' +
@@ -274,6 +275,9 @@
     $("sepTag").textContent = copy.sepTag;
     $("sepTitle").textContent = copy.sepTitle;
     $("sepDesc").textContent = copy.sepDesc;
+    $("articlesTag").textContent = copy.articlesTag;
+    $("articlesTitle").textContent = copy.articlesTitle;
+    $("articlesDesc").textContent = copy.articlesDesc;
     $("pathTag").textContent = copy.pathTag;
     $("pathTitle").textContent = copy.pathTitle;
     $("pathDesc").textContent = copy.pathDesc;
@@ -511,7 +515,7 @@
       renderChecks();
     });
 
-    $("articles").addEventListener("click", (event) => {
+    $("articlesList").addEventListener("click", (event) => {
       const term = event.target.closest(".glossary-term");
       if (term) {
         openTerm(term.dataset.term);

@@ -7,7 +7,7 @@
   <title>美联储及美元政策</title>
   <meta name="description" content="A bilingual mobile reader on the Federal Reserve, the dollar, and how U.S. monetary policy is implemented." />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23090c12'/><text x='32' y='40' text-anchor='middle' font-size='26' fill='%23f59e0b' font-family='Georgia,serif'>$</text></svg>" />
-  <link rel="stylesheet" href="styles.css?v=20261230c" />
+  <link rel="stylesheet" href="styles.css?v=20261230d" />
 </head>
 <body>
   <div class="reading-progress-track" aria-hidden="true">
@@ -185,7 +185,14 @@
       <div class="check-list" id="checkList"></div>
     </section>
 
-    <div class="articles-container" id="articles"></div>
+    <section class="articles-section" id="articles">
+      <div class="articles-intro">
+        <span class="panel-tag" id="articlesTag"></span>
+        <h2 class="panel-title" id="articlesTitle"></h2>
+        <p class="panel-desc" id="articlesDesc"></p>
+      </div>
+      <div class="articles-container" id="articlesList"></div>
+    </section>
 
     <section class="panel-box" id="chairs">
       <div class="panel-header">
@@ -241,7 +248,7 @@
     <button class="sheet-close" id="sheetClose" type="button"></button>
   </aside>
 
-  <script src="data.js?v=20261230c"></script>
-  <script src="app.js?v=20261230c"></script>
+  <script src="data.js?v=20261230d"></script>
+  <script src="app.js?v=20261230d"></script>
 </body>
 </html>
