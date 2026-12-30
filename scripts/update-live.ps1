@@ -6,12 +6,15 @@ if (Test-Path $outPath) {
   $prev = Get-Content $outPath -Raw -Encoding UTF8 | ConvertFrom-Json
 }
 
+$script:curlBin = if (Get-Command curl.exe -ErrorAction SilentlyContinue) { "curl.exe" } else { "curl" }
+$script:tempDir = [IO.Path]::GetTempPath()
+
 function Get-RemoteText([string]$url) {
   $lastError = "Download failed: $url"
   for ($attempt = 1; $attempt -le 2; $attempt++) {
-    $tmp = Join-Path $env:TEMP ("fed-live-" + [guid]::NewGuid().ToString() + ".txt")
+    $tmp = Join-Path $script:tempDir ("fed-live-" + [guid]::NewGuid().ToString() + ".txt")
     try {
-      & curl.exe -fsSL -A "Mozilla/5.0" --max-time 18 $url -o $tmp
+      & $script:curlBin -fsSL -A "Mozilla/5.0" --max-time 18 $url -o $tmp
       if ($LASTEXITCODE -eq 0 -and (Test-Path $tmp) -and (Get-Item $tmp).Length -gt 0) {
         return [IO.File]::ReadAllText($tmp)
       }
