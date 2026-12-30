@@ -294,8 +294,8 @@
         ? ("利率区间 " + rateText(live.fundsLow) + "–" + rateText(live.fundsHigh) + "%，美元指数 " + Number(live.dxy).toFixed(2))
         : ("Funds range " + rateText(live.fundsLow) + "–" + rateText(live.fundsHigh) + "%, dollar index " + Number(live.dxy).toFixed(2));
       copy.snapshotNote = zh
-        ? ("首页指标每日自动更新。利率截至 " + live.fundsDate + "；PCE 为 " + monthLabel(live.pceMonth, "zh") + "同比；失业率为 " + monthLabel(live.unemploymentMonth, "zh") + "；美元指数为 " + live.dxyDate + " 报价；10年期美债为 " + live.ust10yDate + " 收盘；资产负债表为 " + live.balanceDate + " H.4.1。深读文章仍按写作当日的新闻背景展开。本页用于学习，不构成投资建议。")
-        : ("Dashboard figures refresh every day. Rates as of " + live.fundsDate + "; PCE is " + monthLabel(live.pceMonth, "en") + " year-over-year; unemployment is " + monthLabel(live.unemploymentMonth, "en") + "; the dollar index is the " + live.dxyDate + " quote; the 10-year yield is the " + live.ust10yDate + " close; the balance sheet is the " + live.balanceDate + " H.4.1. Deep reads stay tied to the news backdrop of the day they were written. This page is for learning, not investment advice.");
+        ? ("首页指标读取最新公开数据。利率截至 " + live.fundsDate + "；PCE 为 " + monthLabel(live.pceMonth, "zh") + "同比；失业率为 " + monthLabel(live.unemploymentMonth, "zh") + "；美元指数为 " + live.dxyDate + " 报价；10年期美债为 " + live.ust10yDate + " 收盘；资产负债表为 " + live.balanceDate + " H.4.1。深读文章仍按写作当日的新闻背景展开。本页用于学习，不构成投资建议。")
+        : ("Dashboard figures use the latest published snapshot. Rates as of " + live.fundsDate + "; PCE is " + monthLabel(live.pceMonth, "en") + " year-over-year; unemployment is " + monthLabel(live.unemploymentMonth, "en") + "; the dollar index is the " + live.dxyDate + " quote; the 10-year yield is the " + live.ust10yDate + " close; the balance sheet is the " + live.balanceDate + " H.4.1. Deep reads stay tied to the news backdrop of the day they were written. This page is for learning, not investment advice.");
       copy.macros = [
         { label: zh ? "联邦基金利率" : "Fed funds target", value: rateText(live.fundsLow) + "–" + rateText(live.fundsHigh) + "%", sub: fundsAction(live, lang), tone: "gold" },
         { label: zh ? "PCE 通胀" : "PCE inflation", value: Number(live.pce).toFixed(1) + "%", sub: zh ? (monthLabel(live.pceMonth, "zh") + "同比 · 核心 " + Number(live.corePce).toFixed(1) + "%") : (monthLabel(live.pceMonth, "en") + " y/y · core " + Number(live.corePce).toFixed(1) + "%"), tone: "red" },
@@ -344,8 +344,8 @@
         [zh ? ("资产负债表（" + live.balanceDate + "）") : ("Balance sheet (" + live.balanceDate + ")"), zh ? (Number(live.balanceSheetT).toFixed(3) + " 万亿美元") : ("$" + Number(live.balanceSheetT).toFixed(3) + " trillion")]
       ];
       copy.sources = zh
-        ? "首页数字每日自动更新，来源包括纽约联储、FRED、BEA、BLS、美联储 H.4.1、美国财政部收益率曲线，以及美元指数公开报价。深读文章保留写作当日的背景。"
-        : "Dashboard figures refresh daily from the New York Fed, FRED, BEA, BLS, the Fed H.4.1, the U.S. Treasury yield curve, and a public dollar-index quote. Deep reads keep the backdrop of the day they were written.";
+        ? "首页数字来自最新公开快照，来源包括纽约联储、FRED、BEA、BLS、美联储 H.4.1、美国财政部收益率曲线，以及美元指数公开报价。深读文章保留写作当日的背景。"
+        : "Dashboard figures come from the latest published snapshot: the New York Fed, FRED, BEA, BLS, the Fed H.4.1, the U.S. Treasury yield curve, and a public dollar-index quote. Deep reads keep the backdrop of the day they were written.";
     });
   }
 
