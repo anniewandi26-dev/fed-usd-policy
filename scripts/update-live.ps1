@@ -205,6 +205,31 @@ try {
   Write-Warning "Primary credit fallback: $($_.Exception.Message)"
 }
 
+if ($script:fredDown) {
+  try {
+    $calendar = Get-RemoteText "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    $notes = [regex]::Matches($calendar, 'href="(/newsevents/pressreleases/monetary\d{8}a1\.htm)"') | ForEach-Object { $_.Groups[1].Value } | Select-Object -Unique
+    if (-not $notes) { throw "No implementation note links found" }
+    $notePath = $notes | Sort-Object -Descending | Select-Object -First 1
+    $note = Get-PlainText (Get-RemoteText ("https://www.federalreserve.gov" + $notePath))
+    $iorb = [regex]::Match($note, "interest rate paid on reserve balances (?:to|at) ([0-9.]+) percent")
+    $rrp = [regex]::Match($note, "reverse repurchase agreement operations at an offering rate of ([0-9.]+) percent")
+    $srf = [regex]::Match($note, "standing overnight repurchase agreement operations at a rate of ([0-9.]+) percent")
+    $credit = [regex]::Match($note, "primary credit rate to ([0-9.]+) percent")
+    if (-not $iorb.Success -or -not $rrp.Success -or -not $credit.Success) { throw "Implementation note rates not found" }
+    $live.iorb = [double]$iorb.Groups[1].Value
+    $live.onRrp = [double]$rrp.Groups[1].Value
+    $live.primaryCredit = [double]$credit.Groups[1].Value
+    $live.srf = if ($srf.Success) { [double]$srf.Groups[1].Value } else { [double]$credit.Groups[1].Value }
+    $live.iorbDate = [regex]::Match($notePath, "monetary(\d{4})(\d{2})(\d{2})").Groups[1].Value + "-" + [regex]::Match($notePath, "monetary(\d{4})(\d{2})(\d{2})").Groups[2].Value + "-" + [regex]::Match($notePath, "monetary(\d{4})(\d{2})(\d{2})").Groups[3].Value
+    Assert-Range $live.iorb 0 20 "iorb"
+    Assert-Range $live.onRrp 0 20 "onRrp"
+    Assert-Range $live.primaryCredit 0 20 "primaryCredit"
+  } catch {
+    Write-Warning "Implementation note fallback: $($_.Exception.Message)"
+  }
+}
+
 try {
   $pce = Get-YoY "PCEPI"
   $core = Get-YoY "PCEPILFE"
@@ -251,7 +276,22 @@ try {
     $live.unemploymentMonth = "{0}-{1:D2}" -f $period.Groups[2].Value, (Get-MonthNumber $period.Groups[1].Value)
     Assert-Range $live.unemployment 0 25 "unemployment"
   } catch {
-    Write-Warning "Unemployment fallback: $($_.Exception.Message)"
+    Write-Warning "BLS page fallback: $($_.Exception.Message)"
+    try {
+      $payload = '{"seriesid":["LNS14000000"],"latest":true}'
+      $tmp = Join-Path $script:tempDir ("fed-bls-" + [guid]::NewGuid().ToString() + ".json")
+      & $script:curlBin --http1.1 -fsSL -A "Mozilla/5.0" --max-time 25 -H "Content-Type: application/json" -d $payload "https://api.bls.gov/publicAPI/v2/timeseries/data/" -o $tmp
+      if ($LASTEXITCODE -ne 0) { throw "BLS API download failed" }
+      $bls = Get-Content $tmp -Raw | ConvertFrom-Json
+      Remove-Item $tmp -Force
+      $point = $bls.Results.series[0].data | Select-Object -First 1
+      if (-not $point) { throw "BLS API returned no unemployment point" }
+      $live.unemployment = [double]$point.value
+      $live.unemploymentMonth = "{0}-{1}" -f $point.year, $point.period.Substring(1, 2)
+      Assert-Range $live.unemployment 0 25 "unemployment"
+    } catch {
+      Write-Warning "Unemployment fallback: $($_.Exception.Message)"
+    }
   }
 }
 
