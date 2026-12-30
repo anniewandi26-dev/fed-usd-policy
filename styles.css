@@ -1122,3 +1122,249 @@ img {
 .article-card {
   scroll-margin-top: 118px;
 }
+
+html.i18n-pending .app-shell,
+html.i18n-pending .landing,
+html.i18n-pending .bottom-dock,
+html.i18n-pending .reading-progress-track {
+  visibility: hidden;
+}
+
+.boot-gate,
+.enter-gate {
+  position: fixed;
+  inset: 0;
+  display: none;
+  place-items: center;
+  background: #06080d;
+  z-index: 3000;
+}
+
+html.i18n-pending .boot-gate,
+.enter-gate.is-open {
+  display: grid;
+}
+
+.boot-spinner {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 3px solid rgba(245, 158, 11, 0.18);
+  border-top-color: var(--gold);
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.landing-body {
+  min-height: 100vh;
+  background: #06080d;
+}
+
+.landing {
+  position: relative;
+  min-height: 100vh;
+  max-width: 480px;
+  margin: 0 auto;
+  overflow: hidden;
+  color: #f8fafc;
+}
+
+.landing-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.landing-shade {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(6, 8, 13, 0.42) 0%, rgba(6, 8, 13, 0.72) 42%, rgba(6, 8, 13, 0.94) 100%);
+}
+
+.landing-top,
+.landing-main {
+  position: relative;
+  z-index: 1;
+}
+
+.landing-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 18px 0;
+}
+
+.landing-main {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: calc(100vh - 72px);
+  padding: 28px 20px 32px;
+}
+
+.landing-kicker {
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+}
+
+.landing-title {
+  margin-top: 10px;
+  font-size: 34px;
+  line-height: 1.15;
+  font-weight: 800;
+}
+
+.landing-slogan {
+  margin-top: 14px;
+  color: #fde68a;
+  font-size: 22px;
+  line-height: 1.35;
+  font-weight: 700;
+}
+
+.landing-lead {
+  margin-top: 12px;
+  color: #dbe4f0;
+  font-size: 15px;
+}
+
+.landing-points {
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.landing-points li {
+  position: relative;
+  padding: 8px 0 8px 18px;
+  color: #e2e8f0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.landing-points li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 16px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+
+.landing-cta {
+  margin-top: 22px;
+  width: 100%;
+  border: 0;
+  border-radius: 14px;
+  padding: 14px 16px;
+  background: linear-gradient(90deg, #f59e0b, #fbbf24);
+  color: #1f1302;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.landing-note {
+  margin-top: 12px;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.lang-btn {
+  max-width: 148px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lang-sheet {
+  position: fixed;
+  left: 50%;
+  bottom: 0;
+  transform: translate(-50%, 110%);
+  width: min(480px, 100%);
+  max-height: 78vh;
+  overflow: auto;
+  background: #101722;
+  border-top: 1px solid var(--border-gold);
+  border-radius: 18px 18px 0 0;
+  padding: 16px 16px calc(18px + env(safe-area-inset-bottom));
+  z-index: 1200;
+  transition: transform 0.22s ease;
+}
+
+.lang-sheet.is-open {
+  transform: translate(-50%, 0);
+}
+
+.lang-sheet-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.lang-follow,
+.lang-choice {
+  width: 100%;
+  text-align: left;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  border-radius: 12px;
+  padding: 10px 12px;
+  cursor: pointer;
+}
+
+.lang-follow {
+  margin-bottom: 10px;
+  border-color: var(--border-gold);
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.lang-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.lang-choice.is-active {
+  border-color: var(--border-gold);
+  background: var(--gold-soft);
+  color: var(--gold);
+}
+
+html.is-rtl .brand-box,
+html.is-rtl .landing-main,
+html.is-rtl .article-body,
+html.is-rtl .panel-box,
+html.is-rtl .hero-overlay {
+  text-align: right;
+}
+
+html.is-rtl .landing-points li {
+  padding: 8px 18px 8px 0;
+}
+
+html.is-rtl .landing-points li::before {
+  left: auto;
+  right: 0;
+}
+
+html.is-rtl .lang-follow,
+html.is-rtl .lang-choice,
+html.is-rtl .chair-card {
+  text-align: right;
+}

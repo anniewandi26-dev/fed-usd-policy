@@ -1,7 +1,7 @@
 (function () {
   const data = window.FED_DATA;
   const state = {
-    lang: localStorage.getItem("fedLang") === "en" ? "en" : "zh",
+    lang: "en",
     expanded: new Set(),
     openPath: 0,
     openYear: "2026",
@@ -9,11 +9,16 @@
     quizPicks: {},
     quizRevealed: false,
     preset: "now",
-    simTouched: false
+    simTouched: false,
+    live: null
   };
 
   const $ = (id) => document.getElementById(id);
-  const t = () => data[state.lang];
+  const t = () => (window.FED_LOCALES && window.FED_LOCALES[state.lang]) || data[state.lang] || data.en;
+
+  function fmt(template, map) {
+    return String(template || "").replace(/\{(\w+)\}/g, (_, key) => (map[key] == null ? "" : map[key]));
+  }
 
   function toneClass(tone) {
     if (tone === "green") return "text-green";
@@ -231,25 +236,48 @@
     $("quizReset").classList.toggle("hidden", !state.quizRevealed);
     $("quizScoreBadge").textContent = state.quizRevealed
       ? copy.quizScore + " " + quizScore() + "/" + copy.quizQuestions.length
-      : copy.quizQuestions.length + (state.lang === "en" ? " Qs" : " 题");
+      : copy.quizQuestions.length + " " + copy.quizUnit;
   }
 
-  function monthLabel(ym, lang) {
+  function monthLabel(ym, copy) {
     const month = Number(String(ym).slice(5, 7));
-    const en = ["", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-    return lang === "en" ? en[month] : month + "月";
+    return (copy.monthsShort && copy.monthsShort[month - 1]) || String(month);
+  }
+
+  function monthLong(ym, copy) {
+    const month = Number(String(ym).slice(5, 7));
+    return (copy.months && copy.months[month - 1]) || monthLabel(ym, copy);
+  }
+
+  function shortDate(iso, copy) {
+    return fmt(copy.live.dateShort, {
+      month: monthLabel(iso, copy),
+      day: Number(String(iso).slice(8, 10))
+    });
+  }
+
+  function fomcRange(live, copy) {
+    const start = live.nextFomcStart;
+    const end = live.nextFomcEnd;
+    if (String(start).slice(5, 7) === String(end).slice(5, 7)) {
+      return fmt(copy.live.rangeShort, {
+        month: monthLabel(start, copy),
+        start: Number(String(start).slice(8, 10)),
+        end: Number(String(end).slice(8, 10))
+      });
+    }
+    return shortDate(start, copy) + "–" + shortDate(end, copy);
   }
 
   function rateText(value) {
     return Number(value).toFixed(2);
   }
 
-  function fundsAction(live, lang) {
-    const month = Number(String(live.fundsChangeDate).slice(5, 7));
-    const day = Number(String(live.fundsChangeDate).slice(8, 10));
-    if (live.fundsChange === "up") return lang === "en" ? ("Raised on " + monthLabel(live.fundsChangeDate, "en") + " " + day) : (month + "月" + day + "日上调");
-    if (live.fundsChange === "down") return lang === "en" ? ("Lowered on " + monthLabel(live.fundsChangeDate, "en") + " " + day) : (month + "月" + day + "日下调");
-    return lang === "en" ? "Target range unchanged" : "目标区间维持不变";
+  function fundsAction(live, copy) {
+    const date = shortDate(live.fundsChangeDate, copy);
+    if (live.fundsChange === "up") return fmt(copy.live.raisedOn, { date: date });
+    if (live.fundsChange === "down") return fmt(copy.live.loweredOn, { date: date });
+    return copy.live.unchanged;
   }
 
   function nearDollarHigh(live) {
@@ -258,6 +286,9 @@
 
   function refreshLiveCopy(live) {
     const snap = data.snapshot;
+    const copy = t();
+    const pack = copy.live;
+    if (!pack) return;
     const mid = (Number(live.fundsLow) + Number(live.fundsHigh)) / 2;
     const balance = Math.round(Number(live.balanceSheetT) * 100) / 100;
     const other = Math.max(0, Number(live.balanceSheetT) - Number(live.treasuriesT) - Number(live.mbsT));
@@ -265,12 +296,8 @@
     const mbsShare = Number(live.balanceSheetT) ? (Number(live.mbsT) / Number(live.balanceSheetT)) * 100 : 0;
     const otherShare = Math.max(0, 100 - tsyShare - mbsShare);
     const gap = (Number(live.pce) - 2).toFixed(1);
-    const nextStart = live.nextFomcStart;
-    const nextEnd = live.nextFomcEnd;
-    const nextZh = Number(nextStart.slice(5, 7)) + "月" + Number(nextStart.slice(8, 10)) + "–" + Number(nextEnd.slice(8, 10)) + "日";
-    const nextEn = monthLabel(nextStart, "en") + " " + Number(nextStart.slice(8, 10)) + "–" + Number(nextEnd.slice(8, 10));
-    const dollarZh = nearDollarHigh(live) ? "接近21个月高位" : ("最新报价 · " + live.dxyDate);
-    const dollarEn = nearDollarHigh(live) ? "Near a 21-month high" : ("Latest quote · " + live.dxyDate);
+    const bal = Number(live.balanceSheetT).toFixed(3);
+    const range = fomcRange(live, copy);
 
     snap.asOf = live.asOf;
     snap.fundsLow = Number(live.fundsLow);
@@ -286,71 +313,81 @@
     snap.ust10y = Number(live.ust10y);
     snap.balanceSheetT = Number(live.balanceSheetT);
 
-    ["zh", "en"].forEach((lang) => {
-      const copy = data[lang];
-      const zh = lang === "zh";
-      copy.heroKicker = zh ? ("政策数据 · " + live.asOf) : ("POLICY DATA · " + live.asOf);
-      copy.heroHeading = zh
-        ? ("利率区间 " + rateText(live.fundsLow) + "–" + rateText(live.fundsHigh) + "%，美元指数 " + Number(live.dxy).toFixed(2))
-        : ("Funds range " + rateText(live.fundsLow) + "–" + rateText(live.fundsHigh) + "%, dollar index " + Number(live.dxy).toFixed(2));
-      copy.snapshotNote = zh
-        ? ("首页指标每日自动更新。利率截至 " + live.fundsDate + "；PCE 为 " + monthLabel(live.pceMonth, "zh") + "同比；失业率为 " + monthLabel(live.unemploymentMonth, "zh") + "；美元指数为 " + live.dxyDate + " 报价；10年期美债为 " + live.ust10yDate + " 收盘；资产负债表为 " + live.balanceDate + " H.4.1。深读文章仍按写作当日的新闻背景展开。本页用于学习，不构成投资建议。")
-        : ("Dashboard figures refresh every day. Rates as of " + live.fundsDate + "; PCE is " + monthLabel(live.pceMonth, "en") + " year-over-year; unemployment is " + monthLabel(live.unemploymentMonth, "en") + "; the dollar index is the " + live.dxyDate + " quote; the 10-year yield is the " + live.ust10yDate + " close; the balance sheet is the " + live.balanceDate + " H.4.1. Deep reads stay tied to the news backdrop of the day they were written. This page is for learning, not investment advice.");
-      copy.macros = [
-        { label: zh ? "联邦基金利率" : "Fed funds target", value: rateText(live.fundsLow) + "–" + rateText(live.fundsHigh) + "%", sub: fundsAction(live, lang), tone: "gold" },
-        { label: zh ? "PCE 通胀" : "PCE inflation", value: Number(live.pce).toFixed(1) + "%", sub: zh ? (monthLabel(live.pceMonth, "zh") + "同比 · 核心 " + Number(live.corePce).toFixed(1) + "%") : (monthLabel(live.pceMonth, "en") + " y/y · core " + Number(live.corePce).toFixed(1) + "%"), tone: "red" },
-        { label: zh ? "失业率" : "Unemployment", value: Number(live.unemployment).toFixed(1) + "%", sub: zh ? (monthLabel(live.unemploymentMonth, "zh") + " · 最新公布") : (monthLabel(live.unemploymentMonth, "en") + " · latest release"), tone: "green" },
-        { label: zh ? "美元指数 DXY" : "Dollar index DXY", value: Number(live.dxy).toFixed(2), sub: zh ? dollarZh : dollarEn, tone: "gold" },
-        { label: zh ? "10年期美债" : "10-year Treasury", value: Number(live.ust10y).toFixed(2) + "%", sub: zh ? (live.ust10yDate + " 收盘") : (live.ust10yDate + " close"), tone: "gold" },
-        { label: zh ? "资产负债表" : "Balance sheet", value: (zh ? "" : "$") + Number(live.balanceSheetT).toFixed(3) + "T", sub: zh ? (live.balanceDate + " H.4.1") : ("H.4.1 on " + live.balanceDate), tone: "muted" }
-      ];
-      copy.ticker = zh
-        ? ["联邦基金 " + rateText(live.fundsLow) + "–" + rateText(live.fundsHigh) + "%", "IORB " + rateText(live.iorb) + "%", "PCE " + Number(live.pce).toFixed(1) + "%", "核心 PCE " + Number(live.corePce).toFixed(1) + "%", "失业率 " + Number(live.unemployment).toFixed(1) + "%", "DXY " + Number(live.dxy).toFixed(2), "10年期 " + Number(live.ust10y).toFixed(2) + "%", "资产负债表 " + Number(live.balanceSheetT).toFixed(3) + "万亿", "下次 FOMC " + nextZh]
-        : ["Fed funds " + rateText(live.fundsLow) + "–" + rateText(live.fundsHigh) + "%", "IORB " + rateText(live.iorb) + "%", "PCE " + Number(live.pce).toFixed(1) + "%", "Core PCE " + Number(live.corePce).toFixed(1) + "%", "Unemployment " + Number(live.unemployment).toFixed(1) + "%", "DXY " + Number(live.dxy).toFixed(2), "10-year " + Number(live.ust10y).toFixed(2) + "%", "Balance sheet $" + Number(live.balanceSheetT).toFixed(3) + "T", "Next FOMC " + nextEn];
-      copy.mandateBars = [
-        { label: zh ? "PCE 同比" : "PCE y/y", value: Number(live.pce), max: Math.max(5, Math.ceil(Number(live.pce) + 0.5)), target: 2, tone: "red", note: zh ? ("高于 2% 目标 " + gap + " 个百分点") : (gap + " points above the 2% goal") },
-        { label: zh ? "核心 PCE" : "Core PCE", value: Number(live.corePce), max: Math.max(5, Math.ceil(Number(live.corePce) + 0.5)), target: 2, tone: "gold", note: zh ? "仍明显高于目标" : "Still well above target" },
-        { label: zh ? "失业率" : "Unemployment", value: Number(live.unemployment), max: 8, target: null, tone: "green", note: zh ? "没有单一法定目标，只作对照" : "No legal numeric goal; shown only as a contrast" }
-      ];
-      if (Number(live.pce) <= 2) copy.mandateBars[0].note = zh ? "已回到 2% 目标附近或下方" : "At or below the 2% goal";
-      if (Number(live.corePce) <= 2.2) copy.mandateBars[1].note = zh ? "已接近 2% 目标" : "Close to the 2% goal";
-      copy.simPresets = copy.simPresets.map((preset) => {
-        if (preset.id === "now") return { id: "now", label: preset.label, rate: mid, inflation: Number(live.pce), balance: balance };
-        if (preset.id === "hike") return { id: "hike", label: preset.label, rate: mid + 0.25, inflation: Number(live.pce), balance: balance };
-        if (preset.id === "cool") return { id: "cool", label: preset.label, rate: mid, inflation: 2.4, balance: balance };
-        if (preset.id === "ease") return { id: "ease", label: preset.label, rate: Math.max(0.125, mid - 1), inflation: Number(live.pce), balance: 8.2 };
-        return preset;
-      });
-      copy.corridor = [
-        { label: copy.corridor[0].label, value: Number(live.srf), role: copy.corridor[0].role },
-        { label: copy.corridor[1].label, value: Number(live.fundsHigh), role: copy.corridor[1].role },
-        { label: copy.corridor[2].label, value: Number(live.iorb), role: copy.corridor[2].role },
-        { label: copy.corridor[3].label, value: Number(live.fundsLow), role: copy.corridor[3].role },
-        { label: copy.corridor[4].label, value: Number(live.onRrp), role: copy.corridor[4].role }
-      ];
-      copy.holdingsTitle = zh ? (Number(live.balanceSheetT).toFixed(3) + " 万亿主要装了什么") : ("What sits inside $" + Number(live.balanceSheetT).toFixed(3) + " trillion");
-      copy.holdingsDesc = zh ? (live.balanceDate + " H.4.1：国债和机构按揭支持证券仍是资产负债表的主体。") : ("The " + live.balanceDate + " H.4.1 still shows Treasuries and agency mortgage-backed securities as the bulk of the portfolio.");
-      copy.holdings = [
-        { label: copy.holdings[0].label, value: zh ? (Number(live.treasuriesT).toFixed(2) + " 万亿") : ("$" + Number(live.treasuriesT).toFixed(2) + " trillion"), share: Number(tsyShare.toFixed(1)) },
-        { label: copy.holdings[1].label, value: zh ? (Number(live.mbsT).toFixed(2) + " 万亿") : ("$" + Number(live.mbsT).toFixed(2) + " trillion"), share: Number(mbsShare.toFixed(1)) },
-        { label: copy.holdings[2].label, value: zh ? ("约 " + other.toFixed(2) + " 万亿") : ("About $" + other.toFixed(2) + " trillion"), share: Number(otherShare.toFixed(1)) }
-      ];
-      copy.toolsRows = [
-        [copy.toolsRows[0][0], rateText(live.fundsLow) + "% – " + rateText(live.fundsHigh) + "%"],
-        [copy.toolsRows[1][0], rateText(live.iorb) + "%"],
-        [copy.toolsRows[2][0], rateText(live.onRrp) + "%"],
-        [copy.toolsRows[3][0], rateText(live.srf) + "%"],
-        [copy.toolsRows[4][0], rateText(live.primaryCredit) + "%"],
-        [zh ? ("资产负债表（" + live.balanceDate + "）") : ("Balance sheet (" + live.balanceDate + ")"), zh ? (Number(live.balanceSheetT).toFixed(3) + " 万亿美元") : ("$" + Number(live.balanceSheetT).toFixed(3) + " trillion")]
-      ];
-      copy.sources = zh
-        ? "首页数字每日自动更新，来源包括纽约联储、FRED、BEA、BLS、美联储 H.4.1、美国财政部收益率曲线，以及美元指数公开报价。深读文章保留写作当日的背景。"
-        : "Dashboard figures refresh daily from the New York Fed, FRED, BEA, BLS, the Fed H.4.1, the U.S. Treasury yield curve, and a public dollar-index quote. Deep reads keep the backdrop of the day they were written.";
+    copy.heroKicker = fmt(pack.heroKicker, { asOf: live.asOf });
+    copy.heroHeading = fmt(pack.heroHeading, {
+      low: rateText(live.fundsLow),
+      high: rateText(live.fundsHigh),
+      dxy: Number(live.dxy).toFixed(2)
     });
+    copy.snapshotNote = fmt(pack.snapshotNote, {
+      fundsDate: live.fundsDate,
+      pceMonth: monthLong(live.pceMonth, copy),
+      jobMonth: monthLong(live.unemploymentMonth, copy),
+      dxyDate: live.dxyDate,
+      ustDate: live.ust10yDate,
+      balanceDate: live.balanceDate
+    });
+    copy.macros = [
+      { label: pack.fundsLabel, value: rateText(live.fundsLow) + "–" + rateText(live.fundsHigh) + "%", sub: fundsAction(live, copy), tone: "gold" },
+      { label: pack.pceLabel, value: Number(live.pce).toFixed(1) + "%", sub: fmt(pack.pceSub, { month: monthLabel(live.pceMonth, copy), core: Number(live.corePce).toFixed(1) }), tone: "red" },
+      { label: pack.jobLabel, value: Number(live.unemployment).toFixed(1) + "%", sub: fmt(pack.jobSub, { month: monthLabel(live.unemploymentMonth, copy) }), tone: "green" },
+      { label: pack.dxyLabel, value: Number(live.dxy).toFixed(2), sub: nearDollarHigh(live) ? pack.dxyHigh : fmt(pack.dxyQuote, { date: live.dxyDate }), tone: "gold" },
+      { label: pack.ustLabel, value: Number(live.ust10y).toFixed(2) + "%", sub: fmt(pack.ustSub, { date: live.ust10yDate }), tone: "gold" },
+      { label: pack.balLabel, value: fmt(pack.balValue, { value: bal }), sub: fmt(pack.balSub, { date: live.balanceDate }), tone: "muted" }
+    ];
+    copy.ticker = [
+      fmt(pack.tickerFunds, { low: rateText(live.fundsLow), high: rateText(live.fundsHigh) }),
+      fmt(pack.tickerIorb, { iorb: rateText(live.iorb) }),
+      fmt(pack.tickerPce, { pce: Number(live.pce).toFixed(1) }),
+      fmt(pack.tickerCore, { core: Number(live.corePce).toFixed(1) }),
+      fmt(pack.tickerJob, { job: Number(live.unemployment).toFixed(1) }),
+      fmt(pack.tickerDxy, { dxy: Number(live.dxy).toFixed(2) }),
+      fmt(pack.tickerUst, { ust: Number(live.ust10y).toFixed(2) }),
+      fmt(pack.tickerBal, { bal: bal }),
+      fmt(pack.tickerFomc, { range: range })
+    ];
+    copy.mandateBars = [
+      { label: pack.pceBar, value: Number(live.pce), max: Math.max(5, Math.ceil(Number(live.pce) + 0.5)), target: 2, tone: "red", note: fmt(pack.gapAbove, { gap: gap }) },
+      { label: pack.coreBar, value: Number(live.corePce), max: Math.max(5, Math.ceil(Number(live.corePce) + 0.5)), target: 2, tone: "gold", note: pack.coreHigh },
+      { label: pack.jobBar, value: Number(live.unemployment), max: 8, target: null, tone: "green", note: pack.jobNote }
+    ];
+    if (Number(live.pce) <= 2) copy.mandateBars[0].note = pack.gapAt;
+    if (Number(live.corePce) <= 2.2) copy.mandateBars[1].note = pack.coreNear;
+    copy.simPresets = copy.simPresets.map((preset) => {
+      if (preset.id === "now") return { id: "now", label: preset.label, rate: mid, inflation: Number(live.pce), balance: balance };
+      if (preset.id === "hike") return { id: "hike", label: preset.label, rate: mid + 0.25, inflation: Number(live.pce), balance: balance };
+      if (preset.id === "cool") return { id: "cool", label: preset.label, rate: mid, inflation: 2.4, balance: balance };
+      if (preset.id === "ease") return { id: "ease", label: preset.label, rate: Math.max(0.125, mid - 1), inflation: Number(live.pce), balance: 8.2 };
+      return preset;
+    });
+    copy.corridor = [
+      { label: copy.corridor[0].label, value: Number(live.srf), role: copy.corridor[0].role },
+      { label: copy.corridor[1].label, value: Number(live.fundsHigh), role: copy.corridor[1].role },
+      { label: copy.corridor[2].label, value: Number(live.iorb), role: copy.corridor[2].role },
+      { label: copy.corridor[3].label, value: Number(live.fundsLow), role: copy.corridor[3].role },
+      { label: copy.corridor[4].label, value: Number(live.onRrp), role: copy.corridor[4].role }
+    ];
+    copy.holdingsTitle = fmt(pack.holdingsTitle, { bal: bal });
+    copy.holdingsDesc = fmt(pack.holdingsDesc, { date: live.balanceDate });
+    copy.holdings = [
+      { label: copy.holdings[0].label, value: fmt(pack.trillion, { value: Number(live.treasuriesT).toFixed(2) }), share: Number(tsyShare.toFixed(1)) },
+      { label: copy.holdings[1].label, value: fmt(pack.trillion, { value: Number(live.mbsT).toFixed(2) }), share: Number(mbsShare.toFixed(1)) },
+      { label: copy.holdings[2].label, value: fmt(pack.aboutTrillion, { value: other.toFixed(2) }), share: Number(otherShare.toFixed(1)) }
+    ];
+    copy.toolsRows = [
+      [copy.toolsRows[0][0], rateText(live.fundsLow) + "% – " + rateText(live.fundsHigh) + "%"],
+      [copy.toolsRows[1][0], rateText(live.iorb) + "%"],
+      [copy.toolsRows[2][0], rateText(live.onRrp) + "%"],
+      [copy.toolsRows[3][0], rateText(live.srf) + "%"],
+      [copy.toolsRows[4][0], rateText(live.primaryCredit) + "%"],
+      [fmt(pack.toolsBalLabel, { date: live.balanceDate }), fmt(pack.toolsBalValue, { value: bal })]
+    ];
+    copy.sources = pack.sources;
   }
 
   function applyLive(live) {
     if (!live || live.fundsLow == null || live.pce == null || live.dxy == null || live.ust10y == null || live.balanceSheetT == null) return;
+    state.live = live;
     refreshLiveCopy(live);
     applyCopy();
     if (!state.simTouched) applyPreset("now");
@@ -368,11 +405,15 @@
 
   function applyCopy() {
     const copy = t();
-    document.documentElement.lang = state.lang === "en" ? "en" : "zh-CN";
+    window.FED_I18N.applyDocument(state.lang);
     document.title = copy.pageTitle;
     $("brandBadge").textContent = copy.brandBadge;
     $("brandTitle").textContent = copy.brandTitle;
-    $("langBtn").textContent = copy.langBtn;
+    $("langBtn").textContent = window.FED_I18N.meta(state.lang).native;
+    $("langSheetTitle").textContent = copy.langLabel;
+    $("followIpBtn").textContent = copy.followIp;
+    $("langSheetClose").textContent = copy.sheetClose;
+    renderLangGrid();
     $("heroImg").alt = copy.heroAlt;
     $("heroFallbackTag").textContent = copy.heroFallback;
     $("heroKicker").textContent = copy.heroKicker;
@@ -595,11 +636,43 @@
     setActivePill(current);
   }
 
+  function renderLangGrid() {
+    $("langGrid").innerHTML = window.FED_I18N.langs.map((item) => (
+      '<button class="lang-choice' + (item.code === state.lang ? " is-active" : "") + '" type="button" data-lang="' + item.code + '">' +
+        item.native +
+      "</button>"
+    )).join("");
+  }
+
+  function openLang() {
+    $("langSheet").classList.add("is-open");
+    $("sheetBackdrop").classList.add("is-open");
+  }
+
+  function closeLang() {
+    $("langSheet").classList.remove("is-open");
+    if (!$("glossarySheet").classList.contains("is-open")) {
+      $("sheetBackdrop").classList.remove("is-open");
+    }
+  }
+
+  async function useLang(code) {
+    await window.FED_I18N.loadLocale(code);
+    state.lang = (window.FED_LOCALES && window.FED_LOCALES[code]) ? code : "en";
+    if (state.live) refreshLiveCopy(state.live);
+    applyCopy();
+  }
+
   function bindEvents() {
-    $("langBtn").addEventListener("click", () => {
-      state.lang = state.lang === "zh" ? "en" : "zh";
-      localStorage.setItem("fedLang", state.lang);
-      applyCopy();
+    $("langBtn").addEventListener("click", openLang);
+    $("langSheetClose").addEventListener("click", closeLang);
+    $("langGrid").addEventListener("click", (event) => {
+      const btn = event.target.closest("[data-lang]");
+      if (!btn) return;
+      useLang(btn.dataset.lang).then(closeLang);
+    });
+    $("followIpBtn").addEventListener("click", () => {
+      window.FED_I18N.detect({}).then((code) => useLang(code)).then(closeLang);
     });
 
     ["sliderRate", "sliderInflation", "sliderBalance"].forEach((id) => {
@@ -699,9 +772,15 @@
     });
 
     $("sheetClose").addEventListener("click", closeTerm);
-    $("sheetBackdrop").addEventListener("click", closeTerm);
+    $("sheetBackdrop").addEventListener("click", () => {
+      closeTerm();
+      closeLang();
+    });
     document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") closeTerm();
+      if (event.key === "Escape") {
+        closeTerm();
+        closeLang();
+      }
     });
 
     window.addEventListener("scroll", () => {
@@ -710,9 +789,23 @@
     }, { passive: true });
   }
 
-  bindImageFallback($("heroImg"), $("heroFallback"));
-  bindEvents();
-  applyCopy();
-  loadLive();
-  updateProgress();
+  async function boot() {
+    const code = await window.FED_I18N.ready({ allowPass: true, allowQuery: true });
+    await useLang(code);
+    bindImageFallback($("heroImg"), $("heroFallback"));
+    bindEvents();
+    loadLive();
+    updateProgress();
+    document.documentElement.classList.remove("i18n-pending");
+  }
+
+  boot().catch(() => {
+    useLang("en").finally(() => {
+      bindImageFallback($("heroImg"), $("heroFallback"));
+      bindEvents();
+      loadLive();
+      updateProgress();
+      document.documentElement.classList.remove("i18n-pending");
+    });
+  });
 })();
