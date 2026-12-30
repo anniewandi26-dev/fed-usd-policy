@@ -48,48 +48,6 @@ window.FED_LOCALES["sw"] = {
                        "tone":  "muted"
                    }
                ],
-    "pills":  [
-                  {
-                      "id":  "overview",
-                      "label":  "Muhtasari"
-                  },
-                  {
-                      "id":  "mandate",
-                      "label":  "Mamlaka"
-                  },
-                  {
-                      "id":  "simulator",
-                      "label":  "Maabara"
-                  },
-                  {
-                      "id":  "tools",
-                      "label":  "Zana"
-                  },
-                  {
-                      "id":  "path",
-                      "label":  "Njia"
-                  },
-                  {
-                      "id":  "timeline",
-                      "label":  "RATIBA YA WAKATI"
-                  },
-                  {
-                      "id":  "articles",
-                      "label":  "Soma"
-                  },
-                  {
-                      "id":  "quiz",
-                      "label":  "Maswali"
-                  },
-                  {
-                      "id":  "chairs",
-                      "label":  "VITI"
-                  },
-                  {
-                      "id":  "glossary",
-                      "label":  "Masharti"
-                  }
-              ],
     "ticker":  [
                    "Fedha za kulishwa 4.00–4.25%",
                    "IORB 4.15%",
@@ -342,24 +300,6 @@ window.FED_LOCALES["sw"] = {
                               "explain":  "Nguvu zote tatu zinaweza kuinua dola. Maana ya sera ni tofauti: viwango vya U.S., mtiririko wa hifadhi, au shida nyingine ya uchumi."
                           }
                       ],
-    "dock":  [
-                 {
-                     "id":  "overview",
-                     "label":  "Nyumbani"
-                 },
-                 {
-                     "id":  "simulator",
-                     "label":  "Maabara"
-                 },
-                 {
-                     "id":  "articles",
-                     "label":  "Soma"
-                 },
-                 {
-                     "id":  "quiz",
-                     "label":  "Maswali"
-                 }
-             ],
     "chairTap":  "Gonga kadi kwa kile ambacho kipindi hicho kiliacha nyuma",
     "chairsTapHint":  "Fungua kadi ili kuona chaguo muhimu za umiliki huo.",
     "simTag":  "MAABABU YA SERA",
@@ -508,7 +448,6 @@ window.FED_LOCALES["sw"] = {
     "sheetClose":  "Funga",
     "footer":  "Ukurasa huu unakusanya vyanzo vya umma kueleza mamlaka ya Fed, zana za viwango na jukumu la dola. Takwimu hubadilika matoleo rasmi yanaposasishwa. Hakuna kitu hapa ni uwekezaji, biashara, au ushauri wa kisheria.",
     "sourcesLabel":  "Vyanzo vikuu",
-    "sources":  "Takwimu za dashibodi husasishwa kila siku kutoka New York Fed, FRED, BEA, BLS, Fed H.4.1, U.S. Treasury yield curve, na nukuu ya faharasa ya dola ya umma.",
     "articles":  [
                      {
                          "id":  "ch-fed",
@@ -890,5 +829,365 @@ window.FED_LOCALES["sw"] = {
                  "toolsBalLabel":  "Salio ({date})",
                  "toolsBalValue":  "${value} trilioni",
                  "sources":  "Takwimu za dashibodi husasishwa kila siku kutoka New York Fed, FRED, BEA, BLS, Fed H.4.1, U.S. Treasury yield curve, na nukuu ya faharasa ya dola ya umma. Usomaji wa kina huweka historia ya siku iliyoandikwa."
-             }
+             },
+    "pills":  [
+                  {
+                      "id":  "overview",
+                      "label":  "Muhtasari"
+                  },
+                  {
+                      "id":  "catalog",
+                      "label":  "Yaliyomo"
+                  },
+                  {
+                      "id":  "mandate",
+                      "label":  "Sera ya Marekani"
+                  },
+                  {
+                      "id":  "fx",
+                      "label":  "Sarafu"
+                  },
+                  {
+                      "id":  "cbanks",
+                      "label":  "Benki kuu"
+                  },
+                  {
+                      "id":  "commod",
+                      "label":  "Bidhaa"
+                  },
+                  {
+                      "id":  "flows",
+                      "label":  "Akiba"
+                  },
+                  {
+                      "id":  "articles",
+                      "label":  "Soma"
+                  },
+                  {
+                      "id":  "quiz",
+                      "label":  "Maswali"
+                  }
+              ],
+    "dock":  [
+                 {
+                     "id":  "overview",
+                     "label":  "Mwanzo"
+                 },
+                 {
+                     "id":  "catalog",
+                     "label":  "Yaliyomo"
+                 },
+                 {
+                     "id":  "flows",
+                     "label":  "Dunia"
+                 },
+                 {
+                     "id":  "articles",
+                     "label":  "Soma"
+                 }
+             ],
+    "catalogTag":  "KATALOGU",
+    "catalogTitle":  "Soma kwa katalogi kwanza, kisha ufungue maelezo",
+    "catalogDesc":  "Ukurasa umegawanywa katika vikundi vitano. Ya kwanza ni jinsi Fed inavyoamua. Ya pili ni jinsi dola inavyosafiri. Ya tatu inashughulikia sarafu zingine, benki kuu na bidhaa. Ya nne inashikilia kusoma kwa muda mrefu na picha za mwenyekiti. Ya tano ni ya kuangalia ulichojifunza. Gonga kadi ili kuruka hapo.",
+    "catalogCards":  [
+                         {
+                             "id":  "mandate",
+                             "img":  "images/boardroom.jpg",
+                             "alt":  "Chumba cha mikutano cha Bodi ya Hifadhi ya Shirikisho",
+                             "kicker":  "Kundi la 1 · Sera ya U.S",
+                             "title":  "Mamlaka, zana, kalenda, na nukta",
+                             "body":  "Kundi hili linasalia ndani ya sera ya Marekani: mfumuko wa bei na malengo ya kazi, ukanda wa viwango, salio, kalenda ya mkutano na makadirio ya viwango vya 2027 vya maafisa."
+                         },
+                         {
+                             "id":  "path",
+                             "img":  "images/hero-eccles.jpg",
+                             "alt":  "Jengo la Eccles huko Washington",
+                             "kicker":  "Kundi la 2 · Njia ya dola",
+                             "title":  "Jinsi mabadiliko ya kiwango yanavyofikia sarafu na bili",
+                             "body":  "Anza kutoka kwa kiwango cha fedha za shirikisho na ufuate gharama za ufadhili, dola, bei za kuagiza, na mtiririko wa pesa za kaya. Ratiba ya matukio huweka hatua hizo kwa mpangilio."
+                         },
+                         {
+                             "id":  "world",
+                             "img":  "images/world-map.jpg",
+                             "alt":  "Ramani ya ulimwengu kwenye mbao za mbao",
+                             "kicker":  "Kundi la 3 · Muhtasari wa ulimwengu",
+                             "title":  "Viwango vya kubadilisha fedha, benki kuu nyingine, mafuta, chakula na akiba",
+                             "body":  "Wasomaji nje ya Marekani kwa kawaida hutazama sarafu yao wenyewe, bili ya kuagiza bidhaa na masharti ya ufadhili. Kikundi hiki hutenganisha FX, viwango vya sera, bei za bidhaa na hifadhi ya hisa."
+                         },
+                         {
+                             "id":  "articles",
+                             "img":  "images/fomc-2026.jpg",
+                             "alt":  "Mkutano wa Kamati ya Shirikisho ya Soko Huria",
+                             "kicker":  "Kikundi cha 4 · Inasoma na kuweka kumbukumbu",
+                             "title":  "Habari ndefu zilizosomwa na viti vya zamani",
+                             "body":  "Usomaji mrefu hufungua habari za sera za wiki. Kadi za mwenyekiti hulinganisha jinsi maneno tofauti yalivyowasiliana na kushughulikia migogoro."
+                         },
+                         {
+                             "id":  "quiz",
+                             "img":  "images/eccles-eagle.jpg",
+                             "alt":  "Msaada wa tai kwenye Jengo la Eccles",
+                             "kicker":  "Kundi la 5 · Jiangalie",
+                             "title":  "Orodha ya ukaguzi, chemsha bongo, na faharasa",
+                             "body":  "Baada ya kusoma, tumia orodha ya ukaguzi, kisha jaribio. Maneno ya faharasa ya dhahabu hufungua noti ya lugha rahisi."
+                         }
+                     ],
+    "worldTag":  "MUHTASARI WA ULIMWENGU",
+    "worldTitle":  "Wakati Fed inaposonga, madaraja kote ulimwenguni hubadilika pia",
+    "worldDesc":  "Dola ni sarafu ya kawaida kwa uagizaji, ukopaji na akiba katika nchi nyingi. Mabadiliko katika viwango vya U.S. yanaweza kuhamisha viwango vya ubadilishaji, chaguo za benki kuu nyingine na bei za dola za mafuta, chakula na dhahabu. Sehemu zilizo hapa chini zinaweka mada hizo tofauti. Takwimu ni za tarehe na zinakusudiwa kujifunza.",
+    "worldAlt":  "Ramani ya dunia kwenye mbao za mbao, inayotumika kwa orodha ya saa za ulimwengu",
+    "worldCards":  [
+                       {
+                           "kicker":  "FX",
+                           "title":  "Kitengo kimoja cha fedha za ndani hununua dola ngapi",
+                           "body":  "Mikataba mingi ya nishati na chakula inauzwa kwa dola. Ikiwa sarafu ya ndani itadhoofika, shehena hiyo hiyo inagharimu zaidi nyumbani."
+                       },
+                       {
+                           "kicker":  "Benki kuu",
+                           "title":  "Viwango vingine sio lazima kufuata Fed",
+                           "body":  "Ulaya, Japan, Uingereza, Uchina na Malaysia kila moja inakabiliwa na mfumuko wa bei na ukuaji wake. Mabadiliko katika mapungufu ya viwango huathiri mahali pesa zinapokaa."
+                       },
+                       {
+                           "kicker":  "Bidhaa",
+                           "title":  "Mafuta na chakula andika upya muswada wa kuagiza bidhaa kwanza",
+                           "body":  "Ghafi, ngano, na dhahabu zimenukuliwa kwa dola. Wakati dola inapopanda, nchi inayoagiza inaweza kuhisi kubana hata kama bei ya bidhaa yenyewe haijabadilika."
+                       },
+                       {
+                           "kicker":  "Inatiririka",
+                           "title":  "Masoko yanayoibukia yanahisi dola kwa kasi zaidi",
+                           "body":  "Ikiwa deni liko katika dola, dola yenye nguvu zaidi huongeza gharama ya ndani ya ulipaji. Hisa za akiba zinaonyesha ni kiasi gani cha akiba rasmi ambacho bado kipo kwa dola."
+                       }
+                   ],
+    "fxTag":  "SARAFU",
+    "fxTitle":  "Sarafu kuu dhidi ya dola, kwa kutumia viwango rasmi vya marejeleo",
+    "fxDesc":  "Jedwali linatumia toleo la Fed H.10 la tarehe 28 Desemba 2026. Siku ya biashara iliyonukuliwa hivi punde ni tarehe 24 Desemba. Euro, sterling, na dola ya Australia zinaonyeshwa kama dola za Marekani kwa kila kitengo cha kigeni. Nyingine ni fedha za kigeni kwa dola ya U.S. Hizi ni viwango vya ununuzi wa mchana huko New York, sio bei za biashara moja kwa moja.",
+    "fxAlt":  "Rundo la noti kutoka nchi kadhaa",
+    "fxNote":  "Chanzo: Federal Reserve H.10, iliyotolewa 28 Des 2026, manukuu ya tarehe 24 Des 2026. Malipo ya sikukuu ni kidogo, kwa hivyo viwango ni vya masomo pekee.",
+    "fxRows":  [
+                   {
+                       "pair":  "Euro EUR",
+                       "value":  "1.0711 USD",
+                       "note":  "Dola za Marekani kwa euro. Wakati fahirisi ya dola inapoongezeka, euro ni kawaida hundi ya watu wa msalaba wa kwanza."
+                   },
+                   {
+                       "pair":  "GBP ya pauni",
+                       "value":  "1.2801 USD",
+                       "note":  "Dola za Marekani kwa kila pauni. Hata kama Benki ya Uingereza inashikilia, sterling bado inaendana na dola ya kimataifa."
+                   },
+                   {
+                       "pair":  "Dola ya Australia AUD",
+                       "value":  "0.6525 USD",
+                       "note":  "Dola za Marekani kwa kila dola ya Australia. Sarafu ya msafirishaji bidhaa, mara nyingi hutumika kama kipimo cha hatari."
+                   },
+                   {
+                       "pair":  "Ndiyo JPY",
+                       "value":  "161.83",
+                       "note":  "Yen kwa dola ya U.S. Viwango vya Japani vinasalia chini ya viwango vya U.S., kwa hivyo pengo ni sehemu ya yen."
+                   },
+                   {
+                       "pair":  "Renminbi CNY",
+                       "value":  "6.6785",
+                       "note":  "Yuan kwa dola ya Marekani. Msalaba wa kawaida kwa biashara ya Uchina na minyororo ya usambazaji ya Asia."
+                   },
+                   {
+                       "pair":  "Ringgit MYR",
+                       "value":  "4.1563",
+                       "note":  "Ringgit kwa dola ya Marekani. Bei hii inalipa gharama za ndani wakati Malaysia inapoagiza kutoka nje nishati na vifaa vya elektroniki."
+                   },
+                   {
+                       "pair":  "Rupia ya India INR",
+                       "value":  "92.84",
+                       "note":  "Rupia kwa Dola ya Marekani. India inaagiza sehemu kubwa ya bidhaa ghafi kutoka nje, hivyo dola na mafuta kufika pamoja."
+                   },
+                   {
+                       "pair":  "Mkorea alishinda KRW",
+                       "value":  "1,333.06",
+                       "note":  "Imeshinda kwa Dola ya Marekani. Uchumi wa mauzo ya nje ambayo ni nyeti kwa ufadhili wa dola na mahitaji ya ulimwengu."
+                   },
+                   {
+                       "pair":  "Dola ya Singapore SGD",
+                       "value":  "1.2983",
+                       "note":  "Dola za Singapore kwa Dola ya Marekani. Msalaba wa biashara na ufadhili wa kikanda."
+                   },
+                   {
+                       "pair":  "Baht ya Thai THB",
+                       "value":  "33.91",
+                       "note":  "Baht kwa Dola ya Marekani. Mapato ya utalii na mauzo ya nje bado yanarudi kwenye uwezo wa ununuzi wa ndani."
+                   },
+                   {
+                       "pair":  "Peso ya Meksiko MXN",
+                       "value":  "19.849",
+                       "note":  "Peso kwa Dola ya Marekani. Minyororo ya ugavi ya Amerika Kaskazini hufanya peso kuwa nyeti kwa viwango vya U.S. na habari za sera."
+                   },
+                   {
+                       "pair":  "BRL halisi ya Brazili",
+                       "value":  "5.6487",
+                       "note":  "Reais kwa Dola ya Marekani. Mara nyingi hutazamwa kama kipimo cha mtiririko wa soko linaloibuka."
+                   }
+               ],
+    "cbankTag":  "BENKI NYINGINE KUU",
+    "cbankTitle":  "Benki kuu nyingine bado ziko kwenye njia zao wenyewe",
+    "cbankDesc":  "Fed huweka viwango vya U.S. Haiweki ya mtu mwingine yeyote. Kuweka benki kuu kadhaa ni njia ya kuona mapungufu ya viwango, sio orodha ya nani yuko sahihi. Mamlaka, zana, na tarehe za mkutano hutofautiana.",
+    "cbankAltA":  "Mto Thames na Bridge Bridge huko London",
+    "cbankAltB":  "Mandhari ya barabarani ya usiku huko Tokyo",
+    "cbankNote":  "Viwango vinatoka kwa kila benki kuu au mchapishaji wake aliyeidhinishwa. Kiwango cha Fed ni kutoka kwa uamuzi wa 9 Des 2026. Jedwali ni la kulinganisha, sio utabiri wa hatua inayofuata.",
+    "cbankRows":  [
+                      {
+                          "name":  "Hifadhi ya Shirikisho · lengo la fedha",
+                          "rate":  "4.00–4.25%",
+                          "note":  "Iliongezwa kwa bp 25 tarehe 9 Des 2026. Mkutano unaofuata ni tarehe 26–27 Jan 2027."
+                      },
+                      {
+                          "name":  "ECB · kiwango cha amana",
+                          "rate":  "2.75%",
+                          "note":  "Ilipandishwa kwa bp 25 tarehe 17 Des 2026, itaanza kutumika tarehe 23 Desemba. Kiwango kikuu cha ufadhili ni 2.90%."
+                      },
+                      {
+                          "name":  "Benki ya Japani · Mwongozo wa kiwango cha simu mara moja",
+                          "rate":  "Takriban 1.50%",
+                          "note":  "Iliundwa tarehe 18 Des 2026 kwa kura 7–2, kuanzia tarehe 21 Desemba. Mkutano unaofuata ni tarehe 21–22 Januari 2027."
+                      },
+                      {
+                          "name":  "Benki ya Uingereza · Kiwango cha Benki",
+                          "rate":  "4.00%",
+                          "note":  "Haijabadilishwa tarehe 17 Des 2026 kwa kura 5–4. Wanachama wanne walitaka 4.25%. Uamuzi unaofuata ni tarehe 4 Februari 2027."
+                      },
+                      {
+                          "name":  "PBOC · LPR ya mwaka 1",
+                          "rate":  "3.00%",
+                          "note":  "Ilichapishwa 21 Des 2026. LPR ya zaidi ya miaka 5 ni 3.50%. LPR ni marejeleo ya bei ya mkopo, sio kitu sawa na kiwango cha sera cha usiku mmoja."
+                      },
+                      {
+                          "name":  "Benki ya Negara Malaysia · kiwango cha sera cha usiku mmoja",
+                          "rate":  "2.75%",
+                          "note":  "Haijabadilishwa tarehe 5 Nov 2026. Tarehe inayofuata ya uamuzi ni tarehe 21 Januari 2027."
+                      }
+                  ],
+    "commodTag":  "MAFUTA, CHAKULA, DHAHABU",
+    "commodTitle":  "Jinsi mafuta, chakula na dhahabu huandika upya bili ya kuagiza",
+    "commodDesc":  "Bidhaa nyingi zimenukuliwa kwa dola. Nchi inayoagiza inabidi iangalie bei mbili: bei ya dola ya bidhaa, na sarafu ya ndani inaweza kununua dola ngapi. Dhahabu pia inashikiliwa kama mali ya hifadhi na hifadhi, na inaenda kwa viwango na dola. Takwimu zilizo hapa chini ni takwimu za umma, sio kushughulika na nukuu.",
+    "commodAltA":  "Kiwanda cha kusafisha mafuta na tanki kando ya bandari, kwa uagizaji wa nishati",
+    "commodAltB":  "Rundo la punje za ngano, kwa bei ya chakula",
+    "commodAltC":  "Ufungaji wa paa za dhahabu, kwa hifadhi na mahitaji ya hifadhi",
+    "commodNote":  "Brent ndio bei ya kawaida ya FRED Europe Brent, uchunguzi wa hivi punde tarehe 22 Des 2026. Ngano ni bei ya kila mwezi ya ngano ya kimataifa ya FRED kwa Novemba 2026. Bei ya moja kwa moja ya dhahabu imeachwa kwa sababu mfululizo rasmi wa sasa wa kila siku haukupatikana ili kutajwa moja kwa moja.",
+    "commodCards":  [
+                        {
+                            "kicker":  "Brent ghafi",
+                            "value":  "USD 93.05 / pipa",
+                            "note":  "FRED, 22 Des 2026. Nishati bado ndiyo njia kuu zaidi kwenye bili za kuagiza za nchi nyingi."
+                        },
+                        {
+                            "kicker":  "Ngano ya kimataifa",
+                            "value":  "USD 196.35 / tani",
+                            "note":  "Bei ya kila mwezi ya FRED, Novemba 2026. Bei ya chini ya nafaka inapunguza shinikizo la kuagiza chakula, lakini sarafu dhaifu inaweza kuinua tena gharama ya ndani."
+                        },
+                        {
+                            "kicker":  "Dhahabu",
+                            "value":  "Tazama dola na viwango halisi",
+                            "note":  "Dhahabu mara nyingi husogea kinyume na dola na mavuno halisi ya U.S. Benki kuu pia zinashikilia, lakini sio sehemu ya hisa za IMF za akiba ya ubadilishaji wa fedha za kigeni."
+                        }
+                    ],
+    "importCards":  [
+                        {
+                            "kicker":  "Jinsi muswada unajengwa",
+                            "title":  "Bei ya dola mara ya kiwango cha ubadilishaji",
+                            "body":  "Ikiwa pipa bado linagharimu dola 93 na sarafu ya nchi hiyo inashuka kwa asilimia 10 dhidi ya dola, gharama ya fedha za ndani hupanda kwa takriban asilimia 10 kabla ya mizigo na kodi. Dola yenye nguvu zaidi inaweza kukaza fedha za mwagizaji yenyewe."
+                        },
+                        {
+                            "kicker":  "Nani anahisi kwanza",
+                            "title":  "Waagizaji wa nishati na chakula",
+                            "body":  "Japan, India, Korea, na masoko mengi yanayoibukia huagiza bidhaa ghafi. Bei ya ngano hulisha unga, malisho na mfumuko wa bei wa vyakula. Wauzaji bidhaa nje wanaweza kuchuma zaidi kutokana na bei za juu, lakini sarafu ya nyumbani yenye nguvu zaidi inaweza kurudisha nyuma kiasi hicho."
+                        },
+                        {
+                            "kicker":  "Kiungo cha Fed",
+                            "title":  "Safari ya Marekani inaweza kufikia rafu ya duka",
+                            "body":  "Viwango vya juu vya U.S. mara nyingi husafiri na dola yenye nguvu zaidi. Nchi nyingine zinaweza kukabiliwa na gharama za juu za kuagiza bidhaa hata kama haziongezeki. Ndio maana wasomaji wa kimataifa hutazama Fed na sarafu ya nyumbani."
+                        }
+                    ],
+    "flowsTag":  "INATIririka NA HIFADHI",
+    "flowsTitle":  "Pesa za soko zinazoibukia, na mahali ambapo akiba rasmi hukaa",
+    "flowsDesc":  "Dola inapoimarika, masoko yanayoibuka yenye deni la dola yanahitaji fedha zaidi za ndani ili kulipa, na wawekezaji wengine hurejesha pesa kwa mali ya Marekani. Fahirisi ya dola ya soko ibuka ya Fed H.10 hufuatilia dola dhidi ya kapu kubwa la sarafu za soko ibuka.",
+    "flowsAlt":  "Kituo cha kontena, kinachotumika kwa biashara ya dunia na mtiririko wa kuvuka mpaka",
+    "flowsNote":  "Faharasa za dola zinatoka Fed H.10 tarehe 24 Des 2026. Hisa za akiba zimetoka kwenye toleo la IMF COFER la Desemba 2026, linaloshughulikia robo ya tatu ya 2026. Mabadiliko ya hisa yanajumuisha tathmini ya kiwango cha ubadilishaji na si hesabu ya siku hiyo hiyo ya ununuzi au uuzaji wa benki kuu.",
+    "flowsCards":  [
+                       {
+                           "kicker":  "Faharisi ya EME ya dola",
+                           "title":  "133.79",
+                           "body":  "Fed H.10, 24 Des 2026, Januari 2006 = 100. Faharasa ya juu inamaanisha kuwa dola ina nguvu zaidi dhidi ya sarafu za soko zinazoibuka kama kikundi."
+                       },
+                       {
+                           "kicker":  "Fahirisi pana ya dola",
+                           "title":  "125.37",
+                           "body":  "Index pana ya dola siku hiyo hiyo. Inashughulikia seti pana ya washirika wa biashara na ni muhimu kando na faharasa ya soko ibuka."
+                       },
+                       {
+                           "kicker":  "Shinikizo la deni",
+                           "title":  "Madeni ya dola yanakuwa mazito",
+                           "body":  "Ikiwa mapato ni ya ndani na deni ni dola, sarafu dhaifu ya nyumbani huongeza mzigo wa ulipaji. Hiyo ni tofauti na rehani ya kaya ya U.S."
+                       },
+                       {
+                           "kicker":  "Inatiririka",
+                           "title":  "Mapungufu ya viwango huvutia akiba",
+                           "body":  "Viwango vifupi vya U.S. vinapokuwa juu, akiba fulani hubakia katika mali ya dola. Masoko yanayoibukia ambayo yanataka sarafu thabiti mara nyingi hukabiliwa na chaguo gumu kati ya ukuaji na viwango."
+                       }
+                   ],
+    "reserveTag":  "HIFADHI HISA",
+    "reserveTitle":  "Hisa za fedha za akiba iliyotengwa, robo ya tatu ya 2026",
+    "reserveDesc":  "IMF hufuatilia fedha ambazo benki kuu zinamiliki katika hifadhi ya fedha za kigeni. Dola bado ni sehemu kubwa zaidi, lakini iko chini kuliko muongo mmoja uliopita. Sehemu ya chini inaweza kutoka kwa kuthaminiwa au kutoka kwa mabadiliko katika mchanganyiko wa akiba, na hadithi hizo mbili zinapaswa kusomwa tofauti.",
+    "reserveRows":  [
+                        {
+                            "label":  "Dola ya Marekani",
+                            "value":  "56.33%",
+                            "share":  56.33
+                        },
+                        {
+                            "label":  "Euro",
+                            "value":  "20.60%",
+                            "share":  20.60
+                        },
+                        {
+                            "label":  "Yen ya Kijapani",
+                            "value":  "5.50%",
+                            "share":  5.50
+                        },
+                        {
+                            "label":  "Pound Sterling",
+                            "value":  "4.67%",
+                            "share":  4.67
+                        },
+                        {
+                            "label":  "Renminbi",
+                            "value":  "2.06%",
+                            "share":  2.06
+                        }
+                    ],
+    "datesTag":  "JANUARI 2027",
+    "datesTitle":  "Tarehe za kuweka 2027 inapofunguliwa",
+    "datesDesc":  "Masoko ya dunia hayangojei Fed pekee. Januari inaleta urekebishaji wa mkopo, maamuzi ya benki kuu ya Asia, na mkutano wa sera ya U.S. Tarehe hufuata kalenda iliyochapishwa na kila taasisi na bado inaweza kusonga.",
+    "datesRows":  [
+                      [
+                          "Takriban tarehe 20 Januari 2027",
+                          "China inachapisha LPR ya mwezi huo. Ikiwa toleo la kawaida la siku ya 20 litarekebishwa, ilani rasmi itasimamia."
+                      ],
+                      [
+                          "21 Januari 2027",
+                          "Benki ya Negara Malaysia inatangaza uamuzi wake wa kiwango cha sera mara moja."
+                      ],
+                      [
+                          "21–22 Januari 2027",
+                          "Mkutano wa sera ya fedha wa Benki ya Japani."
+                      ],
+                      [
+                          "26–27 Januari 2027",
+                          "Mkutano wa FOMC, na mkutano na waandishi wa habari."
+                      ],
+                      [
+                          "4 Februari 2027",
+                          "Uamuzi wa Kiwango cha Benki ya Uingereza."
+                      ],
+                      [
+                          "Maandishi rasmi bado yanasubiri",
+                          "Dakika za mkutano wa tarehe 8–9 Des 2026 zilipangwa saa 2:00 asubuhi. Saa za Mashariki tarehe 30 Des. Hadi federalreserve.gov itakapochapisha maandishi, usemi si mbadala wa dakika."
+                      ]
+                  ],
+    "sources":  "Takwimu za dashibodi husasishwa kila siku kutoka New York Fed, FRED, BEA, BLS, Fed H.4.1, U.S. Treasury yield curve, na nukuu ya faharasa ya dola ya umma. Sehemu za saa za ulimwengu pia hutumia viwango vya ubadilishaji vya Fed H.10, bei za bidhaa za FRED, maamuzi yaliyochapishwa ya benki kuu, na hisa za akiba za IMF COFER. Usomaji wa kina huweka historia ya siku iliyoandikwa."
 };

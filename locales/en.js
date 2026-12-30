@@ -48,48 +48,6 @@ window.FED_LOCALES["en"] = {
                        "tone":  "muted"
                    }
                ],
-    "pills":  [
-                  {
-                      "id":  "overview",
-                      "label":  "Overview"
-                  },
-                  {
-                      "id":  "mandate",
-                      "label":  "Mandate"
-                  },
-                  {
-                      "id":  "simulator",
-                      "label":  "Lab"
-                  },
-                  {
-                      "id":  "tools",
-                      "label":  "Tools"
-                  },
-                  {
-                      "id":  "path",
-                      "label":  "Path"
-                  },
-                  {
-                      "id":  "timeline",
-                      "label":  "Timeline"
-                  },
-                  {
-                      "id":  "articles",
-                      "label":  "Read"
-                  },
-                  {
-                      "id":  "quiz",
-                      "label":  "Quiz"
-                  },
-                  {
-                      "id":  "chairs",
-                      "label":  "Chairs"
-                  },
-                  {
-                      "id":  "glossary",
-                      "label":  "Terms"
-                  }
-              ],
     "ticker":  [
                    "Fed funds 4.00–4.25%",
                    "IORB 4.15%",
@@ -342,24 +300,6 @@ window.FED_LOCALES["en"] = {
                               "explain":  "All three forces can lift the dollar. The policy meaning differs: U.S. rates, haven flows, or another economy’s own problem."
                           }
                       ],
-    "dock":  [
-                 {
-                     "id":  "overview",
-                     "label":  "Home"
-                 },
-                 {
-                     "id":  "simulator",
-                     "label":  "Lab"
-                 },
-                 {
-                     "id":  "articles",
-                     "label":  "Read"
-                 },
-                 {
-                     "id":  "quiz",
-                     "label":  "Quiz"
-                 }
-             ],
     "chairTap":  "Tap a card for what that tenure left behind",
     "chairsTapHint":  "Open a card to see the key choices of that tenure.",
     "simTag":  "POLICY LAB",
@@ -508,7 +448,6 @@ window.FED_LOCALES["en"] = {
     "sheetClose":  "Close",
     "footer":  "This page compiles public sources to explain the Fed’s mandate, rate tools, and the dollar’s role. Figures change when official releases update. Nothing here is investment, trading, or legal advice.",
     "sourcesLabel":  "Main sources",
-    "sources":  "Dashboard figures refresh daily from the New York Fed, FRED, BEA, BLS, the Fed H.4.1, the U.S. Treasury yield curve, and a public dollar-index quote.",
     "articles":  [
                      {
                          "id":  "ch-fed",
@@ -890,5 +829,365 @@ window.FED_LOCALES["en"] = {
                  "toolsBalLabel":  "Balance sheet ({date})",
                  "toolsBalValue":  "${value} trillion",
                  "sources":  "Dashboard figures refresh daily from the New York Fed, FRED, BEA, BLS, the Fed H.4.1, the U.S. Treasury yield curve, and a public dollar-index quote. Deep reads keep the backdrop of the day they were written."
-             }
+             },
+    "pills":  [
+                  {
+                      "id":  "overview",
+                      "label":  "Overview"
+                  },
+                  {
+                      "id":  "catalog",
+                      "label":  "Catalog"
+                  },
+                  {
+                      "id":  "mandate",
+                      "label":  "U.S. policy"
+                  },
+                  {
+                      "id":  "fx",
+                      "label":  "Currencies"
+                  },
+                  {
+                      "id":  "cbanks",
+                      "label":  "Central banks"
+                  },
+                  {
+                      "id":  "commod",
+                      "label":  "Commodities"
+                  },
+                  {
+                      "id":  "flows",
+                      "label":  "Reserves"
+                  },
+                  {
+                      "id":  "articles",
+                      "label":  "Read"
+                  },
+                  {
+                      "id":  "quiz",
+                      "label":  "Quiz"
+                  }
+              ],
+    "dock":  [
+                 {
+                     "id":  "overview",
+                     "label":  "Home"
+                 },
+                 {
+                     "id":  "catalog",
+                     "label":  "Catalog"
+                 },
+                 {
+                     "id":  "flows",
+                     "label":  "World"
+                 },
+                 {
+                     "id":  "articles",
+                     "label":  "Read"
+                 }
+             ],
+    "catalogTag":  "CATALOG",
+    "catalogTitle":  "Read by catalog first, then open the details",
+    "catalogDesc":  "The page is split into five groups. The first is how the Fed decides. The second is how the dollar travels. The third covers other currencies, central banks, and commodities. The fourth holds long reads and chair portraits. The fifth is for checking what you learned. Tap a card to jump there.",
+    "catalogCards":  [
+                         {
+                             "id":  "mandate",
+                             "img":  "images/boardroom.jpg",
+                             "alt":  "Federal Reserve Board meeting room",
+                             "kicker":  "Group 1 · U.S. policy",
+                             "title":  "Mandate, tools, calendar, and the dots",
+                             "body":  "This group stays inside U.S. policy: the inflation and jobs goals, the rate corridor, the balance sheet, the meeting calendar, and officials\u0027 2027 rate projections."
+                         },
+                         {
+                             "id":  "path",
+                             "img":  "images/hero-eccles.jpg",
+                             "alt":  "The Eccles Building in Washington",
+                             "kicker":  "Group 2 · Dollar path",
+                             "title":  "How a rate change reaches currencies and bills",
+                             "body":  "Start from the federal funds rate and follow funding costs, the dollar, import prices, and household cash flow. The timeline puts those steps in order."
+                         },
+                         {
+                             "id":  "world",
+                             "img":  "images/world-map.jpg",
+                             "alt":  "A world map on wooden boards",
+                             "kicker":  "Group 3 · World overview",
+                             "title":  "Exchange rates, other central banks, oil, food, and reserves",
+                             "body":  "Readers outside the United States usually watch their own currency, import bill, and funding conditions. This group separates FX, policy rates, commodity prices, and reserve shares."
+                         },
+                         {
+                             "id":  "articles",
+                             "img":  "images/fomc-2026.jpg",
+                             "alt":  "A Federal Open Market Committee meeting",
+                             "kicker":  "Group 4 · Reads and archive",
+                             "title":  "Long news reads and former chairs",
+                             "body":  "The long reads unpack the week\u0027s policy news. The chair cards compare how different terms communicated and handled crises."
+                         },
+                         {
+                             "id":  "quiz",
+                             "img":  "images/eccles-eagle.jpg",
+                             "alt":  "Eagle relief on the Eccles Building",
+                             "kicker":  "Group 5 · Check yourself",
+                             "title":  "Checklist, quiz, and glossary",
+                             "body":  "After reading, use the checklist, then the quiz. Gold glossary terms open a plain-language note."
+                         }
+                     ],
+    "worldTag":  "WORLD OVERVIEW",
+    "worldTitle":  "When the Fed moves, ledgers around the world change too",
+    "worldDesc":  "The dollar is a common currency for imports, borrowing, and reserves in many countries. A change in U.S. rates can move exchange rates, other central banks\u0027 choices, and the dollar prices of oil, food, and gold. The sections below keep those topics apart. Figures are dated and meant for learning.",
+    "worldAlt":  "A world map on wooden boards, used for the world-watch catalog",
+    "worldCards":  [
+                       {
+                           "kicker":  "FX",
+                           "title":  "How many dollars one unit of local currency buys",
+                           "body":  "Many energy and food contracts are priced in dollars. If the local currency weakens, the same cargo costs more at home."
+                       },
+                       {
+                           "kicker":  "Central banks",
+                           "title":  "Other rates do not have to follow the Fed",
+                           "body":  "Europe, Japan, Britain, China, and Malaysia each face their own inflation and growth. Changes in rate gaps affect where money stays."
+                       },
+                       {
+                           "kicker":  "Commodities",
+                           "title":  "Oil and food rewrite the import bill first",
+                           "body":  "Crude, wheat, and gold are quoted in dollars. When the dollar rises, an importing country can feel the squeeze even if the commodity price itself is unchanged."
+                       },
+                       {
+                           "kicker":  "Flows",
+                           "title":  "Emerging markets feel the dollar more sharply",
+                           "body":  "If debt is in dollars, a stronger dollar raises the local cost of repayment. Reserve shares show how much official savings still sits in dollars."
+                       }
+                   ],
+    "fxTag":  "CURRENCIES",
+    "fxTitle":  "Major currencies against the dollar, using official reference rates",
+    "fxDesc":  "The table uses the Fed H.10 release of 28 December 2026. The latest quoted trading day is 24 December. Euro, sterling, and the Australian dollar are shown as U.S. dollars per foreign unit. The others are foreign currency per U.S. dollar. These are noon buying rates in New York, not live trade prices.",
+    "fxAlt":  "A pile of banknotes from several countries",
+    "fxNote":  "Source: Federal Reserve H.10, released 28 Dec 2026, quotes for 24 Dec 2026. Holiday liquidity is thin, so the levels are for study only.",
+    "fxRows":  [
+                   {
+                       "pair":  "Euro EUR",
+                       "value":  "1.0711 USD",
+                       "note":  "U.S. dollars per euro. When the dollar index rises, the euro is usually the first cross people check."
+                   },
+                   {
+                       "pair":  "Pound GBP",
+                       "value":  "1.2801 USD",
+                       "note":  "U.S. dollars per pound. Even if the Bank of England holds, sterling still moves with the global dollar."
+                   },
+                   {
+                       "pair":  "Australian dollar AUD",
+                       "value":  "0.6525 USD",
+                       "note":  "U.S. dollars per Australian dollar. A commodity exporter\u0027s currency, often used as a risk gauge."
+                   },
+                   {
+                       "pair":  "Yen JPY",
+                       "value":  "161.83",
+                       "note":  "Yen per U.S. dollar. Japanese rates remain below U.S. rates, so the gap is part of the yen backdrop."
+                   },
+                   {
+                       "pair":  "Renminbi CNY",
+                       "value":  "6.6785",
+                       "note":  "Yuan per U.S. dollar. A common cross for China trade and Asian supply chains."
+                   },
+                   {
+                       "pair":  "Ringgit MYR",
+                       "value":  "4.1563",
+                       "note":  "Ringgit per U.S. dollar. This price feeds local costs when Malaysia imports energy and electronics."
+                   },
+                   {
+                       "pair":  "Indian rupee INR",
+                       "value":  "92.84",
+                       "note":  "Rupees per U.S. dollar. India imports a large share of its crude, so the dollar and oil arrive together."
+                   },
+                   {
+                       "pair":  "Korean won KRW",
+                       "value":  "1,333.06",
+                       "note":  "Won per U.S. dollar. An export economy that is sensitive to dollar funding and world demand."
+                   },
+                   {
+                       "pair":  "Singapore dollar SGD",
+                       "value":  "1.2983",
+                       "note":  "Singapore dollars per U.S. dollar. A regional trade and funding cross."
+                   },
+                   {
+                       "pair":  "Thai baht THB",
+                       "value":  "33.91",
+                       "note":  "Baht per U.S. dollar. Tourism and export income still return to local purchasing power."
+                   },
+                   {
+                       "pair":  "Mexican peso MXN",
+                       "value":  "19.849",
+                       "note":  "Pesos per U.S. dollar. North American supply chains make the peso sensitive to U.S. rates and policy news."
+                   },
+                   {
+                       "pair":  "Brazilian real BRL",
+                       "value":  "5.6487",
+                       "note":  "Reais per U.S. dollar. Often watched as a gauge of emerging-market flows."
+                   }
+               ],
+    "cbankTag":  "OTHER CENTRAL BANKS",
+    "cbankTitle":  "Other central banks are still on their own tracks",
+    "cbankDesc":  "The Fed sets U.S. rates. It does not set anyone else\u0027s. Lining up several central banks is a way to see rate gaps, not a ranking of who is right. Mandates, tools, and meeting dates differ.",
+    "cbankAltA":  "The River Thames and Tower Bridge in London",
+    "cbankAltB":  "A night street scene in Tokyo",
+    "cbankNote":  "Rates come from each central bank or its authorized publisher. The Fed range is from the 9 Dec 2026 decision. The table is for comparison, not a forecast of the next move.",
+    "cbankRows":  [
+                      {
+                          "name":  "Federal Reserve · funds target",
+                          "rate":  "4.00–4.25%",
+                          "note":  "Raised 25 bp on 9 Dec 2026. The next meeting is 26–27 Jan 2027."
+                      },
+                      {
+                          "name":  "ECB · deposit facility rate",
+                          "rate":  "2.75%",
+                          "note":  "Raised 25 bp on 17 Dec 2026, effective 23 Dec. The main refinancing rate is 2.90%."
+                      },
+                      {
+                          "name":  "Bank of Japan · overnight call-rate guideline",
+                          "rate":  "About 1.50%",
+                          "note":  "Raised on 18 Dec 2026 by a 7–2 vote, effective 21 Dec. The next meeting is 21–22 Jan 2027."
+                      },
+                      {
+                          "name":  "Bank of England · Bank Rate",
+                          "rate":  "4.00%",
+                          "note":  "Left unchanged on 17 Dec 2026 by a 5–4 vote. Four members wanted 4.25%. The next decision is 4 Feb 2027."
+                      },
+                      {
+                          "name":  "PBOC · 1-year LPR",
+                          "rate":  "3.00%",
+                          "note":  "Published 21 Dec 2026. The over-5-year LPR is 3.50%. LPR is a loan-pricing reference, not the same object as an overnight policy rate."
+                      },
+                      {
+                          "name":  "Bank Negara Malaysia · overnight policy rate",
+                          "rate":  "2.75%",
+                          "note":  "Left unchanged on 5 Nov 2026. The next decision date is 21 Jan 2027."
+                      }
+                  ],
+    "commodTag":  "OIL, FOOD, GOLD",
+    "commodTitle":  "How oil, food, and gold rewrite an import bill",
+    "commodDesc":  "Most commodities are quoted in dollars. An importing country has to watch two prices: the dollar price of the good, and how many dollars the local currency can buy. Gold is also held as a reserve and haven asset, and it moves with rates and the dollar. The figures below are public statistics, not dealing quotes.",
+    "commodAltA":  "A refinery and tanker beside a port, for energy imports",
+    "commodAltB":  "A pile of wheat kernels, for food prices",
+    "commodAltC":  "Close-up of gold bars, for reserves and haven demand",
+    "commodNote":  "Brent is the FRED Europe Brent spot price, latest observation 22 Dec 2026. Wheat is the FRED global wheat monthly price for November 2026. A live gold ounce price is left out because a current official daily series was not available to cite directly.",
+    "commodCards":  [
+                        {
+                            "kicker":  "Brent crude",
+                            "value":  "USD 93.05 / barrel",
+                            "note":  "FRED, 22 Dec 2026. Energy is still the largest line on many countries\u0027 import bills."
+                        },
+                        {
+                            "kicker":  "Global wheat",
+                            "value":  "USD 196.35 / ton",
+                            "note":  "FRED monthly price, November 2026. A lower grain price eases food-import pressure, but a weaker currency can lift the local cost again."
+                        },
+                        {
+                            "kicker":  "Gold",
+                            "value":  "Watch the dollar and real rates",
+                            "note":  "Gold often moves opposite the dollar and U.S. real yields. Central banks also hold it, but it is not part of the IMF currency shares of foreign-exchange reserves."
+                        }
+                    ],
+    "importCards":  [
+                        {
+                            "kicker":  "How the bill is built",
+                            "title":  "Dollar price times the exchange rate",
+                            "body":  "If a barrel still costs 93 dollars and the local currency falls 10 percent against the dollar, the local-currency cost rises by about 10 percent before freight and tax. A stronger dollar can tighten an importer\u0027s finances by itself."
+                        },
+                        {
+                            "kicker":  "Who feels it first",
+                            "title":  "Energy and food importers",
+                            "body":  "Japan, India, Korea, and many emerging markets import crude. Wheat prices feed flour, feed, and food inflation. Exporters may earn more from higher prices, but a stronger home currency can give some of that back."
+                        },
+                        {
+                            "kicker":  "The Fed link",
+                            "title":  "A U.S. hike can reach the shop shelf",
+                            "body":  "Higher U.S. rates often travel with a stronger dollar. Other countries can face higher import costs even if they do not hike. That is why global readers watch both the Fed and the home currency."
+                        }
+                    ],
+    "flowsTag":  "FLOWS AND RESERVES",
+    "flowsTitle":  "Emerging-market money, and where official reserves sit",
+    "flowsDesc":  "When the dollar strengthens, emerging markets with dollar debt need more local currency to repay, and some investors bring money back to U.S. assets. The Fed H.10 emerging-market dollar index tracks the dollar against a basket of emerging-market currencies.",
+    "flowsAlt":  "A container terminal, used for world trade and cross-border flows",
+    "flowsNote":  "Dollar indexes are from Fed H.10 on 24 Dec 2026. Reserve shares are from the IMF COFER release of December 2026, covering the third quarter of 2026. Share changes include exchange-rate valuation and are not a same-day count of central-bank buying or selling.",
+    "flowsCards":  [
+                       {
+                           "kicker":  "EME dollar index",
+                           "title":  "133.79",
+                           "body":  "Fed H.10, 24 Dec 2026, January 2006 = 100. A higher index means the dollar is stronger against emerging-market currencies as a group."
+                       },
+                       {
+                           "kicker":  "Broad dollar index",
+                           "title":  "125.37",
+                           "body":  "The broad dollar index on the same day. It covers a wider set of trading partners and is useful beside the emerging-market index."
+                       },
+                       {
+                           "kicker":  "Debt pressure",
+                           "title":  "Dollar debt gets heavier",
+                           "body":  "If income is in local currency and debt is in dollars, a weaker home currency raises the repayment burden. That is different from a U.S. household mortgage."
+                       },
+                       {
+                           "kicker":  "Flows",
+                           "title":  "Rate gaps attract savings",
+                           "body":  "When U.S. short rates are higher, some savings stay in dollar assets. Emerging markets that want a steadier currency often face a harder choice between growth and rates."
+                       }
+                   ],
+    "reserveTag":  "RESERVE SHARES",
+    "reserveTitle":  "Currency shares of allocated reserves, third quarter of 2026",
+    "reserveDesc":  "The IMF tracks which currencies central banks hold in foreign-exchange reserves. The dollar is still the largest share, but it is lower than a decade ago. A lower share can come from valuation or from a change in reserve mix, and those two stories should be read separately.",
+    "reserveRows":  [
+                        {
+                            "label":  "U.S. dollar",
+                            "value":  "56.33%",
+                            "share":  56.33
+                        },
+                        {
+                            "label":  "Euro",
+                            "value":  "20.60%",
+                            "share":  20.60
+                        },
+                        {
+                            "label":  "Japanese yen",
+                            "value":  "5.50%",
+                            "share":  5.50
+                        },
+                        {
+                            "label":  "Pound sterling",
+                            "value":  "4.67%",
+                            "share":  4.67
+                        },
+                        {
+                            "label":  "Renminbi",
+                            "value":  "2.06%",
+                            "share":  2.06
+                        }
+                    ],
+    "datesTag":  "JANUARY 2027",
+    "datesTitle":  "Dates to keep as 2027 opens",
+    "datesDesc":  "World markets do not wait only for the Fed. January brings a loan-prime fixing, Asian central-bank decisions, and the U.S. policy meeting. Dates follow each institution\u0027s published calendar and can still move.",
+    "datesRows":  [
+                      [
+                          "Around 20 Jan 2027",
+                          "China publishes that month\u0027s LPR. If the usual 20th-day release is adjusted, the official notice governs."
+                      ],
+                      [
+                          "21 Jan 2027",
+                          "Bank Negara Malaysia announces its overnight policy rate decision."
+                      ],
+                      [
+                          "21–22 Jan 2027",
+                          "Bank of Japan monetary policy meeting."
+                      ],
+                      [
+                          "26–27 Jan 2027",
+                          "FOMC meeting, with a press conference."
+                      ],
+                      [
+                          "4 Feb 2027",
+                          "Bank of England Bank Rate decision."
+                      ],
+                      [
+                          "Official text still pending",
+                          "Minutes of the 8–9 Dec 2026 meeting were scheduled for 2:00 p.m. Eastern Time on 30 Dec. Until federalreserve.gov posts the text, a paraphrase is not a substitute for the minutes."
+                      ]
+                  ],
+    "sources":  "Dashboard figures refresh daily from the New York Fed, FRED, BEA, BLS, the Fed H.4.1, the U.S. Treasury yield curve, and a public dollar-index quote. The world-watch sections also use Fed H.10 exchange rates, FRED commodity prices, published central-bank decisions, and IMF COFER reserve shares. Deep reads keep the backdrop of the day they were written."
 };

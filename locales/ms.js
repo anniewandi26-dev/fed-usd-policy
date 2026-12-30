@@ -48,48 +48,6 @@ window.FED_LOCALES["ms"] = {
                        "tone":  "muted"
                    }
                ],
-    "pills":  [
-                  {
-                      "id":  "overview",
-                      "label":  "Gambaran keseluruhan"
-                  },
-                  {
-                      "id":  "mandate",
-                      "label":  "Amanat"
-                  },
-                  {
-                      "id":  "simulator",
-                      "label":  "Makmal"
-                  },
-                  {
-                      "id":  "tools",
-                      "label":  "Alatan"
-                  },
-                  {
-                      "id":  "path",
-                      "label":  "Laluan"
-                  },
-                  {
-                      "id":  "timeline",
-                      "label":  "GARIS MASA"
-                  },
-                  {
-                      "id":  "articles",
-                      "label":  "Baca"
-                  },
-                  {
-                      "id":  "quiz",
-                      "label":  "Kuiz"
-                  },
-                  {
-                      "id":  "chairs",
-                      "label":  "KERUSI"
-                  },
-                  {
-                      "id":  "glossary",
-                      "label":  "Syarat"
-                  }
-              ],
     "ticker":  [
                    "Dana Fed 4.00–4.25%",
                    "IORB 4.15%",
@@ -342,24 +300,6 @@ window.FED_LOCALES["ms"] = {
                               "explain":  "Ketiga-tiga kuasa boleh menaikkan dolar. Maksud dasar berbeza: kadar A.S., aliran syurga atau masalah ekonomi lain sendiri."
                           }
                       ],
-    "dock":  [
-                 {
-                     "id":  "overview",
-                     "label":  "Rumah"
-                 },
-                 {
-                     "id":  "simulator",
-                     "label":  "Makmal"
-                 },
-                 {
-                     "id":  "articles",
-                     "label":  "Baca"
-                 },
-                 {
-                     "id":  "quiz",
-                     "label":  "Kuiz"
-                 }
-             ],
     "chairTap":  "Ketik kad untuk apa yang ditinggalkan oleh tempoh tersebut",
     "chairsTapHint":  "Buka kad untuk melihat pilihan utama tempoh tersebut.",
     "simTag":  "MAKMAL POLISI",
@@ -508,7 +448,6 @@ window.FED_LOCALES["ms"] = {
     "sheetClose":  "tutup",
     "footer":  "Halaman ini menyusun sumber awam untuk menerangkan mandat Fed, alat kadar dan peranan dolar. Angka berubah apabila kemas kini keluaran rasmi. Tiada apa-apa di sini adalah pelaburan, perdagangan atau nasihat undang-undang.",
     "sourcesLabel":  "Sumber utama",
-    "sources":  "Angka papan pemuka dimuat semula setiap hari daripada New York Fed, FRED, BEA, BLS, Fed H.4.1, keluk hasil Perbendaharaan A.S. dan sebut harga indeks dolar awam.",
     "articles":  [
                      {
                          "id":  "ch-fed",
@@ -890,5 +829,365 @@ window.FED_LOCALES["ms"] = {
                  "toolsBalLabel":  "Kunci kira-kira ({date})",
                  "toolsBalValue":  "${value} trilion",
                  "sources":  "Angka papan pemuka dimuat semula setiap hari daripada New York Fed, FRED, BEA, BLS, Fed H.4.1, keluk hasil Perbendaharaan A.S. dan sebut harga indeks dolar awam. Bacaan mendalam mengekalkan latar belakang hari ia ditulis."
-             }
+             },
+    "pills":  [
+                  {
+                      "id":  "overview",
+                      "label":  "Ringkasan"
+                  },
+                  {
+                      "id":  "catalog",
+                      "label":  "Kandungan"
+                  },
+                  {
+                      "id":  "mandate",
+                      "label":  "Dasar AS"
+                  },
+                  {
+                      "id":  "fx",
+                      "label":  "Mata wang"
+                  },
+                  {
+                      "id":  "cbanks",
+                      "label":  "Bank pusat"
+                  },
+                  {
+                      "id":  "commod",
+                      "label":  "Komoditi"
+                  },
+                  {
+                      "id":  "flows",
+                      "label":  "Rizab"
+                  },
+                  {
+                      "id":  "articles",
+                      "label":  "Baca"
+                  },
+                  {
+                      "id":  "quiz",
+                      "label":  "Kuiz"
+                  }
+              ],
+    "dock":  [
+                 {
+                     "id":  "overview",
+                     "label":  "Ringkasan"
+                 },
+                 {
+                     "id":  "catalog",
+                     "label":  "Kandungan"
+                 },
+                 {
+                     "id":  "flows",
+                     "label":  "Dunia"
+                 },
+                 {
+                     "id":  "articles",
+                     "label":  "Baca"
+                 }
+             ],
+    "catalogTag":  "KATALOG",
+    "catalogTitle":  "Baca melalui katalog dahulu, kemudian buka butirannya",
+    "catalogDesc":  "Halaman ini dibahagikan kepada lima kumpulan. Yang pertama ialah bagaimana Fed membuat keputusan. Yang kedua ialah bagaimana dolar bergerak. Yang ketiga meliputi mata wang lain, bank pusat, dan komoditi. Yang keempat memegang bacaan panjang dan potret kerusi. Yang kelima adalah untuk menyemak apa yang anda pelajari. Ketik kad untuk melompat ke sana.",
+    "catalogCards":  [
+                         {
+                             "id":  "mandate",
+                             "img":  "images/boardroom.jpg",
+                             "alt":  "Bilik mesyuarat Lembaga Simpanan Persekutuan",
+                             "kicker":  "Kumpulan 1 · Dasar A.S",
+                             "title":  "Mandat, alatan, kalendar dan titik",
+                             "body":  "Kumpulan ini kekal dalam dasar A.S.: matlamat inflasi dan pekerjaan, koridor kadar, kunci kira-kira, kalendar mesyuarat dan unjuran kadar 2027 pegawai."
+                         },
+                         {
+                             "id":  "path",
+                             "img":  "images/hero-eccles.jpg",
+                             "alt":  "Bangunan Eccles di Washington",
+                             "kicker":  "Kumpulan 2 · Laluan dolar",
+                             "title":  "Bagaimana perubahan kadar mencapai mata wang dan bil",
+                             "body":  "Mulakan daripada kadar dana persekutuan dan ikuti kos pendanaan, dolar, harga import dan aliran tunai isi rumah. Garis masa menyusun langkah-langkah tersebut."
+                         },
+                         {
+                             "id":  "world",
+                             "img":  "images/world-map.jpg",
+                             "alt":  "Peta dunia pada papan kayu",
+                             "kicker":  "Kumpulan 3 · Gambaran keseluruhan dunia",
+                             "title":  "Kadar pertukaran, bank pusat lain, minyak, makanan dan rizab",
+                             "body":  "Pembaca di luar Amerika Syarikat biasanya menonton mata wang mereka sendiri, bil import dan syarat pembiayaan. Kumpulan ini memisahkan FX, kadar dasar, harga komoditi dan saham rizab."
+                         },
+                         {
+                             "id":  "articles",
+                             "img":  "images/fomc-2026.jpg",
+                             "alt":  "Mesyuarat Jawatankuasa Pasaran Terbuka Persekutuan",
+                             "kicker":  "Kumpulan 4 · Membaca dan mengarkib",
+                             "title":  "Bacaan berita panjang dan bekas kerusi",
+                             "body":  "Bacaan panjang membongkar berita dasar minggu ini. Kad kerusi membandingkan cara istilah yang berbeza berkomunikasi dan mengendalikan krisis."
+                         },
+                         {
+                             "id":  "quiz",
+                             "img":  "images/eccles-eagle.jpg",
+                             "alt":  "Pelepasan helang di Bangunan Eccles",
+                             "kicker":  "Kumpulan 5 · Semak diri anda",
+                             "title":  "Senarai semak, kuiz dan glosari",
+                             "body":  "Selepas membaca, gunakan senarai semak, kemudian kuiz. Istilah glosari emas membuka nota bahasa biasa."
+                         }
+                     ],
+    "worldTag":  "GAMBARAN DUNIA",
+    "worldTitle":  "Apabila Fed bergerak, lejar di seluruh dunia juga berubah",
+    "worldDesc":  "Dolar ialah mata wang biasa untuk import, peminjaman dan rizab di banyak negara. Perubahan dalam kadar A.S. boleh menggerakkan kadar pertukaran, pilihan bank pusat lain, dan harga dolar minyak, makanan dan emas. Bahagian di bawah memisahkan topik tersebut. Angka adalah bertarikh dan bertujuan untuk pembelajaran.",
+    "worldAlt":  "Peta dunia pada papan kayu, digunakan untuk katalog jam tangan dunia",
+    "worldCards":  [
+                       {
+                           "kicker":  "FX",
+                           "title":  "Berapa dolar yang dibeli oleh satu unit mata wang tempatan",
+                           "body":  "Banyak kontrak tenaga dan makanan berharga dalam dolar. Jika mata wang tempatan lemah, kargo yang sama lebih mahal di rumah."
+                       },
+                       {
+                           "kicker":  "Bank pusat",
+                           "title":  "Kadar lain tidak perlu mengikut Fed",
+                           "body":  "Eropah, Jepun, Britain, China, dan Malaysia masing-masing menghadapi inflasi dan pertumbuhan mereka sendiri. Perubahan dalam jurang kadar mempengaruhi tempat wang kekal."
+                       },
+                       {
+                           "kicker":  "Komoditi",
+                           "title":  "Minyak dan makanan tulis semula bil import dahulu",
+                           "body":  "Minyak mentah, gandum, dan emas disebut dalam dolar. Apabila dolar meningkat, negara pengimport boleh merasai tekanan walaupun harga komoditi itu sendiri tidak berubah."
+                       },
+                       {
+                           "kicker":  "mengalir",
+                           "title":  "Pasaran baru muncul merasakan dolar lebih tajam",
+                           "body":  "Jika hutang dalam dolar, dolar yang lebih kukuh meningkatkan kos pembayaran balik tempatan. Saham rizab menunjukkan berapa banyak simpanan rasmi yang masih ada dalam dolar."
+                       }
+                   ],
+    "fxTag":  "MATAWANG",
+    "fxTitle":  "Mata wang utama berbanding dolar, menggunakan kadar rujukan rasmi",
+    "fxDesc":  "Jadual menggunakan keluaran Fed H.10 pada 28 Disember 2026. Hari dagangan sebut harga terkini ialah 24 Disember. Euro, sterling dan dolar Australia ditunjukkan sebagai dolar A.S. bagi setiap unit asing. Yang lain adalah mata wang asing bagi setiap dolar A.S. Ini adalah kadar belian tengah hari di New York, bukan harga dagangan langsung.",
+    "fxAlt":  "Longgokan wang kertas dari beberapa negara",
+    "fxNote":  "Sumber: Rizab Persekutuan H.10, dikeluarkan 28 Dis 2026, sebut harga untuk 24 Dis 2026. Kecairan cuti adalah tipis, jadi tahap adalah untuk kajian sahaja.",
+    "fxRows":  [
+                   {
+                       "pair":  "Euro EUR",
+                       "value":  "1.0711 USD",
+                       "note":  "dolar AS setiap euro. Apabila indeks dolar meningkat, euro biasanya merupakan cek orang silang pertama."
+                   },
+                   {
+                       "pair":  "Pound GBP",
+                       "value":  "1.2801 USD",
+                       "note":  "dolar AS setiap paun. Walaupun Bank of England memegang, sterling masih bergerak dengan dolar global."
+                   },
+                   {
+                       "pair":  "Dolar Australia AUD",
+                       "value":  "0.6525 USD",
+                       "note":  "dolar A.S. bagi setiap dolar Australia. Mata wang pengeksport komoditi, sering digunakan sebagai pengukur risiko."
+                   },
+                   {
+                       "pair":  "Yen JPY",
+                       "value":  "161.83",
+                       "note":  "Yen setiap dolar A.S. Kadar Jepun kekal di bawah kadar A.S., jadi jurang adalah sebahagian daripada latar belakang yen."
+                   },
+                   {
+                       "pair":  "Renminbi CNY",
+                       "value":  "6.6785",
+                       "note":  "Yuan setiap dolar A.S. Salib biasa untuk perdagangan China dan rantaian bekalan Asia."
+                   },
+                   {
+                       "pair":  "Ringgit MYR",
+                       "value":  "4.1563",
+                       "note":  "Ringgit setiap dolar A.S. Harga ini memberi makan kepada kos tempatan apabila Malaysia mengimport tenaga dan elektronik."
+                   },
+                   {
+                       "pair":  "Rupee India INR",
+                       "value":  "92.84",
+                       "note":  "Rupee setiap dolar A.S. India mengimport sebahagian besar minyak mentahnya, jadi dolar dan minyak tiba bersama-sama."
+                   },
+                   {
+                       "pair":  "Korea won KRW",
+                       "value":  "1,333.06",
+                       "note":  "Menang setiap dolar A.S. Ekonomi eksport yang sensitif kepada pembiayaan dolar dan permintaan dunia."
+                   },
+                   {
+                       "pair":  "Dolar Singapura SGD",
+                       "value":  "1.2983",
+                       "note":  "Dolar Singapura setiap dolar A.S. Salib perdagangan dan pembiayaan serantau."
+                   },
+                   {
+                       "pair":  "Baht Thai THB",
+                       "value":  "33.91",
+                       "note":  "Baht setiap dolar A.S. Pendapatan pelancongan dan eksport masih kembali kepada kuasa beli tempatan."
+                   },
+                   {
+                       "pair":  "Peso Mexico MXN",
+                       "value":  "19.849",
+                       "note":  "Peso setiap dolar A.S. Rantaian bekalan Amerika Utara menjadikan peso sensitif terhadap kadar dan berita dasar A.S."
+                   },
+                   {
+                       "pair":  "BRL sebenar Brazil",
+                       "value":  "5.6487",
+                       "note":  "Reais setiap dolar A.S. Selalunya dilihat sebagai pengukur aliran pasaran baru muncul."
+                   }
+               ],
+    "cbankTag":  "BANK PUSAT LAIN",
+    "cbankTitle":  "Bank pusat lain masih berada di landasan mereka sendiri",
+    "cbankDesc":  "Fed menetapkan kadar A.S. Ia tidak menetapkan milik orang lain. Membariskan beberapa bank pusat ialah satu cara untuk melihat jurang kadar, bukan kedudukan siapa yang betul. Mandat, alatan dan tarikh mesyuarat berbeza.",
+    "cbankAltA":  "Sungai Thames dan Jambatan Menara di London",
+    "cbankAltB":  "Pemandangan jalanan malam di Tokyo",
+    "cbankNote":  "Kadar datang daripada setiap bank pusat atau penerbit yang diberi kuasa. Julat Fed adalah dari keputusan 9 Dis 2026. Jadual adalah untuk perbandingan, bukan ramalan langkah seterusnya.",
+    "cbankRows":  [
+                      {
+                          "name":  "Rizab Persekutuan · sasaran dana",
+                          "rate":  "4.00–4.25%",
+                          "note":  "Meningkat 25 bp pada 9 Dis 2026. Mesyuarat seterusnya ialah 26–27 Jan 2027."
+                      },
+                      {
+                          "name":  "ECB · kadar kemudahan deposit",
+                          "rate":  "2.75%",
+                          "note":  "Meningkat 25 bp pada 17 Dis 2026, berkuat kuasa 23 Dis. Kadar pembiayaan semula utama ialah 2.90%."
+                      },
+                      {
+                          "name":  "Bank of Japan · garis panduan kadar panggilan semalaman",
+                          "rate":  "Kira-kira 1.50%",
+                          "note":  "Dibangkitkan pada 18 Dis 2026 dengan undian 7–2, berkuat kuasa 21 Dis. Mesyuarat seterusnya ialah 21–22 Jan 2027."
+                      },
+                      {
+                          "name":  "Bank of England · Kadar Bank",
+                          "rate":  "4.00%",
+                          "note":  "Tidak berubah pada 17 Dis 2026 dengan undian 5–4. Empat ahli mahukan 4.25%. Keputusan seterusnya ialah 4 Feb 2027."
+                      },
+                      {
+                          "name":  "PBOC · LPR 1 tahun",
+                          "rate":  "3.00%",
+                          "note":  "Diterbitkan 21 Dis 2026. LPR melebihi 5 tahun ialah 3.50%. LPR ialah rujukan harga pinjaman, bukan objek yang sama dengan kadar polisi semalaman."
+                      },
+                      {
+                          "name":  "Bank Negara Malaysia · kadar dasar semalaman",
+                          "rate":  "2.75%",
+                          "note":  "Tidak berubah pada 5 Nov 2026. Tarikh keputusan seterusnya ialah 21 Jan 2027."
+                      }
+                  ],
+    "commodTag":  "MINYAK, MAKANAN, EMAS",
+    "commodTitle":  "Bagaimana minyak, makanan dan emas menulis semula bil import",
+    "commodDesc":  "Kebanyakan komoditi disebut dalam dolar. Negara pengimport perlu memerhatikan dua harga: harga dolar barangan itu dan berapa banyak dolar yang boleh dibeli oleh mata wang tempatan. Emas juga dipegang sebagai aset rizab dan syurga, dan ia bergerak dengan kadar dan dolar. Angka di bawah adalah statistik awam, bukan berurusan sebut harga.",
+    "commodAltA":  "Loji penapisan dan kapal tangki di sebelah pelabuhan, untuk import tenaga",
+    "commodAltB":  "Selonggok biji gandum, untuk harga makanan",
+    "commodAltC":  "Gambar dekat jongkong emas, untuk rizab dan permintaan syurga",
+    "commodNote":  "Brent ialah harga spot Brent FRED Europe, pemerhatian terkini 22 Dis 2026. Gandum ialah harga bulanan gandum global FRED untuk November 2026. Harga auns emas langsung ditinggalkan kerana siri harian rasmi semasa tidak tersedia untuk dipetik secara langsung.",
+    "commodCards":  [
+                        {
+                            "kicker":  "Minyak mentah Brent",
+                            "value":  "USD 93.05 / tong",
+                            "note":  "FRED, 22 Dis 2026. Tenaga masih merupakan talian terbesar pada bil import banyak negara."
+                        },
+                        {
+                            "kicker":  "Gandum global",
+                            "value":  "USD 196.35 / tan",
+                            "note":  "Harga bulanan FRED, November 2026. Harga bijirin yang lebih rendah mengurangkan tekanan import makanan, tetapi mata wang yang lebih lemah boleh menaikkan semula kos tempatan."
+                        },
+                        {
+                            "kicker":  "emas",
+                            "value":  "Tonton dolar dan kadar sebenar",
+                            "note":  "Emas sering bergerak bertentangan dengan dolar dan hasil sebenar AS. Bank pusat juga memegangnya, tetapi ia bukan sebahagian daripada saham mata wang IMF rizab pertukaran asing."
+                        }
+                    ],
+    "importCards":  [
+                        {
+                            "kicker":  "Bagaimana rang undang-undang itu dibina",
+                            "title":  "Harga dolar dikalikan dengan kadar pertukaran",
+                            "body":  "Jika setong masih berharga 93 dolar dan mata wang tempatan jatuh 10 peratus berbanding dolar, kos mata wang tempatan meningkat kira-kira 10 peratus sebelum pengangkutan dan cukai. Dolar yang lebih kukuh boleh mengetatkan kewangan pengimport dengan sendirinya."
+                        },
+                        {
+                            "kicker":  "Siapa yang rasa dulu",
+                            "title":  "Pengimport tenaga dan makanan",
+                            "body":  "Jepun, India, Korea, dan banyak pasaran baru muncul mengimport minyak mentah. Harga gandum memberi makan kepada tepung, makanan dan inflasi makanan. Pengeksport mungkin memperoleh lebih banyak daripada harga yang lebih tinggi, tetapi mata wang rumah yang lebih kukuh boleh memberikan sebahagian daripada itu kembali."
+                        },
+                        {
+                            "kicker":  "Pautan Fed",
+                            "title":  "Kenaikan A.S. boleh sampai ke rak kedai",
+                            "body":  "Kadar A.S. yang lebih tinggi selalunya bergerak dengan dolar yang lebih kukuh. Negara lain boleh menghadapi kos import yang lebih tinggi walaupun mereka tidak menaikkan. Itulah sebabnya pembaca global menonton kedua-dua Fed dan mata wang tempatan."
+                        }
+                    ],
+    "flowsTag":  "ALIRAN DAN RIZAB",
+    "flowsTitle":  "Wang pasaran baru muncul, dan tempat rizab rasmi berada",
+    "flowsDesc":  "Apabila dolar mengukuh, pasaran baru muncul dengan hutang dolar memerlukan lebih banyak mata wang tempatan untuk membayar balik, dan sesetengah pelabur membawa wang kembali kepada aset A.S. Indeks dolar pasaran pesat membangun Fed H.10 menjejaki dolar berbanding sekumpulan mata wang pasaran pesat membangun.",
+    "flowsAlt":  "Terminal kontena, digunakan untuk perdagangan dunia dan aliran rentas sempadan",
+    "flowsNote":  "Indeks dolar adalah daripada Fed H.10 pada 24 Dis 2026. Saham rizab adalah daripada keluaran COFER IMF pada Disember 2026, meliputi suku ketiga 2026. Perubahan saham termasuk penilaian kadar pertukaran dan bukan kiraan hari yang sama bagi pembelian atau penjualan bank pusat.",
+    "flowsCards":  [
+                       {
+                           "kicker":  "indeks dolar EME",
+                           "title":  "133.79",
+                           "body":  "Fed H.10, 24 Dis 2026, Januari 2006 = 100. Indeks yang lebih tinggi bermakna dolar lebih kukuh berbanding mata wang pasaran baru muncul sebagai satu kumpulan."
+                       },
+                       {
+                           "kicker":  "Indeks dolar yang luas",
+                           "title":  "125.37",
+                           "body":  "Indeks dolar yang luas pada hari yang sama. Ia meliputi set rakan dagangan yang lebih luas dan berguna di samping indeks pasaran baru muncul."
+                       },
+                       {
+                           "kicker":  "Tekanan hutang",
+                           "title":  "Hutang dolar semakin berat",
+                           "body":  "Jika pendapatan dalam mata wang tempatan dan hutang dalam dolar, mata wang rumah yang lebih lemah meningkatkan beban pembayaran balik. Itu berbeza daripada gadai janji isi rumah A.S."
+                       },
+                       {
+                           "kicker":  "mengalir",
+                           "title":  "Jurang kadar menarik penjimatan",
+                           "body":  "Apabila kadar pendek A.S. lebih tinggi, beberapa simpanan kekal dalam aset dolar. Pasaran baru muncul yang mahukan mata wang yang lebih stabil sering menghadapi pilihan yang lebih sukar antara pertumbuhan dan kadar."
+                       }
+                   ],
+    "reserveTag":  "SAHAM RIZAB",
+    "reserveTitle":  "Bahagian mata wang rizab yang diperuntukkan, suku ketiga 2026",
+    "reserveDesc":  "IMF menjejaki mata wang yang dipegang oleh bank pusat dalam rizab pertukaran asing. Dolar masih merupakan bahagian terbesar, tetapi ia lebih rendah daripada sedekad yang lalu. Bahagian yang lebih rendah boleh diperoleh daripada penilaian atau daripada perubahan dalam campuran rizab, dan kedua-dua cerita itu harus dibaca secara berasingan.",
+    "reserveRows":  [
+                        {
+                            "label":  "dolar A.S",
+                            "value":  "56.33%",
+                            "share":  56.33
+                        },
+                        {
+                            "label":  "Euro",
+                            "value":  "20.60%",
+                            "share":  20.60
+                        },
+                        {
+                            "label":  "Yen Jepun",
+                            "value":  "5.50%",
+                            "share":  5.50
+                        },
+                        {
+                            "label":  "Pound sterling",
+                            "value":  "4.67%",
+                            "share":  4.67
+                        },
+                        {
+                            "label":  "Renminbi",
+                            "value":  "2.06%",
+                            "share":  2.06
+                        }
+                    ],
+    "datesTag":  "JANUARI 2027",
+    "datesTitle":  "Tarikh untuk disimpan sebagai 2027 dibuka",
+    "datesDesc":  "Pasaran dunia tidak hanya menunggu Fed. Januari membawa penetapan utama pinjaman, keputusan bank pusat Asia, dan mesyuarat dasar A.S.. Tarikh mengikut kalendar yang diterbitkan setiap institusi dan masih boleh bergerak.",
+    "datesRows":  [
+                      [
+                          "Sekitar 20 Jan 2027",
+                          "China menerbitkan LPR bulan itu. Jika keluaran biasa hari ke-20 diselaraskan, notis rasmi akan mengawal."
+                      ],
+                      [
+                          "21 Jan 2027",
+                          "Bank Negara Malaysia mengumumkan keputusan kadar dasar semalamannya."
+                      ],
+                      [
+                          "21–22 Jan 2027",
+                          "Mesyuarat dasar monetari Bank of Japan."
+                      ],
+                      [
+                          "26–27 Jan 2027",
+                          "Mesyuarat FOMC, dengan sidang akhbar."
+                      ],
+                      [
+                          "4 Feb 2027",
+                          "Keputusan Kadar Bank Bank of England."
+                      ],
+                      [
+                          "Teks rasmi masih belum selesai",
+                          "Minit mesyuarat 8–9 Dis 2026 dijadualkan pada jam 2:00 petang. Waktu Timur pada 30 Dis. Sehingga federalreserve.gov menyiarkan teks, parafrasa bukanlah pengganti minit."
+                      ]
+                  ],
+    "sources":  "Angka papan pemuka dimuat semula setiap hari daripada New York Fed, FRED, BEA, BLS, Fed H.4.1, keluk hasil Perbendaharaan A.S. dan sebut harga indeks dolar awam. Bahagian pemerhati dunia juga menggunakan kadar pertukaran Fed H.10, harga komoditi FRED, keputusan bank pusat yang diterbitkan dan saham rizab IMF COFER. Bacaan mendalam mengekalkan latar belakang hari ia ditulis."
 };

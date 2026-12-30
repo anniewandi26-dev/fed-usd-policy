@@ -48,48 +48,6 @@ window.FED_LOCALES["nl"] = {
                        "tone":  "muted"
                    }
                ],
-    "pills":  [
-                  {
-                      "id":  "overview",
-                      "label":  "Overzicht"
-                  },
-                  {
-                      "id":  "mandate",
-                      "label":  "Mandaat"
-                  },
-                  {
-                      "id":  "simulator",
-                      "label":  "Laboratorium"
-                  },
-                  {
-                      "id":  "tools",
-                      "label":  "Hulpmiddelen"
-                  },
-                  {
-                      "id":  "path",
-                      "label":  "Pad"
-                  },
-                  {
-                      "id":  "timeline",
-                      "label":  "TIJDLIJN"
-                  },
-                  {
-                      "id":  "articles",
-                      "label":  "Lezen"
-                  },
-                  {
-                      "id":  "quiz",
-                      "label":  "Quiz"
-                  },
-                  {
-                      "id":  "chairs",
-                      "label":  "STOELEN"
-                  },
-                  {
-                      "id":  "glossary",
-                      "label":  "Voorwaarden"
-                  }
-              ],
     "ticker":  [
                    "Fed-fondsen 4,00–4,25%",
                    "IORB 4,15%",
@@ -342,24 +300,6 @@ window.FED_LOCALES["nl"] = {
                               "explain":  "Alle drie de krachten kunnen de dollar optillen. De betekenis van het beleid verschilt: Amerikaanse rentetarieven, toevluchtsoordstromen of het probleem van een andere economie zelf."
                           }
                       ],
-    "dock":  [
-                 {
-                     "id":  "overview",
-                     "label":  "Thuis"
-                 },
-                 {
-                     "id":  "simulator",
-                     "label":  "Laboratorium"
-                 },
-                 {
-                     "id":  "articles",
-                     "label":  "Lezen"
-                 },
-                 {
-                     "id":  "quiz",
-                     "label":  "Quiz"
-                 }
-             ],
     "chairTap":  "Tik op een kaart voor wat die ambtstermijn heeft nagelaten",
     "chairsTapHint":  "Open een kaart om de belangrijkste keuzes van die ambtstermijn te zien.",
     "simTag":  "BELEID LAB",
@@ -508,7 +448,6 @@ window.FED_LOCALES["nl"] = {
     "sheetClose":  "Dichtbij",
     "footer":  "Deze pagina verzamelt openbare bronnen om het mandaat van de Fed, de renteinstrumenten en de rol van de dollar uit te leggen. Cijfers veranderen wanneer officiële releases worden bijgewerkt. Niets hier is beleggen, handelen of juridisch advies.",
     "sourcesLabel":  "Belangrijkste bronnen",
-    "sources":  "Dashboardcijfers worden dagelijks vernieuwd van de New York Fed, FRED, BEA, BLS, de Fed H.4.1, de rentecurve van de Amerikaanse staatsobligaties en een openbare dollar-indexquote.",
     "articles":  [
                      {
                          "id":  "ch-fed",
@@ -890,5 +829,365 @@ window.FED_LOCALES["nl"] = {
                  "toolsBalLabel":  "Balans ({date})",
                  "toolsBalValue":  "${value} biljoen",
                  "sources":  "Dashboardcijfers worden dagelijks vernieuwd van de New York Fed, FRED, BEA, BLS, de Fed H.4.1, de rentecurve van de Amerikaanse staatsobligaties en een openbare dollar-indexquote. Diepe lezingen behouden de achtergrond van de dag waarop ze werden geschreven."
-             }
+             },
+    "pills":  [
+                  {
+                      "id":  "overview",
+                      "label":  "Overzicht"
+                  },
+                  {
+                      "id":  "catalog",
+                      "label":  "Inhoud"
+                  },
+                  {
+                      "id":  "mandate",
+                      "label":  "VS-beleid"
+                  },
+                  {
+                      "id":  "fx",
+                      "label":  "Valuta"
+                  },
+                  {
+                      "id":  "cbanks",
+                      "label":  "Centrale banken"
+                  },
+                  {
+                      "id":  "commod",
+                      "label":  "Grondstoffen"
+                  },
+                  {
+                      "id":  "flows",
+                      "label":  "Reserves"
+                  },
+                  {
+                      "id":  "articles",
+                      "label":  "Lezen"
+                  },
+                  {
+                      "id":  "quiz",
+                      "label":  "Quiz"
+                  }
+              ],
+    "dock":  [
+                 {
+                     "id":  "overview",
+                     "label":  "Start"
+                 },
+                 {
+                     "id":  "catalog",
+                     "label":  "Inhoud"
+                 },
+                 {
+                     "id":  "flows",
+                     "label":  "Wereld"
+                 },
+                 {
+                     "id":  "articles",
+                     "label":  "Lezen"
+                 }
+             ],
+    "catalogTag":  "CATALOGUS",
+    "catalogTitle":  "Lees eerst de catalogus en open vervolgens de details",
+    "catalogDesc":  "De pagina is opgesplitst in vijf groepen. De eerste is hoe de Fed beslist. De tweede is hoe de dollar reist. De derde heeft betrekking op andere valuta\u0027s, centrale banken en grondstoffen. De vierde bevat lange lectuur en stoelportretten. De vijfde is om te controleren wat je hebt geleerd. Tik op een kaart om daarheen te springen.",
+    "catalogCards":  [
+                         {
+                             "id":  "mandate",
+                             "img":  "images/boardroom.jpg",
+                             "alt":  "Vergaderzaal van de Federal Reserve Board",
+                             "kicker":  "Groep 1 · Amerikaans beleid",
+                             "title":  "Mandaat, tools, kalender en de puntjes",
+                             "body":  "Deze groep blijft binnen het Amerikaanse beleid: de inflatie- en werkgelegenheidsdoelstellingen, de rentecorridor, de balans, de vergaderkalender en de renteprojecties van ambtenaren voor 2027."
+                         },
+                         {
+                             "id":  "path",
+                             "img":  "images/hero-eccles.jpg",
+                             "alt":  "Het Eccles-gebouw in Washington",
+                             "kicker":  "Groep 2 · Dollarpad",
+                             "title":  "Hoe een koerswijziging valuta\u0027s en rekeningen bereikt",
+                             "body":  "Begin met de Federal Funds-rente en volg de financieringskosten, de dollar, de importprijzen en de cashflow van huishoudens. De tijdlijn zet deze stappen op een rij."
+                         },
+                         {
+                             "id":  "world",
+                             "img":  "images/world-map.jpg",
+                             "alt":  "Een wereldkaart op houten planken",
+                             "kicker":  "Groep 3 · Wereldoverzicht",
+                             "title":  "Wisselkoersen, andere centrale banken, olie, voedsel en reserves",
+                             "body":  "Lezers buiten de Verenigde Staten letten doorgaans op hun eigen valuta, importrekening en financieringsvoorwaarden. Deze groep onderscheidt valuta, beleidsrentes, grondstoffenprijzen en reserveaandelen."
+                         },
+                         {
+                             "id":  "articles",
+                             "img":  "images/fomc-2026.jpg",
+                             "alt":  "Een bijeenkomst van het Federaal Open Marktcomité",
+                             "kicker":  "Groep 4 · Lezen en archiveren",
+                             "title":  "Lange nieuwslezingen en voormalige voorzitters",
+                             "body":  "De longreads bevatten het beleidsnieuws van de week. De stoelkaarten vergelijken hoe verschillende termen communiceerden en met crises omgingen."
+                         },
+                         {
+                             "id":  "quiz",
+                             "img":  "images/eccles-eagle.jpg",
+                             "alt":  "Adelaarsreliëf op het Eccles-gebouw",
+                             "kicker":  "Groep 5 · Controleer jezelf",
+                             "title":  "Controlelijst, quiz en woordenlijst",
+                             "body":  "Gebruik na het lezen de checklist en vervolgens de quiz. Gouden woordenlijsttermen openen een notitie in eenvoudige taal."
+                         }
+                     ],
+    "worldTag":  "WERELDOVERZICHT",
+    "worldTitle":  "Als de Fed in beweging komt, veranderen de grootboeken over de hele wereld ook",
+    "worldDesc":  "De dollar is in veel landen een gemeenschappelijke munteenheid voor import, leningen en reserves. Een verandering in de Amerikaanse rente kan de wisselkoersen, de keuzes van andere centrale banken en de dollarprijzen van olie, voedsel en goud beïnvloeden. In de onderstaande secties worden deze onderwerpen uit elkaar gehouden. Figuren zijn gedateerd en bedoeld om te leren.",
+    "worldAlt":  "Een wereldkaart op houten planken, gebruikt voor de wereldhorlogecatalogus",
+    "worldCards":  [
+                       {
+                           "kicker":  "FX",
+                           "title":  "Hoeveel dollar kan men kopen met één eenheid lokale valuta",
+                           "body":  "Veel energie- en voedselcontracten zijn geprijsd in dollars. Als de lokale munt verzwakt, kost dezelfde vracht thuis meer."
+                       },
+                       {
+                           "kicker":  "Centrale banken",
+                           "title":  "Andere rentetarieven hoeven de Fed niet te volgen",
+                           "body":  "Europa, Japan, Groot-Brittannië, China en Maleisië worden elk met hun eigen inflatie en groei geconfronteerd. Veranderingen in renteverschillen beïnvloeden waar geld blijft."
+                       },
+                       {
+                           "kicker":  "Grondstoffen",
+                           "title":  "Olie en voedsel herschrijven eerst de importwet",
+                           "body":  "Ruwe ruwe olie, tarwe en goud worden in dollars genoteerd. Wanneer de dollar stijgt, kan een importerend land de druk voelen, zelfs als de grondstoffenprijs zelf onveranderd blijft."
+                       },
+                       {
+                           "kicker":  "Stromen",
+                           "title":  "Opkomende markten voelen de dollar scherper",
+                           "body":  "Als de schuld in dollars luidt, verhoogt een sterkere dollar de lokale terugbetalingskosten. Reserve-aandelen laten zien hoeveel officieel spaargeld er nog in dollars zit."
+                       }
+                   ],
+    "fxTag":  "VALUTA",
+    "fxTitle":  "Belangrijke valuta\u0027s ten opzichte van de dollar, op basis van officiële referentiekoersen",
+    "fxDesc":  "De tabel maakt gebruik van de Fed H.10-release van 28 december 2026. De laatst genoteerde handelsdag is 24 december. Euro, pond sterling en de Australische dollar worden weergegeven als Amerikaanse dollars per buitenlandse eenheid. De andere zijn vreemde valuta per Amerikaanse dollar. Dit zijn middagaankoopkoersen in New York, geen live handelsprijzen.",
+    "fxAlt":  "Een stapel bankbiljetten uit verschillende landen",
+    "fxNote":  "Bron: Federal Reserve H.10, gepubliceerd op 28 december 2026, cijfers voor 24 december 2026. De liquiditeit tijdens de feestdagen is schaars, dus de niveaus zijn alleen ter studie bedoeld.",
+    "fxRows":  [
+                   {
+                       "pair":  "Euro EUR",
+                       "value":  "1,0711 USD",
+                       "note":  "Amerikaanse dollars per euro. Wanneer de dollarindex stijgt, is de euro meestal de eerste cross-people check."
+                   },
+                   {
+                       "pair":  "Pond GBP",
+                       "value":  "1,2801 USD",
+                       "note":  "Amerikaanse dollars per pond. Zelfs als de Bank of England standhoudt, beweegt het pond sterling nog steeds mee met de mondiale dollar."
+                   },
+                   {
+                       "pair":  "Australische dollar AUD",
+                       "value":  "0,6525 USD",
+                       "note":  "Amerikaanse dollars per Australische dollar. De valuta van een grondstoffenexporteur, vaak gebruikt als risicometer."
+                   },
+                   {
+                       "pair":  "Yen JPY",
+                       "value":  "161.83",
+                       "note":  "Yen per Amerikaanse dollar. De Japanse rente blijft onder de Amerikaanse rente, dus het verschil maakt deel uit van de yenachtergrond."
+                   },
+                   {
+                       "pair":  "Renminbi CNY",
+                       "value":  "6.6785",
+                       "note":  "Yuan per Amerikaanse dollar. Een gemeenschappelijk kruis voor de Chinese handel en de Aziatische toeleveringsketens."
+                   },
+                   {
+                       "pair":  "Ringgit MYR",
+                       "value":  "4.1563",
+                       "note":  "Ringgit per Amerikaanse dollar. Deze prijs voedt de lokale kosten wanneer Maleisië energie en elektronica importeert."
+                   },
+                   {
+                       "pair":  "Indiase roepie INR",
+                       "value":  "92.84",
+                       "note":  "Roepies per Amerikaanse dollar. India importeert een groot deel van zijn ruwe olie, dus de dollar en de olie komen samen aan."
+                   },
+                   {
+                       "pair":  "Koreaanse won KRW",
+                       "value":  "1,333.06",
+                       "note":  "Gewonnen per Amerikaanse dollar. Een exporteconomie die gevoelig is voor dollarfinanciering en de mondiale vraag."
+                   },
+                   {
+                       "pair":  "Singaporese dollar SGD",
+                       "value":  "1.2983",
+                       "note":  "Singaporese dollars per Amerikaanse dollar. Een regionaal handels- en financieringskruis."
+                   },
+                   {
+                       "pair":  "Thaise baht THB",
+                       "value":  "33.91",
+                       "note":  "Baht per Amerikaanse dollar. Toerisme en exportinkomsten keren nog steeds terug naar de lokale koopkracht."
+                   },
+                   {
+                       "pair":  "Mexicaanse peso MXN",
+                       "value":  "19.849",
+                       "note":  "Pesos per Amerikaanse dollar. Noord-Amerikaanse toeleveringsketens maken de peso gevoelig voor Amerikaanse rente- en beleidsnieuws."
+                   },
+                   {
+                       "pair":  "Braziliaanse real BRL",
+                       "value":  "5.6487",
+                       "note":  "Reais per Amerikaanse dollar. Vaak gezien als een graadmeter voor de stromen in de opkomende markten."
+                   }
+               ],
+    "cbankTag":  "ANDERE CENTRALE BANKEN",
+    "cbankTitle":  "Andere centrale banken volgen nog steeds hun eigen weg",
+    "cbankDesc":  "De Fed stelt de Amerikaanse rente vast. Het stelt die van iemand anders niet in. Het op een rij zetten van verschillende centrale banken is een manier om renteverschillen te zien, en niet een rangschikking van wie gelijk heeft. Mandaten, instrumenten en vergaderdata verschillen.",
+    "cbankAltA":  "De rivier de Theems en de Tower Bridge in Londen",
+    "cbankAltB":  "Een nachtelijk straatbeeld in Tokio",
+    "cbankNote":  "De tarieven zijn afkomstig van elke centrale bank of haar geautoriseerde uitgever. De Fed-range is afkomstig uit het besluit van 9 december 2026. De tabel is ter vergelijking, geen voorspelling van de volgende zet.",
+    "cbankRows":  [
+                      {
+                          "name":  "Federal Reserve · fondsdoelstelling",
+                          "rate":  "4.00–4.25%",
+                          "note":  "Verhoogde 25 bp op 9 december 2026. De volgende vergadering is 26-27 januari 2027."
+                      },
+                      {
+                          "name":  "ECB · rente op de depositofaciliteit",
+                          "rate":  "2.75%",
+                          "note":  "Op 17 december 2026 met ingang van 23 december met 25 bp verhoogd. De basisherfinancieringsrente bedraagt ​​2,90%."
+                      },
+                      {
+                          "name":  "Bank of Japan · richtlijn voor nachtelijke call-rates",
+                          "rate":  "Ongeveer 1,50%",
+                          "note":  "Aan de orde gesteld op 18 december 2026 met 7–2 stemmen, met ingang van 21 december. De volgende vergadering is van 21–22 januari 2027."
+                      },
+                      {
+                          "name":  "Bank of England · Bankrente",
+                          "rate":  "4.00%",
+                          "note":  "Ongewijzigd gelaten op 17 december 2026 met 5–4 stemmen. Vier leden wilden 4,25%. Het eerstvolgende besluit is 4 februari 2027."
+                      },
+                      {
+                          "name":  "PBOC · 1 jaar LPR",
+                          "rate":  "3.00%",
+                          "note":  "Gepubliceerd 21 december 2026. De LPR over een periode van meer dan 5 jaar bedraagt ​​3,50%. LPR is een referentie voor de prijsbepaling van leningen en niet hetzelfde doel als een nachtelijke beleidsrente."
+                      },
+                      {
+                          "name":  "Bank Negara Maleisië · nachtelijke beleidsrente",
+                          "rate":  "2.75%",
+                          "note":  "Ongewijzigd gelaten op 5 nov 2026. De eerstvolgende besluitdatum is 21 jan 2027."
+                      }
+                  ],
+    "commodTag":  "OLIE, VOEDSEL, GOUD",
+    "commodTitle":  "Hoe olie, voedsel en goud een importwet herschrijven",
+    "commodDesc":  "De meeste grondstoffen worden in dollars genoteerd. Een importerend land moet op twee prijzen letten: de dollarprijs van het goed, en hoeveel dollars de lokale valuta kan kopen. Goud wordt ook aangehouden als reserve en veilige haven, en beweegt mee met de koersen en de dollar. De onderstaande cijfers zijn openbare statistieken en geen handelsoffertes.",
+    "commodAltA":  "Een raffinaderij en tanker naast een haven, voor de invoer van energie",
+    "commodAltB":  "Een stapel tarwekorrels, voor voedselprijzen",
+    "commodAltC":  "Close-up van goudstaven, voor reserves en vraag naar havens",
+    "commodNote":  "Brent is de FRED Europe Brent-spotprijs, laatste waarneming op 22 december 2026. Tarwe is de FRED mondiale tarwemaandprijs voor november 2026. Een live gouden ounce-prijs is weggelaten omdat er geen actuele officiële dagelijkse reeks beschikbaar was om direct te citeren.",
+    "commodCards":  [
+                        {
+                            "kicker":  "Brent ruwe olie",
+                            "value":  "93,05 dollar / vat",
+                            "note":  "FRED, 22 december 2026. Energie is nog steeds de grootste regel op de importrekeningen van veel landen."
+                        },
+                        {
+                            "kicker":  "Mondiale tarwe",
+                            "value":  "USD 196,35 / ton",
+                            "note":  "Maandprijs FRED, november 2026. Een lagere graanprijs verlicht de druk op de import van voedsel, maar een zwakkere munt kan de lokale kosten weer opdrijven."
+                        },
+                        {
+                            "kicker":  "Goud",
+                            "value":  "Let op de dollar en de reële koers",
+                            "note":  "Goud beweegt zich vaak tegengesteld aan de dollar en de Amerikaanse reële rente. Centrale banken bezitten het ook, maar het maakt geen deel uit van de valutaaandelen van het IMF in de deviezenreserves."
+                        }
+                    ],
+    "importCards":  [
+                        {
+                            "kicker":  "Hoe het wetsvoorstel is opgebouwd",
+                            "title":  "Dollarprijs maal de wisselkoers",
+                            "body":  "Als een vat nog steeds 93 dollar kost en de lokale munt 10 procent daalt ten opzichte van de dollar, stijgen de kosten voor de lokale valuta met ongeveer 10 procent, exclusief vrachtkosten en belastingen. Een sterkere dollar kan op zichzelf de financiën van een importeur krapper maken."
+                        },
+                        {
+                            "kicker":  "Wie voelt het eerst",
+                            "title":  "Importeurs van energie en voedsel",
+                            "body":  "Japan, India, Korea en veel opkomende markten importeren ruwe olie. Tarweprijzen voeden de inflatie van meel, voer en voedsel. Exporteurs kunnen misschien meer verdienen aan hogere prijzen, maar een sterkere eigen munt kan een deel daarvan teruggeven."
+                        },
+                        {
+                            "kicker":  "De Fed-link",
+                            "title":  "Een Amerikaanse stijging kan het winkelschap bereiken",
+                            "body":  "Hogere Amerikaanse tarieven gaan vaak samen met een sterkere dollar. Andere landen kunnen te maken krijgen met hogere importkosten, zelfs als ze niet verhogen. Dat is de reden waarom mondiale lezers zowel naar de Fed als naar de eigen munt kijken."
+                        }
+                    ],
+    "flowsTag":  "STROMEN EN RESERVES",
+    "flowsTitle":  "Geld uit de opkomende markten, en waar de officiële reserves zitten",
+    "flowsDesc":  "Wanneer de dollar sterker wordt, hebben opkomende markten met dollarschulden meer lokale valuta nodig om terug te betalen, en sommige beleggers brengen geld terug naar Amerikaanse activa. De Fed H.10 dollar-index voor opkomende markten volgt de dollar ten opzichte van een mandje valuta\u0027s van opkomende markten.",
+    "flowsAlt":  "Een containerterminal, gebruikt voor wereldhandel en grensoverschrijdende stromen",
+    "flowsNote":  "Dollarindexen zijn afkomstig van Fed H.10 op 24 december 2026. Reserveaandelen zijn afkomstig van de IMF COFER-publicatie van december 2026, die het derde kwartaal van 2026 bestrijkt. Aandelenveranderingen omvatten wisselkoerswaardering en zijn geen telling van de aankoop of verkoop van centrale banken op dezelfde dag.",
+    "flowsCards":  [
+                       {
+                           "kicker":  "EME-dollarindex",
+                           "title":  "133.79",
+                           "body":  "Fed H.10, 24 december 2026, januari 2006 = 100. Een hogere index betekent dat de dollar sterker is ten opzichte van de valuta\u0027s van de opkomende markten als geheel."
+                       },
+                       {
+                           "kicker":  "Brede dollarindex",
+                           "title":  "125.37",
+                           "body":  "De brede dollarindex op dezelfde dag. Het bestrijkt een bredere groep handelspartners en is nuttig naast de index voor opkomende markten."
+                       },
+                       {
+                           "kicker":  "Schulden druk",
+                           "title":  "De dollarschuld wordt zwaarder",
+                           "body":  "Als het inkomen in de lokale valuta luidt en de schulden in dollars, verhoogt een zwakkere eigen valuta de terugbetalingslast. Dat is anders dan een Amerikaanse hypotheek."
+                       },
+                       {
+                           "kicker":  "Stromen",
+                           "title":  "Renteverschillen trekken besparingen aan",
+                           "body":  "Wanneer de Amerikaanse korte rente hoger is, blijft een deel van het spaargeld in dollaractiva. Opkomende markten die een stabielere munt willen, worden vaak geconfronteerd met een moeilijkere keuze tussen groei en rente."
+                       }
+                   ],
+    "reserveTag":  "RESERVE-AANDELEN",
+    "reserveTitle":  "Valutaaandelen van toegewezen reserves, derde kwartaal 2026",
+    "reserveDesc":  "Het IMF houdt bij welke valuta de centrale banken aan deviezenreserves aanhouden. De dollar heeft nog steeds het grootste aandeel, maar is lager dan tien jaar geleden. Een lager aandeel kan voortkomen uit de waardering of uit een verandering in de reservemix, en deze twee verhalen moeten afzonderlijk worden gelezen.",
+    "reserveRows":  [
+                        {
+                            "label":  "Amerikaanse dollar",
+                            "value":  "56.33%",
+                            "share":  56.33
+                        },
+                        {
+                            "label":  "Euro",
+                            "value":  "20.60%",
+                            "share":  20.60
+                        },
+                        {
+                            "label":  "Japanse yen",
+                            "value":  "5.50%",
+                            "share":  5.50
+                        },
+                        {
+                            "label":  "Pond sterling",
+                            "value":  "4.67%",
+                            "share":  4.67
+                        },
+                        {
+                            "label":  "Renminbi",
+                            "value":  "2.06%",
+                            "share":  2.06
+                        }
+                    ],
+    "datesTag":  "JANUARI 2027",
+    "datesTitle":  "Data om te behouden als 2027 begint",
+    "datesDesc":  "De wereldmarkten wachten niet alleen op de Fed. Januari brengt een vaststelling van de kredietprime, besluiten van de Aziatische centrale bank en de Amerikaanse beleidsvergadering. Data volgen de gepubliceerde kalender van elke instelling en kunnen nog steeds verschuiven.",
+    "datesRows":  [
+                      [
+                          "Rond 20 januari 2027",
+                          "China publiceert de LPR van die maand. Als de gebruikelijke release op de 20e dag wordt aangepast, is de officiële kennisgeving van toepassing."
+                      ],
+                      [
+                          "21 januari 2027",
+                          "Bank Negara Malaysia maakt haar nachtelijke beleidsrentebesluit bekend."
+                      ],
+                      [
+                          "21–22 januari 2027",
+                          "Monetaire beleidsvergadering van de Bank of Japan."
+                      ],
+                      [
+                          "26–27 januari 2027",
+                          "FOMC-bijeenkomst, met een persconferentie."
+                      ],
+                      [
+                          "4 februari 2027",
+                          "Bank of England Bankrentebesluit."
+                      ],
+                      [
+                          "Officiële tekst is nog in behandeling",
+                          "De notulen van de vergadering van 8 en 9 december 2026 waren gepland om 14.00 uur. Eastern Time op 30 december. Totdat federalreserve.gov de tekst plaatst, is een parafrase geen vervanging voor de notulen."
+                      ]
+                  ],
+    "sources":  "Dashboardcijfers worden dagelijks vernieuwd van de New York Fed, FRED, BEA, BLS, de Fed H.4.1, de rentecurve van de Amerikaanse staatsobligaties en een openbare dollar-indexquote. De world-watch-secties maken ook gebruik van Fed H.10-wisselkoersen, FRED-grondstoffenprijzen, gepubliceerde beslissingen van de centrale bank en IMF COFER-reserveaandelen. Diepe lezingen behouden de achtergrond van de dag waarop ze werden geschreven."
 };

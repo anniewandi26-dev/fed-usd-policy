@@ -48,48 +48,6 @@ window.FED_LOCALES["fi"] = {
                        "tone":  "muted"
                    }
                ],
-    "pills":  [
-                  {
-                      "id":  "overview",
-                      "label":  "Yleiskatsaus"
-                  },
-                  {
-                      "id":  "mandate",
-                      "label":  "Mandaatti"
-                  },
-                  {
-                      "id":  "simulator",
-                      "label":  "Lab"
-                  },
-                  {
-                      "id":  "tools",
-                      "label":  "Työkalut"
-                  },
-                  {
-                      "id":  "path",
-                      "label":  "Polku"
-                  },
-                  {
-                      "id":  "timeline",
-                      "label":  "AIKAJALA"
-                  },
-                  {
-                      "id":  "articles",
-                      "label":  "Lukea"
-                  },
-                  {
-                      "id":  "quiz",
-                      "label":  "Tietokilpailu"
-                  },
-                  {
-                      "id":  "chairs",
-                      "label":  "TUOLIT"
-                  },
-                  {
-                      "id":  "glossary",
-                      "label":  "Ehdot"
-                  }
-              ],
     "ticker":  [
                    "Fed-rahastot 4,00–4,25 %",
                    "IORB 4,15 %",
@@ -342,24 +300,6 @@ window.FED_LOCALES["fi"] = {
                               "explain":  "Kaikki kolme voimaa voivat nostaa dollaria. Politiikan merkitys vaihtelee: Yhdysvaltain hinnat, turvasatamavirrat tai toisen talouden oma ongelma."
                           }
                       ],
-    "dock":  [
-                 {
-                     "id":  "overview",
-                     "label":  "Kotiin"
-                 },
-                 {
-                     "id":  "simulator",
-                     "label":  "Lab"
-                 },
-                 {
-                     "id":  "articles",
-                     "label":  "Lukea"
-                 },
-                 {
-                     "id":  "quiz",
-                     "label":  "Tietokilpailu"
-                 }
-             ],
     "chairTap":  "Napauta korttia siitä, mitä tämä toimikausi jätti jälkeensä",
     "chairsTapHint":  "Avaa kortti nähdäksesi kyseisen kauden tärkeimmät vaihtoehdot.",
     "simTag":  "POLITIIKKALAB",
@@ -508,7 +448,6 @@ window.FED_LOCALES["fi"] = {
     "sheetClose":  "Lähellä",
     "footer":  "Tälle sivulle on koottu julkisia lähteitä selittämään Fedin mandaatti, korkotyökalut ja dollarin rooli. Luvut muuttuvat virallisten julkaisujen päivittyessä. Mikään tässä ei ole sijoittamista, kauppaa tai oikeudellista neuvontaa.",
     "sourcesLabel":  "Tärkeimmät lähteet",
-    "sources":  "Dashboardin luvut päivittyvät päivittäin New Yorkin keskuspankista, FRED:stä, BEA:sta, BLS:stä, Fed H.4.1:stä, Yhdysvaltain valtiovarainministeriön tuottokäyrästä ja julkisesta dollari-indeksinoteerauksesta.",
     "articles":  [
                      {
                          "id":  "ch-fed",
@@ -890,5 +829,365 @@ window.FED_LOCALES["fi"] = {
                  "toolsBalLabel":  "Tase ({date})",
                  "toolsBalValue":  "{value} biljoonaa dollaria",
                  "sources":  "Dashboardin luvut päivittyvät päivittäin New Yorkin keskuspankista, FRED:stä, BEA:sta, BLS:stä, Fed H.4.1:stä, Yhdysvaltain valtiovarainministeriön tuottokäyrästä ja julkisesta dollari-indeksinoteerauksesta. Syvät lukemat pitävät taustana kirjoittamispäivänä."
-             }
+             },
+    "pills":  [
+                  {
+                      "id":  "overview",
+                      "label":  "Yleiskatsaus"
+                  },
+                  {
+                      "id":  "catalog",
+                      "label":  "Sisällys"
+                  },
+                  {
+                      "id":  "mandate",
+                      "label":  "USA:n politiikka"
+                  },
+                  {
+                      "id":  "fx",
+                      "label":  "Valuutat"
+                  },
+                  {
+                      "id":  "cbanks",
+                      "label":  "Keskuspankit"
+                  },
+                  {
+                      "id":  "commod",
+                      "label":  "Raaka-aineet"
+                  },
+                  {
+                      "id":  "flows",
+                      "label":  "Varannot"
+                  },
+                  {
+                      "id":  "articles",
+                      "label":  "Lue"
+                  },
+                  {
+                      "id":  "quiz",
+                      "label":  "Visa"
+                  }
+              ],
+    "dock":  [
+                 {
+                     "id":  "overview",
+                     "label":  "Alku"
+                 },
+                 {
+                     "id":  "catalog",
+                     "label":  "Sisällys"
+                 },
+                 {
+                     "id":  "flows",
+                     "label":  "Maailma"
+                 },
+                 {
+                     "id":  "articles",
+                     "label":  "Lue"
+                 }
+             ],
+    "catalogTag":  "LUETTELO",
+    "catalogTitle":  "Lue ensin luettelo ja avaa sitten tiedot",
+    "catalogDesc":  "Sivu on jaettu viiteen ryhmään. Ensimmäinen on se, miten Fed päättää. Toinen on se, kuinka dollari liikkuu. Kolmas kattaa muut valuutat, keskuspankit ja hyödykkeet. Neljäs sisältää pitkiä lukemia ja tuolimuotokuvia. Viides on oppimasi tarkistaminen. Napauta korttia hypätäksesi sinne.",
+    "catalogCards":  [
+                         {
+                             "id":  "mandate",
+                             "img":  "images/boardroom.jpg",
+                             "alt":  "Federal Reserve Boardin kokoushuone",
+                             "kicker":  "Ryhmä 1 · Yhdysvaltain politiikka",
+                             "title":  "Mandaatti, työkalut, kalenteri ja pisteet",
+                             "body":  "Tämä ryhmä pysyy Yhdysvaltain politiikan sisällä: inflaatio- ja työllisyystavoitteet, korkokäytävä, tase, kokouskalenteri ja virkamiesten vuoden 2027 korkoennusteet."
+                         },
+                         {
+                             "id":  "path",
+                             "img":  "images/hero-eccles.jpg",
+                             "alt":  "Eccles-rakennus Washingtonissa",
+                             "kicker":  "Ryhmä 2 · Dollarin polku",
+                             "title":  "Kuinka kurssin muutos saavuttaa valuutat ja laskut",
+                             "body":  "Aloita liittovaltion rahastokorosta ja seuraa rahoituskustannuksia, dollaria, tuontihintoja ja kotitalouksien kassavirtaa. Aikajana asettaa nämä vaiheet järjestykseen."
+                         },
+                         {
+                             "id":  "world",
+                             "img":  "images/world-map.jpg",
+                             "alt":  "Maailmankartta puulaudoilla",
+                             "kicker":  "Ryhmä 3 · Maailmankatsaus",
+                             "title":  "Valuuttakurssit, muut keskuspankit, öljy, ruoka ja varannot",
+                             "body":  "Yhdysvaltojen ulkopuolella olevat lukijat tarkkailevat yleensä omaa valuuttaansa, tuontilaskuaan ja rahoitusehtojaan. Tämä ryhmä erottelee valuuttakurssit, vakuutuskorot, hyödykkeiden hinnat ja varaosakkeet."
+                         },
+                         {
+                             "id":  "articles",
+                             "img":  "images/fomc-2026.jpg",
+                             "alt":  "Liittovaltion avomarkkinakomitean kokous",
+                             "kicker":  "Ryhmä 4 · Lukee ja arkistoi",
+                             "title":  "Pitkät uutiset ja entiset tuolit",
+                             "body":  "Pitkät luennot paljastavat viikon politiikkauutiset. Tuolikortit vertailevat sitä, miten eri termit kommunikoivat ja käsittelivät kriisejä."
+                         },
+                         {
+                             "id":  "quiz",
+                             "img":  "images/eccles-eagle.jpg",
+                             "alt":  "Eagle relief Eccles-rakennuksessa",
+                             "kicker":  "Ryhmä 5 · Tarkista itsesi",
+                             "title":  "Tarkistuslista, tietokilpailu ja sanasto",
+                             "body":  "Kun olet lukenut, käytä tarkistuslistaa ja sitten tietokilpailua. Kultasanaston termit avaa selkeän kielen huomautuksen."
+                         }
+                     ],
+    "worldTag":  "MAAILMAN YLEISKATSAUS",
+    "worldTitle":  "Kun keskuspankki liikkuu, myös pääkirjat ympäri maailmaa muuttuvat",
+    "worldDesc":  "Dollari on monissa maissa yleinen tuonnin, lainanoton ja varannon valuutta. Yhdysvaltain kurssien muutos voi muuttaa valuuttakursseja, muiden keskuspankkien valintoja sekä öljyn, ruoan ja kullan dollarihintoja. Alla olevat osiot pitävät nämä aiheet erillään. Figuurit on päivätty ja tarkoitettu oppimiseen.",
+    "worldAlt":  "Maailmankartta puulaudoille, jota käytetään maailmankelloluettelossa",
+    "worldCards":  [
+                       {
+                           "kicker":  "FX",
+                           "title":  "Kuinka monta dollaria yksi yksikkö paikallista valuuttaa ostaa",
+                           "body":  "Monet energia- ja elintarvikesopimukset hinnoitellaan dollareissa. Jos paikallinen valuutta heikkenee, sama rahti maksaa enemmän kotona."
+                       },
+                       {
+                           "kicker":  "keskuspankit",
+                           "title":  "Muiden korkojen ei tarvitse seurata keskuspankkia",
+                           "body":  "Eurooppa, Japani, Iso-Britannia, Kiina ja Malesia kohtaavat kukin oman inflaationsa ja kasvunsa. Korkoerojen muutokset vaikuttavat siihen, missä rahat jäävät."
+                       },
+                       {
+                           "kicker":  "Hyödykkeet",
+                           "title":  "Öljy ja ruoka kirjoittavat ensin tuontilaskun",
+                           "body":  "Raakaöljy, vehnä ja kulta noteerataan dollareissa. Kun dollari nousee, tuojamaa voi tuntea puristuksen, vaikka itse hyödykkeiden hinta pysyisi ennallaan."
+                       },
+                       {
+                           "kicker":  "Virtaukset",
+                           "title":  "Kehittyvät markkinat tuntevat dollarin voimakkaammin",
+                           "body":  "Jos velka on dollareissa, vahvempi dollari nostaa paikallisia takaisinmaksukustannuksia. Varaosakkeet osoittavat, kuinka paljon virallisia säästöjä on edelleen dollareissa."
+                       }
+                   ],
+    "fxTag":  "VALUUTAT",
+    "fxTitle":  "Tärkeimmät valuutat suhteessa dollariin käyttäen virallisia viitekursseja",
+    "fxDesc":  "Taulukko käyttää Fed H.10 -julkaisua 28. joulukuuta 2026. Viimeisin noteerattu kaupankäyntipäivä on 24. joulukuuta. Euro, punta ja Australian dollari esitetään Yhdysvaltain dollareina ulkomaista yksikköä kohden. Muut ovat ulkomaan valuuttaa per Yhdysvaltain dollari. Nämä ovat keskipäivän ostohintoja New Yorkissa, eivät reaaliaikaisia ​​kauppahintoja.",
+    "fxAlt":  "Kasa seteleitä useista maista",
+    "fxNote":  "Lähde: Federal Reserve H.10, julkaistu 28.12.2026, noteeraukset 24.12.2026. Loman likviditeetti on heikko, joten tasot ovat vain tutkimusta varten.",
+    "fxRows":  [
+                   {
+                       "pair":  "Euroa euroa",
+                       "value":  "1,0711 USD",
+                       "note":  "Yhdysvaltain dollari per euro. Kun dollariindeksi nousee, euro on yleensä ensimmäinen ristiin."
+                   },
+                   {
+                       "pair":  "Englannin puntaa",
+                       "value":  "1,2801 USD",
+                       "note":  "Yhdysvaltain dollaria puntaa kohden. Vaikka Englannin keskuspankki pitää, punta liikkuu edelleen globaalin dollarin mukana."
+                   },
+                   {
+                       "pair":  "Australian dollari AUD",
+                       "value":  "0,6525 USD",
+                       "note":  "Yhdysvaltain dollaria Australian dollaria kohden. Hyödykkeiden viejän valuutta, jota käytetään usein riskimittarina."
+                   },
+                   {
+                       "pair":  "Jeni JPY",
+                       "value":  "161.83",
+                       "note":  "Jeni per Yhdysvaltain dollari. Japanin korot ovat edelleen Yhdysvaltain korkojen alapuolella, joten ero on osa jenin taustaa."
+                   },
+                   {
+                       "pair":  "Renminbi CNY",
+                       "value":  "6.6785",
+                       "note":  "Yuan per Yhdysvaltain dollari. Yhteinen risteytys Kiinan kaupalle ja Aasian toimitusketjuille."
+                   },
+                   {
+                       "pair":  "Ringgit MYR",
+                       "value":  "4.1563",
+                       "note":  "Ringgitti per Yhdysvaltain dollari. Tämä hinta ruokkii paikallisia kustannuksia, kun Malesia tuo energiaa ja elektroniikkaa."
+                   },
+                   {
+                       "pair":  "Intian rupia INR",
+                       "value":  "92.84",
+                       "note":  "Rupiaa per Yhdysvaltain dollari. Intia tuo suuren osan raakaöljystään, joten dollari ja öljy saapuvat yhteen."
+                   },
+                   {
+                       "pair":  "Korean won KRW",
+                       "value":  "1,333.06",
+                       "note":  "Voitti per Yhdysvaltain dollari. Vientitalous, joka on herkkä dollarirahoitukselle ja maailmanlaajuiselle kysynnälle."
+                   },
+                   {
+                       "pair":  "Singaporen dollari SGD",
+                       "value":  "1.2983",
+                       "note":  "Singaporen dollaria per Yhdysvaltain dollari. Alueellinen kaupan ja rahoituksen risti."
+                   },
+                   {
+                       "pair":  "Thaimaan bahti THB",
+                       "value":  "33.91",
+                       "note":  "Baht per Yhdysvaltain dollari. Matkailu ja vientitulot palaavat edelleen paikalliseen ostovoimaan."
+                   },
+                   {
+                       "pair":  "Meksikon peso MXN",
+                       "value":  "19.849",
+                       "note":  "Pesoja per Yhdysvaltain dollari. Pohjois-Amerikan toimitusketjut tekevät pesoista herkkiä Yhdysvaltain korkoille ja poliittisille uutisille."
+                   },
+                   {
+                       "pair":  "Brasilian real BRL",
+                       "value":  "5.6487",
+                       "note":  "Realit per Yhdysvaltain dollari. Katsotaan usein kehittyvien markkinoiden virtojen mittarina."
+                   }
+               ],
+    "cbankTag":  "MUUT KESKUSPANKIT",
+    "cbankTitle":  "Muut keskuspankit ovat edelleen omilla raiteillaan",
+    "cbankDesc":  "Fed määrää USA:n korot. Se ei aseta kenenkään muun. Useiden keskuspankkien asettaminen riviin on tapa nähdä korkoeroja, ei arvostusta siitä, kuka on oikeassa. Toimeksiannot, työkalut ja kokouspäivät vaihtelevat.",
+    "cbankAltA":  "Thames-joki ja Tower Bridge Lontoossa",
+    "cbankAltB":  "Yö katukuva Tokiossa",
+    "cbankNote":  "Korot tulevat jokaiselta keskuspankilta tai sen valtuutetulta julkaisijalta. Fedin valikoima on peräisin 9. joulukuuta 2026 tehdystä päätöksestä. Taulukko on vertailua varten, ei ennuste seuraavasta siirrosta.",
+    "cbankRows":  [
+                      {
+                          "name":  "Federal Reserve · rahastotavoite",
+                          "rate":  "4.00–4.25%",
+                          "note":  "Nostettu 25 bp 9.12.2026. Seuraava kokous on 26.–27.1.2027."
+                      },
+                      {
+                          "name":  "EKP · talletuskorko",
+                          "rate":  "2.75%",
+                          "note":  "Korotus 25 bp 17.12.2026, voimassa 23.12. Perusrahoituskorko on 2,90 %."
+                      },
+                      {
+                          "name":  "Japanin keskuspankki · yön yli -puhelukorkoohje",
+                          "rate":  "Noin 1,50 %",
+                          "note":  "Esitetty 18.12.2026 äänin 7–2, voimaan 21.12. Seuraava kokous on 21.–22.1.2027."
+                      },
+                      {
+                          "name":  "Englannin keskuspankki · Pankkikorko",
+                          "rate":  "4.00%",
+                          "note":  "Jätettiin ennalleen 17.12.2026 äänin 5–4. Neljä jäsentä halusi 4,25 prosenttia. Seuraava päätös on 4.2.2027."
+                      },
+                      {
+                          "name":  "PBOC · 1 vuoden LPR",
+                          "rate":  "3.00%",
+                          "note":  "Julkaistu 21. joulukuuta 2026. Yli 5 vuoden LPR on 3,50 %. LPR on lainan hinnoitteluviite, ei sama kohde kuin yön yli -vakuutuskorko."
+                      },
+                      {
+                          "name":  "Bank Negara Malaysia · yön yli -politiikkakorko",
+                          "rate":  "2.75%",
+                          "note":  "Jätetty ennallaan 5.11.2026. Seuraava päätöspäivä on 21.1.2027."
+                      }
+                  ],
+    "commodTag":  "ÖLJY, RUOKA, KULLA",
+    "commodTitle":  "Kuinka öljy, ruoka ja kulta kirjoittavat tuontilaskun uudelleen",
+    "commodDesc":  "Useimmat hyödykkeet noteerataan dollareissa. Tuojamaan on tarkkailtava kahta hintaa: tavaran dollarihintaa ja kuinka monta dollaria paikallisella valuutalla voi ostaa. Kultaa pidetään myös varanto- ja turvasatamana, ja se liikkuu kurssien ja dollarin mukana. Alla olevat luvut ovat julkisia tilastoja, eivät lainauksia.",
+    "commodAltA":  "Jalostamo ja tankkeri sataman vieressä, energian tuontia varten",
+    "commodAltB":  "Kasa vehnän jyviä elintarvikkeiden hintoihin",
+    "commodAltC":  "Lähikuva kultaharkkoja varantojen ja kysynnän kannalta",
+    "commodNote":  "Brent on FRED Europen Brent spot -hinta, viimeisin havainto 22.12.2026. Vehnä on FRED:n vehnän kuukausihinta marraskuussa 2026. Elävä kultaunssin hinta on jätetty pois, koska nykyistä virallista päiväsarjaa ei ollut saatavilla suoraan lainattavaksi.",
+    "commodCards":  [
+                        {
+                            "kicker":  "Brent raakaöljyä",
+                            "value":  "93,05 USD / tynnyri",
+                            "note":  "FRED, 22. joulukuuta 2026. Energia on edelleen suurin rivi monien maiden tuontilaskuissa."
+                        },
+                        {
+                            "kicker":  "Globaali vehnä",
+                            "value":  "196,35 USD / tonni",
+                            "note":  "FRED-kuukausihinta, marraskuu 2026. Viljan alhaisempi hinta lievittää elintarviketuontipaineita, mutta heikompi valuutta voi jälleen nostaa paikallisia kustannuksia."
+                        },
+                        {
+                            "kicker":  "Kulta",
+                            "value":  "Katso dollaria ja reaalikursseja",
+                            "note":  "Kulta liikkuu usein dollaria ja Yhdysvaltain reaalituottoa vastaan. Myös keskuspankit pitävät sitä hallussaan, mutta se ei ole osa IMF:n valuuttaosuuksia valuuttavarannoista."
+                        }
+                    ],
+    "importCards":  [
+                        {
+                            "kicker":  "Miten lasku rakennetaan",
+                            "title":  "Dollarin hinta kertaa valuuttakurssi",
+                            "body":  "Jos tynnyri maksaa edelleen 93 dollaria ja paikallinen valuutta heikkenee 10 prosenttia dollaria vastaan, paikallisen valuutan hinta nousee noin 10 prosenttia ennen rahtia ja veroja. Vahvempi dollari voi sinänsä kiristää maahantuojan taloutta."
+                        },
+                        {
+                            "kicker":  "Kuka sen ensin tuntee",
+                            "title":  "Energian ja elintarvikkeiden maahantuojat",
+                            "body":  "Japani, Intia, Korea ja monet kehittyvät markkinat tuovat raakaöljyä. Vehnän hinnat vaikuttavat rehujen, rehujen ja elintarvikkeiden inflaatioon. Viejät voivat ansaita enemmän korkeammista hinnoista, mutta vahvempi kotivaluutta voi antaa siitä osan takaisin."
+                        },
+                        {
+                            "kicker":  "Fedin linkki",
+                            "title":  "Yhdysvaltain vaellus voi saavuttaa kaupan hyllyn",
+                            "body":  "Korkeammat Yhdysvaltain hinnat matkustavat usein vahvemman dollarin kanssa. Muut maat voivat kohdata korkeammat tuontikustannukset, vaikka ne eivät nostaisikaan. Tästä syystä maailmanlaajuiset lukijat katsovat sekä Fedia että kotivaluuttaa."
+                        }
+                    ],
+    "flowsTag":  "VIRRAAT JA VARAUKSET",
+    "flowsTitle":  "Kehittyvien markkinoiden rahaa ja missä viralliset varat sijaitsevat",
+    "flowsDesc":  "Kun dollari vahvistuu, kehittyvät markkinat, joilla on dollarivelkaa, tarvitsevat lisää paikallista valuuttaa maksaakseen takaisin, ja jotkut sijoittajat tuovat rahaa takaisin Yhdysvaltojen omaisuuteen. Fedin H.10 kehittyvien markkinoiden dollariindeksi seuraa dollaria suhteessa kehittyvien markkinoiden valuuttojen koriin.",
+    "flowsAlt":  "Konttiterminaali, jota käytetään maailmankauppaan ja rajat ylittäviin virtoihin",
+    "flowsNote":  "Dollariindeksit ovat peräisin Fed H.10:stä 24.12.2026. Varaosakkeet ovat peräisin IMF:n COFER-julkaisusta joulukuussa 2026, joka kattaa vuoden 2026 kolmannen neljänneksen. Osakkeiden muutokset sisältävät valuuttakurssien arvostuksen, eivätkä ne ole keskuspankin osto- tai myyntipäivämäärä.",
+    "flowsCards":  [
+                       {
+                           "kicker":  "EME dollariindeksi",
+                           "title":  "133.79",
+                           "body":  "Fed H.10, 24. joulukuuta 2026, tammikuu 2006 = 100. Korkeampi indeksi tarkoittaa, että dollari on vahvempi suhteessa kehittyvien markkinoiden valuuttoihin ryhmänä."
+                       },
+                       {
+                           "kicker":  "Laaja dollariindeksi",
+                           "title":  "125.37",
+                           "body":  "Laaja dollariindeksi samana päivänä. Se kattaa laajemman joukon kauppakumppaneita ja on hyödyllinen kehittyvien markkinoiden indeksin rinnalla."
+                       },
+                       {
+                           "kicker":  "Velkapaine",
+                           "title":  "Dollarivelka kasvaa",
+                           "body":  "Jos tulot ovat paikallisessa valuutassa ja velat dollareissa, heikompi kotivaluutta nostaa takaisinmaksutaakkaa. Se on eri asia kuin yhdysvaltalainen kotitalouslaina."
+                       },
+                       {
+                           "kicker":  "Virtaukset",
+                           "title":  "Korkoerot houkuttelevat säästöjä",
+                           "body":  "Kun Yhdysvaltain lyhyet korot ovat korkeammat, osa säästöistä jää dollarivaroihin. Kehittyvillä markkinoilla, jotka haluavat vakaamman valuutan, on usein vaikeampi valita kasvun ja korkojen välillä."
+                       }
+                   ],
+    "reserveTag":  "VARAA OSAKKEET",
+    "reserveTitle":  "Valuuttaosuudet allokoiduista varannoista, vuoden 2026 kolmas neljännes",
+    "reserveDesc":  "IMF seuraa, mitä valuuttoja keskuspankit pitävät valuuttavarantoina. Dollari on edelleen suurin osuus, mutta se on pienempi kuin vuosikymmen sitten. Pienempi osuus voi johtua arvostuksesta tai reserviyhdistelmän muutoksesta, ja nämä kaksi tarinaa tulisi lukea erikseen.",
+    "reserveRows":  [
+                        {
+                            "label":  "Yhdysvaltain dollari",
+                            "value":  "56.33%",
+                            "share":  56.33
+                        },
+                        {
+                            "label":  "euroa",
+                            "value":  "20.60%",
+                            "share":  20.60
+                        },
+                        {
+                            "label":  "Japanin jeniä",
+                            "value":  "5.50%",
+                            "share":  5.50
+                        },
+                        {
+                            "label":  "Englannin puntaa",
+                            "value":  "4.67%",
+                            "share":  4.67
+                        },
+                        {
+                            "label":  "Renminbi",
+                            "value":  "2.06%",
+                            "share":  2.06
+                        }
+                    ],
+    "datesTag":  "TAMMIKUU 2027",
+    "datesTitle":  "Päivämäärät säilytettävänä vuoden 2027 avautuessa",
+    "datesDesc":  "Maailmanmarkkinat eivät odota vain Fedia. Tammikuu tuo mukanaan laina-prime fixing, Aasian keskuspankkipäätökset ja USA:n politiikkakokouksen. Päivämäärät noudattavat kunkin oppilaitoksen julkaistua kalenteria ja voivat silti siirtyä.",
+    "datesRows":  [
+                      [
+                          "Noin 20.1.2027",
+                          "Kiina julkaisee kyseisen kuukauden LPR:n. Jos tavanomaista 20. päivän julkaisua muutetaan, virallinen ilmoitus pätee."
+                      ],
+                      [
+                          "21. tammikuuta 2027",
+                          "Bank Negara Malaysia ilmoitti yön yli -korkopäätöksestään."
+                      ],
+                      [
+                          "21.–22.1.2027",
+                          "Japanin keskuspankin rahapolitiikan kokous."
+                      ],
+                      [
+                          "26.–27.1.2027",
+                          "FOMC-kokous ja lehdistötilaisuus."
+                      ],
+                      [
+                          "4. helmikuuta 2027",
+                          "Englannin keskuspankin pankkikorkopäätös."
+                      ],
+                      [
+                          "Virallinen teksti on vielä kesken",
+                          "Pöytäkirja 8.–9.12.2026 pidetystä kokouksesta laadittiin klo 14.00. Itäinen aika 30. joulukuuta. Ennen kuin federalreserve.gov lähettää tekstin, parafraasi ei korvaa pöytäkirjaa."
+                      ]
+                  ],
+    "sources":  "Dashboardin luvut päivittyvät päivittäin New Yorkin keskuspankista, FRED:stä, BEA:sta, BLS:stä, Fed H.4.1:stä, Yhdysvaltain valtiovarainministeriön tuottokäyrästä ja julkisesta dollari-indeksinoteerauksesta. Maailmanvalvontaosiot käyttävät myös Fed H.10 -valuuttakursseja, FRED-hyödykkeiden hintoja, julkaistuja keskuspankin päätöksiä ja IMF:n COFER-varaosakkeita. Syvät lukemat pitävät taustana kirjoittamispäivänä."
 };

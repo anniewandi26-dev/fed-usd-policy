@@ -48,48 +48,6 @@ window.FED_LOCALES["pl"] = {
                        "tone":  "muted"
                    }
                ],
-    "pills":  [
-                  {
-                      "id":  "overview",
-                      "label":  "Przegląd"
-                  },
-                  {
-                      "id":  "mandate",
-                      "label":  "Mandat"
-                  },
-                  {
-                      "id":  "simulator",
-                      "label":  "Laboratorium"
-                  },
-                  {
-                      "id":  "tools",
-                      "label":  "Narzędzia"
-                  },
-                  {
-                      "id":  "path",
-                      "label":  "Ścieżka"
-                  },
-                  {
-                      "id":  "timeline",
-                      "label":  "LINIA CZASU"
-                  },
-                  {
-                      "id":  "articles",
-                      "label":  "Czytać"
-                  },
-                  {
-                      "id":  "quiz",
-                      "label":  "Kwiz"
-                  },
-                  {
-                      "id":  "chairs",
-                      "label":  "KRZESŁA"
-                  },
-                  {
-                      "id":  "glossary",
-                      "label":  "Warunki"
-                  }
-              ],
     "ticker":  [
                    "Fundusze Fed 4,00–4,25%",
                    "IORB 4,15%",
@@ -342,24 +300,6 @@ window.FED_LOCALES["pl"] = {
                               "explain":  "Wszystkie trzy siły mogą podnieść dolara. Znaczenie polityki jest różne: stopy procentowe w USA, przepływy rajskie lub problem innej gospodarki."
                           }
                       ],
-    "dock":  [
-                 {
-                     "id":  "overview",
-                     "label":  "Dom"
-                 },
-                 {
-                     "id":  "simulator",
-                     "label":  "Laboratorium"
-                 },
-                 {
-                     "id":  "articles",
-                     "label":  "Czytać"
-                 },
-                 {
-                     "id":  "quiz",
-                     "label":  "Kwiz"
-                 }
-             ],
     "chairTap":  "Stuknij kartę przedstawiającą to, co pozostawił po sobie ten staż",
     "chairsTapHint":  "Otwórz kartę, aby zobaczyć najważniejsze wybory związane z tą kadencją.",
     "simTag":  "LABORATORIUM POLITYKI",
@@ -508,7 +448,6 @@ window.FED_LOCALES["pl"] = {
     "sheetClose":  "Zamknąć",
     "footer":  "Na tej stronie zebrano źródła publiczne wyjaśniające mandat Fed, narzędzia ustalania stóp procentowych i rolę dolara. Liczby zmieniają się wraz z aktualizacją oficjalnych komunikatów. Nie ma tu mowy o inwestycjach, handlu ani poradach prawnych.",
     "sourcesLabel":  "Główne źródła",
-    "sources":  "Dane na pulpicie nawigacyjnym są codziennie aktualizowane na podstawie danych z nowojorskiej Fed, FRED, BEA, BLS, Fed H.4.1, krzywej rentowności amerykańskich obligacji skarbowych oraz publicznego indeksu dolara.",
     "articles":  [
                      {
                          "id":  "ch-fed",
@@ -890,5 +829,365 @@ window.FED_LOCALES["pl"] = {
                  "toolsBalLabel":  "Bilans ({date})",
                  "toolsBalValue":  "${value} bilion dolarów",
                  "sources":  "Dane na pulpicie nawigacyjnym są codziennie aktualizowane na podstawie danych z nowojorskiej Fed, FRED, BEA, BLS, Fed H.4.1, krzywej rentowności amerykańskich obligacji skarbowych oraz publicznego indeksu dolara. Głębokie odczyty zachowują tło dnia, w którym zostały napisane."
-             }
+             },
+    "pills":  [
+                  {
+                      "id":  "overview",
+                      "label":  "Przegląd"
+                  },
+                  {
+                      "id":  "catalog",
+                      "label":  "Spis"
+                  },
+                  {
+                      "id":  "mandate",
+                      "label":  "Polityka USA"
+                  },
+                  {
+                      "id":  "fx",
+                      "label":  "Waluty"
+                  },
+                  {
+                      "id":  "cbanks",
+                      "label":  "Banki centralne"
+                  },
+                  {
+                      "id":  "commod",
+                      "label":  "Surowce"
+                  },
+                  {
+                      "id":  "flows",
+                      "label":  "Rezerwy"
+                  },
+                  {
+                      "id":  "articles",
+                      "label":  "Czytaj"
+                  },
+                  {
+                      "id":  "quiz",
+                      "label":  "Quiz"
+                  }
+              ],
+    "dock":  [
+                 {
+                     "id":  "overview",
+                     "label":  "Start"
+                 },
+                 {
+                     "id":  "catalog",
+                     "label":  "Spis"
+                 },
+                 {
+                     "id":  "flows",
+                     "label":  "Świat"
+                 },
+                 {
+                     "id":  "articles",
+                     "label":  "Czytaj"
+                 }
+             ],
+    "catalogTag":  "KATALOG",
+    "catalogTitle":  "Najpierw przeczytaj katalog, a następnie otwórz szczegóły",
+    "catalogDesc":  "Strona jest podzielona na pięć grup. Po pierwsze, decyzja Fed. Drugie dotyczy sposobu, w jaki przemieszcza się dolar. Trzeci obejmuje inne waluty, banki centralne i towary. Czwarta zawiera długie lektury i portrety krzeseł. Piąty służy do sprawdzania, czego się nauczyłeś. Kliknij kartę, aby tam wskoczyć.",
+    "catalogCards":  [
+                         {
+                             "id":  "mandate",
+                             "img":  "images/boardroom.jpg",
+                             "alt":  "Sala posiedzeń Zarządu Rezerwy Federalnej",
+                             "kicker":  "Grupa 1 · Polityka USA",
+                             "title":  "Mandat, narzędzia, kalendarz i kropki",
+                             "body":  "Ta grupa pozostaje w centrum polityki USA: celów inflacyjnych i zatrudnienia, korytarza stóp procentowych, bilansu, kalendarza posiedzeń i oficjalnych prognoz stóp na 2027 rok."
+                         },
+                         {
+                             "id":  "path",
+                             "img":  "images/hero-eccles.jpg",
+                             "alt":  "Budynek Eccles w Waszyngtonie",
+                             "kicker":  "Grupa 2 · Ścieżka dolara",
+                             "title":  "Jak zmiana kursu wpływa na waluty i rachunki",
+                             "body":  "Zacznij od stopy funduszy federalnych i śledź koszty finansowania, dolara, ceny importu i przepływy pieniężne gospodarstw domowych. Oś czasu porządkuje te kroki."
+                         },
+                         {
+                             "id":  "world",
+                             "img":  "images/world-map.jpg",
+                             "alt":  "Mapa świata na drewnianych deskach",
+                             "kicker":  "Grupa 3 · Przegląd świata",
+                             "title":  "Kursy walut, inne banki centralne, ropa, żywność i rezerwy",
+                             "body":  "Czytelnicy spoza Stanów Zjednoczonych zazwyczaj obserwują własną walutę, rachunki za import i warunki finansowania. Ta grupa oddziela waluty, stopy procentowe, ceny towarów i akcje rezerwowe."
+                         },
+                         {
+                             "id":  "articles",
+                             "img":  "images/fomc-2026.jpg",
+                             "alt":  "Posiedzenie Federalnego Komitetu Otwartego Rynku",
+                             "kicker":  "Grupa 4 · Odczytuje i archiwizuje",
+                             "title":  "Długie wiadomości i byli przewodniczący",
+                             "body":  "Długie lektury ujawniają wiadomości polityczne z tygodnia. Karty krzeseł porównują, w jaki sposób różne terminy komunikują i radzą sobie z kryzysami."
+                         },
+                         {
+                             "id":  "quiz",
+                             "img":  "images/eccles-eagle.jpg",
+                             "alt":  "Płaskorzeźba orła na budynku Eccles",
+                             "kicker":  "Grupa 5 · Sprawdź się",
+                             "title":  "Lista kontrolna, quiz i słownik",
+                             "body":  "Po przeczytaniu skorzystaj z listy kontrolnej, a następnie z quizu. Złoty słownik terminów otwiera notatkę w prostym języku."
+                         }
+                     ],
+    "worldTag":  "PRZEGLĄD ŚWIATA",
+    "worldTitle":  "Kiedy Fed zmienia swoje stanowisko, zmieniają się także księgi rachunkowe na całym świecie",
+    "worldDesc":  "Dolar jest wspólną walutą w przypadku importu, pożyczek i rezerw w wielu krajach. Zmiana stóp procentowych w USA może wpłynąć na kursy walut, decyzje innych banków centralnych oraz dolarowe ceny ropy, żywności i złota. Poniższe sekcje oddzielają te tematy. Ryciny są datowane i przeznaczone do nauki.",
+    "worldAlt":  "Mapa świata na drewnianych deskach, używana w katalogu zegarków świata",
+    "worldCards":  [
+                       {
+                           "kicker":  "FX",
+                           "title":  "Ile dolarów kupuje jedna jednostka lokalnej waluty",
+                           "body":  "Wiele kontraktów na energię i żywność wycenianych jest w dolarach. Jeśli lokalna waluta osłabnie, ten sam ładunek będzie droższy w kraju."
+                       },
+                       {
+                           "kicker":  "Banki centralne",
+                           "title":  "Inne stopy procentowe nie muszą podążać za Fed",
+                           "body":  "Europa, Japonia, Wielka Brytania, Chiny i Malezja borykają się z własną inflacją i wzrostem. Zmiany w różnicach stóp procentowych wpływają na to, gdzie pozostają pieniądze."
+                       },
+                       {
+                           "kicker":  "Towary",
+                           "title":  "Najpierw przepisz rachunek importowy za ropę i żywność",
+                           "body":  "Ropa, pszenica i złoto są notowane w dolarach. Kiedy dolar rośnie, kraj importujący może odczuć presję, nawet jeśli sama cena towaru pozostaje niezmieniona."
+                       },
+                       {
+                           "kicker":  "Przepływy",
+                           "title":  "Rynki wschodzące mocniej odczuwają dolara",
+                           "body":  "Jeśli dług jest wyrażony w dolarach, silniejszy dolar podnosi lokalny koszt spłaty. Akcje rezerwowe pokazują, ile oficjalnych oszczędności nadal tkwi w dolarach."
+                       }
+                   ],
+    "fxTag":  "WALUTY",
+    "fxTitle":  "Główne waluty w stosunku do dolara, przy zastosowaniu oficjalnych kursów referencyjnych",
+    "fxDesc":  "W tabeli wykorzystano wersję Fed H.10 z dnia 28 grudnia 2026 r. Ostatnim dniem notowań jest 24 grudnia. Euro, funt szterling i dolar australijski są pokazane jako dolary amerykańskie na jednostkę zagraniczną. Pozostałe to waluta obca w przeliczeniu na dolara amerykańskiego. Są to kursy kupna w południe w Nowym Jorku, a nie aktualne ceny handlowe.",
+    "fxAlt":  "Stos banknotów z kilku krajów",
+    "fxNote":  "Źródło: Rezerwa Federalna H.10, publikacja 28 grudnia 2026 r., notowania z 24 grudnia 2026 r. Płynność w okresie świątecznym jest niewielka, więc poziomy służą wyłącznie celom badawczym.",
+    "fxRows":  [
+                   {
+                       "pair":  "EUR EUR",
+                       "value":  "1,0711 USD",
+                       "note":  "Dolary amerykańskie za euro. Kiedy indeks dolara rośnie, euro jest zwykle pierwszą walutą, którą ludzie sprawdzają."
+                   },
+                   {
+                       "pair":  "Funt GBP",
+                       "value":  "1,2801 USD",
+                       "note":  "dolarów amerykańskich za funt. Nawet jeśli Bank Anglii utrzyma tę pozycję, funt szterling nadal będzie się poruszał wraz z globalnym dolarem."
+                   },
+                   {
+                       "pair":  "Dolar australijski AUD",
+                       "value":  "0,6525 USD",
+                       "note":  "Dolary amerykańskie za dolara australijskiego. Waluta eksportera towarów, często używana jako wskaźnik ryzyka."
+                   },
+                   {
+                       "pair":  "Jen JPY",
+                       "value":  "161.83",
+                       "note":  "Jen za dolara amerykańskiego. Japońskie stopy procentowe pozostają poniżej stóp amerykańskich, więc różnica jest częścią sytuacji jena."
+                   },
+                   {
+                       "pair":  "Renminbi CNY",
+                       "value":  "6.6785",
+                       "note":  "Yuan za dolara amerykańskiego. Wspólny krzyż dla handlu w Chinach i azjatyckich łańcuchów dostaw."
+                   },
+                   {
+                       "pair":  "Ringgit MYR",
+                       "value":  "4.1563",
+                       "note":  "Ringgit za dolara amerykańskiego. Cena ta pokrywa koszty lokalne, gdy Malezja importuje energię i elektronikę."
+                   },
+                   {
+                       "pair":  "Rupia indyjska INR",
+                       "value":  "92.84",
+                       "note":  "Rupie za dolara amerykańskiego. Indie importują dużą część swojej ropy, więc dolar i ropa łączą się."
+                   },
+                   {
+                       "pair":  "Koreańczyk wygrał KRW",
+                       "value":  "1,333.06",
+                       "note":  "Wygrana za dolara amerykańskiego. Gospodarka eksportowa wrażliwa na finansowanie dolarowe i światowy popyt."
+                   },
+                   {
+                       "pair":  "Dolar singapurski, SGD",
+                       "value":  "1.2983",
+                       "note":  "Dolary singapurskie za dolara amerykańskiego. Regionalny krzyż handlowy i finansowy."
+                   },
+                   {
+                       "pair":  "Bat tajski THB",
+                       "value":  "33.91",
+                       "note":  "Baht za dolara amerykańskiego. Dochody z turystyki i eksportu w dalszym ciągu wracają do lokalnej siły nabywczej."
+                   },
+                   {
+                       "pair":  "Peso meksykańskie MXN",
+                       "value":  "19.849",
+                       "note":  "Peso za dolara amerykańskiego. Łańcuchy dostaw w Ameryce Północnej sprawiają, że peso jest wrażliwe na amerykańskie stopy procentowe i aktualności polityczne."
+                   },
+                   {
+                       "pair":  "Prawdziwy brazylijski BRL",
+                       "value":  "5.6487",
+                       "note":  "Reais za dolara amerykańskiego. Często postrzegany jako wskaźnik przepływów na rynkach wschodzących."
+                   }
+               ],
+    "cbankTag":  "INNE BANKI CENTRALNE",
+    "cbankTitle":  "Inne banki centralne nadal podążają własnymi ścieżkami",
+    "cbankDesc":  "Fed ustala stopy procentowe w USA. Nie wyznacza nikogo innego. Zestawienie kilku banków centralnych to sposób na sprawdzenie różnic stóp procentowych, a nie ranking tego, kto ma rację. Mandaty, narzędzia i daty spotkań są różne.",
+    "cbankAltA":  "Tamiza i Tower Bridge w Londynie",
+    "cbankAltB":  "Nocna scena uliczna w Tokio",
+    "cbankNote":  "Stawki pochodzą od każdego banku centralnego lub jego autoryzowanego wydawcy. Zakres Fed pochodzi z decyzji z dnia 9 grudnia 2026 r. Tabela ma charakter porównawczy, a nie prognozę kolejnego ruchu.",
+    "cbankRows":  [
+                      {
+                          "name":  "Rezerwa Federalna · cel funduszy",
+                          "rate":  "4.00–4.25%",
+                          "note":  "Podwyżka o 25 pb w dniu 9 grudnia 2026 r. Następne posiedzenie odbędzie się w dniach 26–27 stycznia 2027 r."
+                      },
+                      {
+                          "name":  "EBC · stopa depozytu",
+                          "rate":  "2.75%",
+                          "note":  "Podwyżka o 25 pb w dniu 17 grudnia 2026 r., obowiązuje od 23 grudnia. Główna stopa refinansowania wynosi 2,90%."
+                      },
+                      {
+                          "name":  "Bank Japonii · Wytyczne dotyczące stawek za połączenia jednodniowe",
+                          "rate":  "Około 1,50%",
+                          "note":  "Podniesiony 18 grudnia 2026 r. większością 7–2 głosów, obowiązuje od 21 grudnia. Następne posiedzenie odbędzie się w dniach 21–22 stycznia 2027 r."
+                      },
+                      {
+                          "name":  "Bank Anglii · Kurs banku",
+                          "rate":  "4.00%",
+                          "note":  "Pozostawiony bez zmian 17 grudnia 2026 r. większością 5–4 głosów. Czterech członków chciało 4,25%. Następna decyzja to 4 lutego 2027 r."
+                      },
+                      {
+                          "name":  "PBOC · 1 rok LPR",
+                          "rate":  "3.00%",
+                          "note":  "Opublikowano 21 grudnia 2026 r. LPR powyżej 5 lat wynosi 3,50%. LPR to odniesienie do wyceny kredytu, a nie ten sam obiekt, co stopa jednodniowa."
+                      },
+                      {
+                          "name":  "Bank Negara Malaysia · Stopa procentowa jednodniowa",
+                          "rate":  "2.75%",
+                          "note":  "Pozostawiono bez zmian w dniu 5 listopada 2026 r. Następna data decyzji to 21 stycznia 2027 r."
+                      }
+                  ],
+    "commodTag":  "ROPA, JEDZENIE, ZŁOTO",
+    "commodTitle":  "Jak ropa, żywność i złoto na nowo piszą ustawę importową",
+    "commodDesc":  "Większość towarów notowana jest w dolarach. Kraj importujący musi zwracać uwagę na dwie ceny: cenę towaru w dolarach oraz liczbę dolarów, które można kupić za lokalną walutę. Złoto jest również utrzymywane jako aktywo rezerwowe i przystań, a jego wartość zmienia się wraz ze stopami procentowymi i kursem dolara. Poniższe dane są statystykami publicznymi i nie dotyczą notowań.",
+    "commodAltA":  "Rafineria i tankowiec obok portu do importu energii",
+    "commodAltB":  "Stos ziaren pszenicy, dla cen żywności",
+    "commodAltC":  "Zbliżenie na sztabki złota, rezerwy i popyt na raj",
+    "commodNote":  "Brent to cena spotowa FRED Europe Brent, ostatnia obserwacja z 22 grudnia 2026 r. Pszenica to światowa cena pszenicy FRED na listopad 2026 r. Bieżąca cena uncji złota została pominięta, ponieważ nie było dostępne bezpośrednie cytowanie aktualnego oficjalnego szeregu dziennego.",
+    "commodCards":  [
+                        {
+                            "kicker":  "Ropa Brent",
+                            "value":  "93,05 USD/baryłkę",
+                            "note":  "FRED, 22 grudnia 2026 r. Energia nadal stanowi największą pozycję na rachunkach za import wielu krajów."
+                        },
+                        {
+                            "kicker":  "Globalna pszenica",
+                            "value":  "196,35 USD/tonę",
+                            "note":  "Cena miesięczna FRED, listopad 2026 r. Niższa cena zbóż łagodzi presję na import żywności, ale słabsza waluta może ponownie podnieść lokalne koszty."
+                        },
+                        {
+                            "kicker":  "Złoto",
+                            "value":  "Obserwuj dolara i realne kursy",
+                            "note":  "Złoto często porusza się w kierunku przeciwnym do dolara i realnych rentowności w USA. Posiadają go również banki centralne, ale nie wchodzi on w skład walutowych udziałów MFW w rezerwach walutowych."
+                        }
+                    ],
+    "importCards":  [
+                        {
+                            "kicker":  "Jak zbudowany jest rachunek",
+                            "title":  "Cena dolara razy kurs wymiany",
+                            "body":  "Jeśli baryłka nadal kosztuje 93 dolary, a lokalna waluta spada o 10 procent w stosunku do dolara, koszt w walucie lokalnej wzrasta o około 10 procent przed frachtem i podatkiem. Silniejszy dolar sam w sobie może zacieśnić finanse importera."
+                        },
+                        {
+                            "kicker":  "Kto pierwszy to poczuje",
+                            "title":  "Importerzy energii i żywności",
+                            "body":  "Japonia, Indie, Korea i wiele rynków wschodzących importuje ropę naftową. Ceny pszenicy zasilają mąkę, paszę i inflację żywności. Eksporterzy mogą zarobić więcej na wyższych cenach, ale silniejsza waluta krajowa może część tych zysków zwrócić."
+                        },
+                        {
+                            "kicker":  "Link do Fed",
+                            "title":  "Podwyżka w USA może dotrzeć do półki sklepowej",
+                            "body":  "Wyższe stopy procentowe w USA często wiążą się z silniejszym dolarem. Inne kraje mogą ponieść wyższe koszty importu, nawet jeśli nie podwyższą. Dlatego czytelnicy na całym świecie obserwują zarówno Fed, jak i krajową walutę."
+                        }
+                    ],
+    "flowsTag":  "PRZEPŁYWY I REZERWY",
+    "flowsTitle":  "Pieniądze z rynków wschodzących i miejsce, w którym znajdują się oficjalne rezerwy",
+    "flowsDesc":  "Kiedy dolar się umacnia, rynki wschodzące posiadające zadłużenie dolarowe potrzebują więcej lokalnej waluty do spłaty, a niektórzy inwestorzy sprowadzają pieniądze z powrotem do amerykańskich aktywów. Indeks dolara rynków wschodzących Fed H.10 śledzi kurs dolara w stosunku do koszyka walut rynków wschodzących.",
+    "flowsAlt":  "Terminal kontenerowy, wykorzystywany do handlu światowego i przepływów transgranicznych",
+    "flowsNote":  "Indeksy dolarowe pochodzą z Fed H.10 z dnia 24 grudnia 2026 r. Akcje rezerwowe pochodzą z publikacji MFW COFER z grudnia 2026 r. obejmującej trzeci kwartał 2026 r. Zmiany akcji obejmują wycenę kursu wymiany i nie stanowią jednodniowego wyliczenia kupna lub sprzedaży przez bank centralny.",
+    "flowsCards":  [
+                       {
+                           "kicker":  "Indeks dolara EME",
+                           "title":  "133.79",
+                           "body":  "Fed H.10, 24 grudnia 2026, styczeń 2006 = 100. Wyższy indeks oznacza, że ​​dolar jest silniejszy wobec walut rynków wschodzących jako grupy."
+                       },
+                       {
+                           "kicker":  "Szeroki indeks dolara",
+                           "title":  "125.37",
+                           "body":  "Szeroki indeks dolara tego samego dnia. Obejmuje szerszy zakres partnerów handlowych i jest przydatny obok indeksu rynków wschodzących."
+                       },
+                       {
+                           "kicker":  "Presja zadłużenia",
+                           "title":  "Dług dolarowy staje się coraz większy",
+                           "body":  "Jeśli dochody wyrażone są w walucie lokalnej, a zadłużenie w dolarach, słabsza waluta krajowa zwiększa ciężar spłaty. To różni się od kredytu hipotecznego na gospodarstwo domowe w USA."
+                       },
+                       {
+                           "kicker":  "Przepływy",
+                           "title":  "Luki kursowe przyciągają oszczędności",
+                           "body":  "Kiedy amerykańskie krótkie stopy procentowe są wyższe, część oszczędności pozostaje w aktywach dolarowych. Rynki wschodzące, które chcą stabilniejszej waluty, często stają przed trudniejszym wyborem między wzrostem a stopami procentowymi."
+                       }
+                   ],
+    "reserveTag":  "AKCJE REZERWOWE",
+    "reserveTitle":  "Udziały walutowe alokowanych rezerw, trzeci kwartał 2026 r",
+    "reserveDesc":  "MFW śledzi, jakie waluty banki centralne trzymają w rezerwach walutowych. Dolar nadal ma największy udział, ale jest niższy niż dziesięć lat temu. Niższy udział może wynikać z wyceny lub zmiany struktury rezerw i te dwie historie należy czytać oddzielnie.",
+    "reserveRows":  [
+                        {
+                            "label":  "Dolar amerykański",
+                            "value":  "56.33%",
+                            "share":  56.33
+                        },
+                        {
+                            "label":  "Euro",
+                            "value":  "20.60%",
+                            "share":  20.60
+                        },
+                        {
+                            "label":  "Jen japoński",
+                            "value":  "5.50%",
+                            "share":  5.50
+                        },
+                        {
+                            "label":  "Funt szterling",
+                            "value":  "4.67%",
+                            "share":  4.67
+                        },
+                        {
+                            "label":  "Renminbi",
+                            "value":  "2.06%",
+                            "share":  2.06
+                        }
+                    ],
+    "datesTag":  "STYCZEŃ 2027",
+    "datesTitle":  "Daty do zachowania, ponieważ otwiera się rok 2027",
+    "datesDesc":  "Rynki światowe nie czekają tylko na Fed. Styczeń przynosi ustalanie cen kredytów hipotecznych, decyzje azjatyckiego banku centralnego i spotkanie polityczne w USA. Daty są zgodne z opublikowanym kalendarzem każdej instytucji i nadal mogą się przesuwać.",
+    "datesRows":  [
+                      [
+                          "Około 20 stycznia 2027 r",
+                          "Chiny publikują LPR za ten miesiąc. W przypadku skorygowania zwykłego 20-dniowego zwolnienia, obowiązuje oficjalne powiadomienie."
+                      ],
+                      [
+                          "21 stycznia 2027 r",
+                          "Bank Negara Malaysia ogłasza jednodniową decyzję w sprawie stóp procentowych."
+                      ],
+                      [
+                          "21–22 stycznia 2027 r",
+                          "Posiedzenie Banku Japonii w sprawie polityki pieniężnej."
+                      ],
+                      [
+                          "26–27 stycznia 2027 r",
+                          "Posiedzenie FOMC połączone z konferencją prasową."
+                      ],
+                      [
+                          "4 lutego 2027 r",
+                          "Decyzja Banku Anglii w sprawie stóp procentowych."
+                      ],
+                      [
+                          "Oficjalny tekst wciąż w przygotowaniu",
+                          "Protokół posiedzenia w dniach 8–9 grudnia 2026 r. zaplanowano na godzinę 14:00. 30 grudnia czasu wschodniego. Do czasu opublikowania tekstu na stronie federalreserve.gov parafraza nie zastępuje protokołu."
+                      ]
+                  ],
+    "sources":  "Dane na pulpicie nawigacyjnym są codziennie aktualizowane na podstawie danych z nowojorskiej Fed, FRED, BEA, BLS, Fed H.4.1, krzywej rentowności amerykańskich obligacji skarbowych oraz publicznego indeksu dolara. Sekcje zajmujące się obserwacją świata korzystają również z kursów wymiany Fed H.10, cen towarów FRED, opublikowanych decyzji banku centralnego i akcji rezerwowych MFW COFER. Głębokie odczyty zachowują tło dnia, w którym zostały napisane."
 };

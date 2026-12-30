@@ -48,48 +48,6 @@ window.FED_LOCALES["ro"] = {
                        "tone":  "muted"
                    }
                ],
-    "pills":  [
-                  {
-                      "id":  "overview",
-                      "label":  "Prezentare generală"
-                  },
-                  {
-                      "id":  "mandate",
-                      "label":  "Mandat"
-                  },
-                  {
-                      "id":  "simulator",
-                      "label":  "laborator"
-                  },
-                  {
-                      "id":  "tools",
-                      "label":  "Instrumente"
-                  },
-                  {
-                      "id":  "path",
-                      "label":  "Cale"
-                  },
-                  {
-                      "id":  "timeline",
-                      "label":  "TIMELINE"
-                  },
-                  {
-                      "id":  "articles",
-                      "label":  "Citire"
-                  },
-                  {
-                      "id":  "quiz",
-                      "label":  "Test"
-                  },
-                  {
-                      "id":  "chairs",
-                      "label":  "SCAUNE"
-                  },
-                  {
-                      "id":  "glossary",
-                      "label":  "Termeni"
-                  }
-              ],
     "ticker":  [
                    "Fonduri federale 4,00–4,25%",
                    "IORB 4,15%",
@@ -342,24 +300,6 @@ window.FED_LOCALES["ro"] = {
                               "explain":  "Toate cele trei forțe pot ridica dolarul. Sensul politicii diferă: ratele din SUA, fluxurile de refugiu sau problema propriei alte economii."
                           }
                       ],
-    "dock":  [
-                 {
-                     "id":  "overview",
-                     "label":  "Acasă"
-                 },
-                 {
-                     "id":  "simulator",
-                     "label":  "laborator"
-                 },
-                 {
-                     "id":  "articles",
-                     "label":  "Citire"
-                 },
-                 {
-                     "id":  "quiz",
-                     "label":  "Test"
-                 }
-             ],
     "chairTap":  "Atingeți un card pentru ceea ce a lăsat mandatul în urmă",
     "chairsTapHint":  "Deschideți un card pentru a vedea opțiunile cheie ale mandatului respectiv.",
     "simTag":  "LABORATOR DE POLITICĂ",
@@ -508,7 +448,6 @@ window.FED_LOCALES["ro"] = {
     "sheetClose":  "Aproape",
     "footer":  "Această pagină adună surse publice pentru a explica mandatul Fed, instrumentele de rate și rolul dolarului. Cifrele se schimbă când lansările oficiale se actualizează. Nimic aici nu reprezintă investiții, tranzacții sau sfaturi juridice.",
     "sourcesLabel":  "Surse principale",
-    "sources":  "Cifrele tabloului de bord se actualizează zilnic de la Fed din New York, FRED, BEA, BLS, Fed H.4.1, curba randamentelor Trezoreriei SUA și o cotație publică a indicelui dolarului.",
     "articles":  [
                      {
                          "id":  "ch-fed",
@@ -890,5 +829,365 @@ window.FED_LOCALES["ro"] = {
                  "toolsBalLabel":  "Bilanț ({date})",
                  "toolsBalValue":  "{value} trilioane USD",
                  "sources":  "Cifrele tabloului de bord se actualizează zilnic de la Fed din New York, FRED, BEA, BLS, Fed H.4.1, curba randamentelor Trezoreriei SUA și o cotație publică a indicelui dolarului. Citirile profunde păstrează fundalul zilei în care au fost scrise."
-             }
+             },
+    "pills":  [
+                  {
+                      "id":  "overview",
+                      "label":  "Prezentare"
+                  },
+                  {
+                      "id":  "catalog",
+                      "label":  "Cuprins"
+                  },
+                  {
+                      "id":  "mandate",
+                      "label":  "Politica SUA"
+                  },
+                  {
+                      "id":  "fx",
+                      "label":  "Valute"
+                  },
+                  {
+                      "id":  "cbanks",
+                      "label":  "Bănci centrale"
+                  },
+                  {
+                      "id":  "commod",
+                      "label":  "Mărfuri"
+                  },
+                  {
+                      "id":  "flows",
+                      "label":  "Rezerve"
+                  },
+                  {
+                      "id":  "articles",
+                      "label":  "Citire"
+                  },
+                  {
+                      "id":  "quiz",
+                      "label":  "Test"
+                  }
+              ],
+    "dock":  [
+                 {
+                     "id":  "overview",
+                     "label":  "Start"
+                 },
+                 {
+                     "id":  "catalog",
+                     "label":  "Cuprins"
+                 },
+                 {
+                     "id":  "flows",
+                     "label":  "Lume"
+                 },
+                 {
+                     "id":  "articles",
+                     "label":  "Citire"
+                 }
+             ],
+    "catalogTag":  "CATALOG",
+    "catalogTitle":  "Citiți mai întâi pe catalog, apoi deschideți detaliile",
+    "catalogDesc":  "Pagina este împărțită în cinci grupuri. Primul este modul în care decide Fed. Al doilea este modul în care se deplasează dolarul. Al treilea acoperă alte valute, bănci centrale și mărfuri. Al patrulea conține citiri lungi și portrete de scaun. Al cincilea este pentru a verifica ceea ce ai învățat. Atingeți un card pentru a sări acolo.",
+    "catalogCards":  [
+                         {
+                             "id":  "mandate",
+                             "img":  "images/boardroom.jpg",
+                             "alt":  "Sala de ședințe a Consiliului Rezervei Federale",
+                             "kicker":  "Grupa 1 · Politica SUA",
+                             "title":  "Mandat, instrumente, calendar și puncte",
+                             "body":  "Acest grup rămâne în interiorul politicii SUA: obiectivele privind inflația și locurile de muncă, coridorul ratelor, bilanțul, calendarul întâlnirilor și proiecțiile oficialilor privind ratele pentru 2027."
+                         },
+                         {
+                             "id":  "path",
+                             "img":  "images/hero-eccles.jpg",
+                             "alt":  "Clădirea Eccles din Washington",
+                             "kicker":  "Grupa 2 · Calea dolarului",
+                             "title":  "Cum o modificare a ratei ajunge la monede și facturi",
+                             "body":  "Începeți de la rata fondurilor federale și urmăriți costurile de finanțare, dolarul, prețurile de import și fluxul de numerar al gospodăriilor. Cronologia pune acești pași în ordine."
+                         },
+                         {
+                             "id":  "world",
+                             "img":  "images/world-map.jpg",
+                             "alt":  "O hartă a lumii pe scânduri de lemn",
+                             "kicker":  "Grupa 3 · Privire de ansamblu asupra lumii",
+                             "title":  "Rate de schimb, alte bănci centrale, petrol, alimente și rezerve",
+                             "body":  "Cititorii din afara Statelor Unite urmăresc de obicei propria monedă, factura de import și condițiile de finanțare. Acest grup separă valuta, ratele de politică, prețurile mărfurilor și acțiunile de rezervă."
+                         },
+                         {
+                             "id":  "articles",
+                             "img":  "images/fomc-2026.jpg",
+                             "alt":  "O reuniune a Comitetului Federal pentru Piața Deschisă",
+                             "kicker":  "Grupa 4 · Citește și arhivează",
+                             "title":  "Știri lungi și foste scaune",
+                             "body":  "Lecturile lungi despachetează știrile privind politicile săptămânii. Cardurile scaunului compară modul în care diferiți termeni au comunicat și au gestionat crizele."
+                         },
+                         {
+                             "id":  "quiz",
+                             "img":  "images/eccles-eagle.jpg",
+                             "alt":  "Relief vultur pe clădirea Eccles",
+                             "kicker":  "Grupa 5 · Verificați-vă",
+                             "title":  "Lista de verificare, chestionar și glosar",
+                             "body":  "După ce ați citit, utilizați lista de verificare, apoi chestionarul. Termenii glosarului de aur deschid o notă în limbaj simplu."
+                         }
+                     ],
+    "worldTag":  "PREZENTARE GENERALĂ A LUMII",
+    "worldTitle":  "Când Fed se mută, registrele din întreaga lume se schimbă și ele",
+    "worldDesc":  "Dolarul este o monedă comună pentru importuri, împrumuturi și rezerve în multe țări. O modificare a ratelor din SUA poate muta ratele de schimb, opțiunile altor bănci centrale și prețurile în dolari ale petrolului, alimentelor și aurului. Secțiunile de mai jos păstrează aceste subiecte aparte. Cifrele sunt datate și sunt destinate învățării.",
+    "worldAlt":  "O hartă a lumii pe scânduri de lemn, folosită pentru catalogul de ceasuri mondiale",
+    "worldCards":  [
+                       {
+                           "kicker":  "FX",
+                           "title":  "Câți dolari cumpără o unitate de monedă locală",
+                           "body":  "Multe contracte de energie și alimente au prețuri în dolari. Dacă moneda locală slăbește, aceeași marfă costă mai mult acasă."
+                       },
+                       {
+                           "kicker":  "Băncile centrale",
+                           "title":  "Alte rate nu trebuie să urmeze Fed",
+                           "body":  "Europa, Japonia, Marea Britanie, China și Malaezia se confruntă fiecare cu propria inflație și creștere. Schimbările în diferențele de rate afectează locul în care rămân banii."
+                       },
+                       {
+                           "kicker":  "Mărfuri",
+                           "title":  "Petrolul și alimentele rescriu mai întâi factura de import",
+                           "body":  "Țițeiul, grâul și aurul sunt cotate în dolari. Când dolarul crește, o țară importatoare poate simți strângerea chiar dacă prețul mărfurilor în sine este neschimbat."
+                       },
+                       {
+                           "kicker":  "Fluxuri",
+                           "title":  "Piețele emergente simt dolarul mai puternic",
+                           "body":  "Dacă datoria este în dolari, un dolar mai puternic crește costul local de rambursare. Acțiunile de rezervă arată câte economii oficiale sunt încă în dolari."
+                       }
+                   ],
+    "fxTag":  "MONEDE",
+    "fxTitle":  "Monede majore față de dolar, folosind ratele de referință oficiale",
+    "fxDesc":  "Tabelul utilizează versiunea Fed H.10 din 28 decembrie 2026. Ultima zi de tranzacționare cotată este 24 decembrie. Euro, sterlina și dolarul australian sunt afișate ca dolari SUA pe unitate străină. Celelalte sunt valută străină per dolar american. Acestea sunt rate de cumpărare la amiază în New York, nu prețuri comerciale în direct.",
+    "fxAlt":  "O grămadă de bancnote din mai multe țări",
+    "fxNote":  "Sursa: Rezerva Federală H.10, publicată pe 28 decembrie 2026, cotații pentru 24 decembrie 2026. Lichiditatea de sărbători este subțire, așa că nivelurile sunt doar pentru studiu.",
+    "fxRows":  [
+                   {
+                       "pair":  "Euro EUR",
+                       "value":  "1,0711 USD",
+                       "note":  "dolari SUA per euro. Atunci când indicele dolarului crește, euro este de obicei prima verificare încrucișată."
+                   },
+                   {
+                       "pair":  "Lira GBP",
+                       "value":  "1,2801 USD",
+                       "note":  "dolari SUA pe liră. Chiar dacă Banca Angliei deține, lira sterlină se mișcă în continuare cu dolarul global."
+                   },
+                   {
+                       "pair":  "dolarul australian AUD",
+                       "value":  "0,6525 USD",
+                       "note":  "dolari americani per dolar australian. Moneda unui exportator de mărfuri, adesea folosită ca indicator de risc."
+                   },
+                   {
+                       "pair":  "Yen JPY",
+                       "value":  "161.83",
+                       "note":  "Yen pe dolar american. Ratele japoneze rămân sub ratele din SUA, așa că decalajul face parte din contextul yenului."
+                   },
+                   {
+                       "pair":  "Renminbi CNY",
+                       "value":  "6.6785",
+                       "note":  "Yuan per dolar american. O încrucișare comună pentru comerțul cu China și lanțurile de aprovizionare din Asia."
+                   },
+                   {
+                       "pair":  "Ringgit MYR",
+                       "value":  "4.1563",
+                       "note":  "Ringgit per dolar american. Acest preț alimentează costurile locale atunci când Malaezia importă energie și electronice."
+                   },
+                   {
+                       "pair":  "rupia indiană INR",
+                       "value":  "92.84",
+                       "note":  "Rupie pe dolar american. India importă o mare parte din țițeiul său, astfel încât dolarul și petrolul ajung împreună."
+                   },
+                   {
+                       "pair":  "won coreean KRW",
+                       "value":  "1,333.06",
+                       "note":  "Câștigat pe dolar american. O economie de export care este sensibilă la finanțarea în dolari și la cererea mondială."
+                   },
+                   {
+                       "pair":  "dolar singaporean SGD",
+                       "value":  "1.2983",
+                       "note":  "dolari singaporezi per dolar american. O cruce regională de comerț și finanțare."
+                   },
+                   {
+                       "pair":  "baht thailandez THB",
+                       "value":  "33.91",
+                       "note":  "Baht per dolar american. Veniturile din turism și din export revin în continuare la puterea de cumpărare locală."
+                   },
+                   {
+                       "pair":  "Peso mexican MXN",
+                       "value":  "19.849",
+                       "note":  "Pesos per dolar american. Lanțurile de aprovizionare din America de Nord fac peso sensibil la ratele și știrile de politică din SUA."
+                   },
+                   {
+                       "pair":  "BRL real brazilian",
+                       "value":  "5.6487",
+                       "note":  "Reali pe dolar american. Adesea privit ca un indicator al fluxurilor piețelor emergente."
+                   }
+               ],
+    "cbankTag":  "ALTE BĂNCI CENTRALE",
+    "cbankTitle":  "Alte bănci centrale sunt încă pe drumurile lor proprii",
+    "cbankDesc":  "Fed stabilește ratele din SUA. Nu-l stabilește pe al nimănui. Alinierea mai multor bănci centrale este o modalitate de a vedea diferențele de rate, nu o clasare a celor care au dreptate. Mandatele, instrumentele și datele întâlnirilor diferă.",
+    "cbankAltA":  "Râul Tamisa și Tower Bridge din Londra",
+    "cbankAltB":  "O scenă de stradă de noapte din Tokyo",
+    "cbankNote":  "Ratele vin de la fiecare bancă centrală sau de la editorul său autorizat. Gama Fed este din decizia din 9 decembrie 2026. Tabelul este pentru comparație, nu o prognoză a următoarei mișcări.",
+    "cbankRows":  [
+                      {
+                          "name":  "Rezerva Federală · țintă de fonduri",
+                          "rate":  "4.00–4.25%",
+                          "note":  "Strâns 25 bp pe 9 decembrie 2026. Următoarea întâlnire este 26-27 ianuarie 2027."
+                      },
+                      {
+                          "name":  "BCE · rata facilitatii de depozit",
+                          "rate":  "2.75%",
+                          "note":  "A crescut cu 25 pb la 17 decembrie 2026, în vigoare la 23 decembrie. Rata principală de refinanțare este de 2,90%."
+                      },
+                      {
+                          "name":  "Bank of Japan · linii directoare privind ratele de apeluri overnight",
+                          "rate":  "Aproximativ 1,50%",
+                          "note":  "Ridicată la 18 decembrie 2026 cu 7-2 voturi, în vigoare din 21 decembrie. Următoarea întâlnire este 21-22 ianuarie 2027."
+                      },
+                      {
+                          "name":  "Banca Angliei · Rata bancară",
+                          "rate":  "4.00%",
+                          "note":  "A rămas neschimbat la 17 decembrie 2026 cu un vot de 5-4. Patru membri au vrut 4,25%. Următoarea decizie este 4 februarie 2027."
+                      },
+                      {
+                          "name":  "PBOC · LPR de 1 an",
+                          "rate":  "3.00%",
+                          "note":  "Publicat 21 Dec 2026. LPR de peste 5 ani este de 3,50%. LPR este o referință pentru prețul împrumutului, nu același obiect cu o rată de politică overnight."
+                      },
+                      {
+                          "name":  "Bank Negara Malaysia · rata de politică overnight",
+                          "rate":  "2.75%",
+                          "note":  "A rămas neschimbat pe 5 noiembrie 2026. Următoarea dată de decizie este 21 ianuarie 2027."
+                      }
+                  ],
+    "commodTag":  "ULEI, ALIMENTE, AUR",
+    "commodTitle":  "Cum petrolul, alimentele și aurul rescriu o factură de import",
+    "commodDesc":  "Majoritatea mărfurilor sunt cotate în dolari. O țară importatoare trebuie să urmărească două prețuri: prețul în dolari al bunului și câți dolari poate cumpăra moneda locală. Aurul este, de asemenea, deținut ca activ de rezervă și refugiu și se mișcă cu ratele și dolarul. Cifrele de mai jos sunt statistici publice, nu cotații de tranzacționare.",
+    "commodAltA":  "O rafinărie și cisternă lângă un port, pentru importul de energie",
+    "commodAltB":  "O grămadă de sâmburi de grâu, pentru prețurile alimentelor",
+    "commodAltC":  "Prim-plan cu lingouri de aur, pentru cererea de rezerve și paradis",
+    "commodNote":  "Brent este prețul spot al Brentului FRED Europe, cea mai recentă observație 22 decembrie 2026. Grâul este prețul lunar global al grâului FRED pentru noiembrie 2026. Un preț viu al unciei de aur este omis deoarece o serie zilnică oficială actuală nu a fost disponibilă pentru citare directă.",
+    "commodCards":  [
+                        {
+                            "kicker":  "Brent brut",
+                            "value":  "93,05 USD / baril",
+                            "note":  "FRED, 22 dec 2026. Energia este încă cea mai mare linie pe facturile de import ale multor țări."
+                        },
+                        {
+                            "kicker":  "Grâu global",
+                            "value":  "196,35 USD/tonă",
+                            "note":  "Prețul lunar FRED, noiembrie 2026. Un preț mai scăzut al cerealelor ușurează presiunea importurilor de alimente, dar o monedă mai slabă poate ridica din nou costul local."
+                        },
+                        {
+                            "kicker":  "Aur",
+                            "value":  "Urmăriți dolarul și ratele reale",
+                            "note":  "Aurul se mișcă adesea opus dolarului și randamentelor reale din SUA. Băncile centrale dețin și ele, dar nu face parte din acțiunile valutare ale FMI ale rezervelor valutare."
+                        }
+                    ],
+    "importCards":  [
+                        {
+                            "kicker":  "Cum se construiește factura",
+                            "title":  "Prețul dolarului înmulțit cu cursul de schimb",
+                            "body":  "Dacă un baril costă totuși 93 de dolari, iar moneda locală scade cu 10% față de dolar, costul în moneda locală crește cu aproximativ 10% înainte de transport și taxe. Un dolar mai puternic poate înăspri finanțele unui importator de la sine."
+                        },
+                        {
+                            "kicker":  "Cine o simte primul",
+                            "title":  "Importatori de energie si alimente",
+                            "body":  "Japonia, India, Coreea și multe piețe emergente importă țiței. Prețurile grâului alimentează inflația cu făină, furaje și alimente. Exportatorii pot câștiga mai mult din prețuri mai mari, dar o monedă națională mai puternică poate returna o parte din asta."
+                        },
+                        {
+                            "kicker":  "Link-ul Fed",
+                            "title":  "O drumeție în SUA poate ajunge la raftul magazinului",
+                            "body":  "Ratele mai mari din SUA călătoresc adesea cu un dolar mai puternic. Alte țări se pot confrunta cu costuri mai mari de import, chiar dacă nu cresc. De aceea, cititorii globali urmăresc atât Fed, cât și moneda națională."
+                        }
+                    ],
+    "flowsTag":  "DEBURĂRI ȘI REZERZE",
+    "flowsTitle":  "Banii din piețele emergente și unde stau rezervele oficiale",
+    "flowsDesc":  "Când dolarul se întărește, piețele emergente cu datorii în dolari au nevoie de mai multă monedă locală pentru rambursare, iar unii investitori aduc bani înapoi în activele SUA. Indicele dolarului pentru piețele emergente Fed H.10 urmărește dolarul față de un coș de valute din piețele emergente.",
+    "flowsAlt":  "Un terminal de containere, utilizat pentru comerțul mondial și fluxurile transfrontaliere",
+    "flowsNote":  "Indicii dolari sunt de la Fed H.10 la 24 decembrie 2026. Acțiunile de rezervă sunt din comunicatul FMI COFER din decembrie 2026, care acoperă al treilea trimestru al anului 2026. Modificările acțiunilor includ evaluarea cursului de schimb și nu reprezintă un număr în aceeași zi de cumpărare sau vânzare de către banca centrală.",
+    "flowsCards":  [
+                       {
+                           "kicker":  "Indicele dolarului EME",
+                           "title":  "133.79",
+                           "body":  "Fed H.10, 24 dec 2026, ianuarie 2006 = 100. Un indice mai mare înseamnă că dolarul este mai puternic față de monedele piețelor emergente ca grup."
+                       },
+                       {
+                           "kicker":  "Indicele larg al dolarului",
+                           "title":  "125.37",
+                           "body":  "Indicele larg al dolarului în aceeași zi. Acesta acoperă un set mai larg de parteneri comerciali și este util pe lângă indicele piețelor emergente."
+                       },
+                       {
+                           "kicker":  "Presiunea datoriei",
+                           "title":  "Datoria în dolari devine mai grea",
+                           "body":  "Dacă venitul este în moneda locală și datoria este în dolari, o monedă de origine mai slabă crește sarcina de rambursare. Este diferit de un credit ipotecar pentru gospodărie din SUA."
+                       },
+                       {
+                           "kicker":  "Fluxuri",
+                           "title":  "Diferențele de rate atrag economii",
+                           "body":  "Când ratele scurte din SUA sunt mai mari, unele economii rămân în active în dolari. Piețele emergente care doresc o monedă mai stabilă se confruntă adesea cu o alegere mai dificilă între creștere și rate."
+                       }
+                   ],
+    "reserveTag":  "ACȚIUNI DE REZERVĂ",
+    "reserveTitle":  "Cote valutare ale rezervelor alocate, trimestrul III 2026",
+    "reserveDesc":  "FMI urmărește ce monede dețin băncile centrale în rezervele valutare. Dolarul este încă ponderea cea mai mare, dar este mai mică decât acum un deceniu. O cotă mai mică poate proveni din evaluare sau dintr-o modificare a mixului de rezerve, iar cele două povești ar trebui citite separat.",
+    "reserveRows":  [
+                        {
+                            "label":  "dolar american",
+                            "value":  "56.33%",
+                            "share":  56.33
+                        },
+                        {
+                            "label":  "Euro",
+                            "value":  "20.60%",
+                            "share":  20.60
+                        },
+                        {
+                            "label":  "yenul japonez",
+                            "value":  "5.50%",
+                            "share":  5.50
+                        },
+                        {
+                            "label":  "Liră sterlină",
+                            "value":  "4.67%",
+                            "share":  4.67
+                        },
+                        {
+                            "label":  "Renminbi",
+                            "value":  "2.06%",
+                            "share":  2.06
+                        }
+                    ],
+    "datesTag":  "IANUARIE 2027",
+    "datesTitle":  "Date de păstrat pe măsură ce se deschide 2027",
+    "datesDesc":  "Piețele mondiale nu așteaptă doar Fed. Ianuarie aduce o fixare a împrumutului-prime, decizii ale băncii centrale din Asia și reuniunea politicii din SUA. Datele urmează calendarul publicat al fiecărei instituții și se pot muta în continuare.",
+    "datesRows":  [
+                      [
+                          "În jurul datei de 20 ianuarie 2027",
+                          "China publică LPR din acea lună. Dacă versiunea obișnuită de 20 de zile este ajustată, anunțul oficial guvernează."
+                      ],
+                      [
+                          "21 ianuarie 2027",
+                          "Bank Negara Malaysia își anunță decizia privind rata de politică overnight."
+                      ],
+                      [
+                          "21-22 ianuarie 2027",
+                          "Reuniunea de politică monetară a Băncii Japoniei."
+                      ],
+                      [
+                          "26-27 ianuarie 2027",
+                          "Şedinţa FOMC, cu o conferinţă de presă."
+                      ],
+                      [
+                          "4 februarie 2027",
+                          "Decizia privind rata bancară a Băncii Angliei."
+                      ],
+                      [
+                          "Textul oficial este încă în așteptare",
+                          "Procesul-verbal al ședinței din 8-9 decembrie 2026 a fost programat pentru ora 14:00. Ora de Est pe 30 decembrie. Până când federalreserve.gov nu postează textul, o parafrază nu înlocuiește procesul-verbal."
+                      ]
+                  ],
+    "sources":  "Cifrele tabloului de bord se actualizează zilnic de la Fed din New York, FRED, BEA, BLS, Fed H.4.1, curba randamentelor Trezoreriei SUA și o cotație publică a indicelui dolarului. Secțiunile de supraveghere mondială utilizează, de asemenea, ratele de schimb Fed H.10, prețurile mărfurilor FRED, deciziile publicate ale băncii centrale și acțiunile de rezervă ale FMI COFER. Citirile profunde păstrează fundalul zilei în care au fost scrise."
 };

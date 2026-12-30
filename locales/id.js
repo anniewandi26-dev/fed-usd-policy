@@ -48,48 +48,6 @@ window.FED_LOCALES["id"] = {
                        "tone":  "muted"
                    }
                ],
-    "pills":  [
-                  {
-                      "id":  "overview",
-                      "label":  "Ringkasan"
-                  },
-                  {
-                      "id":  "mandate",
-                      "label":  "Mandat"
-                  },
-                  {
-                      "id":  "simulator",
-                      "label":  "Laboratorium"
-                  },
-                  {
-                      "id":  "tools",
-                      "label":  "Peralatan"
-                  },
-                  {
-                      "id":  "path",
-                      "label":  "Jalur"
-                  },
-                  {
-                      "id":  "timeline",
-                      "label":  "GARIS WAKTU"
-                  },
-                  {
-                      "id":  "articles",
-                      "label":  "Membaca"
-                  },
-                  {
-                      "id":  "quiz",
-                      "label":  "Kuis"
-                  },
-                  {
-                      "id":  "chairs",
-                      "label":  "KURSI"
-                  },
-                  {
-                      "id":  "glossary",
-                      "label":  "Ketentuan"
-                  }
-              ],
     "ticker":  [
                    "Dana Fed 4,00–4,25%",
                    "IORB 4,15%",
@@ -342,24 +300,6 @@ window.FED_LOCALES["id"] = {
                               "explain":  "Ketiga kekuatan tersebut dapat mengangkat dolar. Makna kebijakannya berbeda-beda: suku bunga AS, aliran dana safe haven, atau masalah perekonomian negara lain."
                           }
                       ],
-    "dock":  [
-                 {
-                     "id":  "overview",
-                     "label":  "Rumah"
-                 },
-                 {
-                     "id":  "simulator",
-                     "label":  "Laboratorium"
-                 },
-                 {
-                     "id":  "articles",
-                     "label":  "Membaca"
-                 },
-                 {
-                     "id":  "quiz",
-                     "label":  "Kuis"
-                 }
-             ],
     "chairTap":  "Ketuk kartu untuk sisa masa jabatan tersebut",
     "chairsTapHint":  "Buka kartu untuk melihat pilihan utama dari masa jabatan tersebut.",
     "simTag":  "LAB KEBIJAKAN",
@@ -508,7 +448,6 @@ window.FED_LOCALES["id"] = {
     "sheetClose":  "Menutup",
     "footer":  "Halaman ini mengumpulkan sumber-sumber publik untuk menjelaskan mandat The Fed, alat penilaian, dan peran dolar. Angka berubah ketika rilis resmi diperbarui. Tidak ada apa pun di sini yang merupakan investasi, perdagangan, atau nasihat hukum.",
     "sourcesLabel":  "Sumber utama",
-    "sources":  "Angka-angka dasbor diperbarui setiap hari dari Fed New York, FRED, BEA, BLS, Fed H.4.1, kurva imbal hasil Treasury AS, dan kutipan indeks dolar publik.",
     "articles":  [
                      {
                          "id":  "ch-fed",
@@ -890,5 +829,365 @@ window.FED_LOCALES["id"] = {
                  "toolsBalLabel":  "Neraca ({date})",
                  "toolsBalValue":  "${value} triliun",
                  "sources":  "Angka-angka dasbor diperbarui setiap hari dari Fed New York, FRED, BEA, BLS, Fed H.4.1, kurva imbal hasil Treasury AS, dan kutipan indeks dolar publik. Pembacaan yang mendalam menjaga latar belakang hari penulisannya."
-             }
+             },
+    "pills":  [
+                  {
+                      "id":  "overview",
+                      "label":  "Ringkasan"
+                  },
+                  {
+                      "id":  "catalog",
+                      "label":  "Daftar isi"
+                  },
+                  {
+                      "id":  "mandate",
+                      "label":  "Kebijakan AS"
+                  },
+                  {
+                      "id":  "fx",
+                      "label":  "Mata uang"
+                  },
+                  {
+                      "id":  "cbanks",
+                      "label":  "Bank sentral"
+                  },
+                  {
+                      "id":  "commod",
+                      "label":  "Komoditas"
+                  },
+                  {
+                      "id":  "flows",
+                      "label":  "Cadangan"
+                  },
+                  {
+                      "id":  "articles",
+                      "label":  "Baca"
+                  },
+                  {
+                      "id":  "quiz",
+                      "label":  "Kuis"
+                  }
+              ],
+    "dock":  [
+                 {
+                     "id":  "overview",
+                     "label":  "Ringkasan"
+                 },
+                 {
+                     "id":  "catalog",
+                     "label":  "Daftar isi"
+                 },
+                 {
+                     "id":  "flows",
+                     "label":  "Dunia"
+                 },
+                 {
+                     "id":  "articles",
+                     "label":  "Baca"
+                 }
+             ],
+    "catalogTag":  "KATALOG",
+    "catalogTitle":  "Baca katalog terlebih dahulu, lalu buka detailnya",
+    "catalogDesc":  "Halaman ini dibagi menjadi lima kelompok. Yang pertama adalah bagaimana The Fed mengambil keputusan. Yang kedua adalah bagaimana dolar bergerak. Yang ketiga mencakup mata uang lain, bank sentral, dan komoditas. Yang keempat berisi bacaan panjang dan potret kursi. Yang kelima adalah untuk memeriksa apa yang Anda pelajari. Ketuk kartu untuk melompat ke sana.",
+    "catalogCards":  [
+                         {
+                             "id":  "mandate",
+                             "img":  "images/boardroom.jpg",
+                             "alt":  "Ruang pertemuan Dewan Federal Reserve",
+                             "kicker":  "Grup 1 · Kebijakan AS",
+                             "title":  "Amanat, alat, kalender, dan titik-titik",
+                             "body":  "Kelompok ini tetap mengikuti kebijakan AS: sasaran inflasi dan lapangan kerja, koridor suku bunga, neraca, kalender pertemuan, dan proyeksi suku bunga pejabat pada tahun 2027."
+                         },
+                         {
+                             "id":  "path",
+                             "img":  "images/hero-eccles.jpg",
+                             "alt":  "Gedung Eccles di Washington",
+                             "kicker":  "Grup 2 · Jalur dolar",
+                             "title":  "Bagaimana perubahan nilai tukar mempengaruhi mata uang dan tagihan",
+                             "body":  "Mulai dari tingkat dana federal dan ikuti biaya pendanaan, dolar, harga impor, dan arus kas rumah tangga. Garis waktu mengatur langkah-langkah tersebut."
+                         },
+                         {
+                             "id":  "world",
+                             "img":  "images/world-map.jpg",
+                             "alt":  "Peta dunia di papan kayu",
+                             "kicker":  "Grup 3 · Ikhtisar dunia",
+                             "title":  "Nilai tukar, bank sentral lainnya, minyak, makanan, dan cadangan",
+                             "body":  "Pembaca di luar Amerika Serikat biasanya memperhatikan mata uang mereka sendiri, tagihan impor, dan kondisi pendanaan. Kelompok ini memisahkan Valas, suku bunga kebijakan, harga komoditas, dan saham cadangan."
+                         },
+                         {
+                             "id":  "articles",
+                             "img":  "images/fomc-2026.jpg",
+                             "alt":  "Pertemuan Komite Pasar Terbuka Federal",
+                             "kicker":  "Kelompok 4 · Membaca dan mengarsipkan",
+                             "title":  "Bacaan berita panjang dan kursi bekas",
+                             "body":  "Bacaan panjang mengungkap berita kebijakan minggu ini. Kartu ketua membandingkan bagaimana berbagai istilah mengkomunikasikan dan menangani krisis."
+                         },
+                         {
+                             "id":  "quiz",
+                             "img":  "images/eccles-eagle.jpg",
+                             "alt":  "Relief elang di Gedung Eccles",
+                             "kicker":  "Kelompok 5 · Periksa diri Anda",
+                             "title":  "Daftar periksa, kuis, dan glosarium",
+                             "body":  "Setelah membaca, gunakan checklist, lalu kuis. Istilah glosarium emas membuka catatan bahasa sederhana."
+                         }
+                     ],
+    "worldTag":  "GAMBARAN UMUM DUNIA",
+    "worldTitle":  "Ketika The Fed bergerak, buku besar di seluruh dunia juga berubah",
+    "worldDesc":  "Dolar adalah mata uang umum untuk impor, pinjaman, dan cadangan di banyak negara. Perubahan nilai tukar AS dapat menggerakkan nilai tukar, pilihan bank sentral lain, dan harga minyak, makanan, dan emas dalam dolar. Bagian di bawah memisahkan topik-topik tersebut. Gambar diberi tanggal dan dimaksudkan untuk pembelajaran.",
+    "worldAlt":  "Peta dunia di papan kayu, digunakan untuk katalog jam tangan dunia",
+    "worldCards":  [
+                       {
+                           "kicker":  "FX",
+                           "title":  "Berapa dolar yang dibeli satu unit mata uang lokal",
+                           "body":  "Banyak kontrak energi dan pangan dihargai dalam dolar. Jika mata uang lokal melemah, harga kargo yang sama di dalam negeri akan lebih mahal."
+                       },
+                       {
+                           "kicker":  "Bank sentral",
+                           "title":  "Suku bunga lainnya tidak harus mengikuti The Fed",
+                           "body":  "Eropa, Jepang, Inggris, Tiongkok, dan Malaysia masing-masing menghadapi inflasi dan pertumbuhannya masing-masing. Perubahan kesenjangan suku bunga mempengaruhi keberadaan uang."
+                       },
+                       {
+                           "kicker":  "Komoditas",
+                           "title":  "Minyak dan pangan menulis ulang peraturan impor terlebih dahulu",
+                           "body":  "Minyak mentah, gandum, dan emas dikutip dalam dolar. Ketika dolar menguat, negara pengimpor dapat merasakan tekanannya meskipun harga komoditas itu sendiri tidak berubah."
+                       },
+                       {
+                           "kicker":  "Mengalir",
+                           "title":  "Pasar negara berkembang merasakan dolar lebih tajam",
+                           "body":  "Jika utang dalam dolar, penguatan dolar akan meningkatkan biaya pembayaran lokal. Saham cadangan menunjukkan berapa banyak tabungan resmi yang masih disimpan dalam dolar."
+                       }
+                   ],
+    "fxTag":  "MATA UANG",
+    "fxTitle":  "Mata uang utama terhadap dolar, menggunakan kurs referensi resmi",
+    "fxDesc":  "Tabel ini menggunakan rilis H.10 The Fed tanggal 28 Desember 2026. Hari perdagangan terakhir yang dikutip adalah 24 Desember. Euro, sterling, dan dolar Australia ditampilkan sebagai dolar AS per unit asing. Yang lainnya adalah mata uang asing per dolar AS. Ini adalah harga beli siang hari di New York, bukan harga perdagangan langsung.",
+    "fxAlt":  "Tumpukan uang kertas dari beberapa negara",
+    "fxNote":  "Sumber: Federal Reserve H.10, dirilis pada 28 Des 2026, kutipan pada 24 Des 2026. Likuiditas pada hari libur terbatas, sehingga level tersebut hanya untuk studi.",
+    "fxRows":  [
+                   {
+                       "pair":  "Euro EUR",
+                       "value":  "1,0711 USD",
+                       "note":  "dolar AS per euro. Ketika indeks dolar naik, euro biasanya menjadi pasangan pertama yang diperiksa."
+                   },
+                   {
+                       "pair":  "Pound GBP",
+                       "value":  "1,2801 USD",
+                       "note":  "dolar AS per pon. Bahkan jika Bank of England bertahan, sterling masih bergerak mengikuti dolar global."
+                   },
+                   {
+                       "pair":  "Dolar Australia AUD",
+                       "value":  "0,6525 USD",
+                       "note":  "dolar AS per dolar Australia. Mata uang eksportir komoditas, sering digunakan sebagai ukuran risiko."
+                   },
+                   {
+                       "pair":  "Yen JPY",
+                       "value":  "161.83",
+                       "note":  "Yen per dolar AS. Suku bunga Jepang masih berada di bawah suku bunga AS, sehingga kesenjangan tersebut merupakan bagian dari latar belakang yen."
+                   },
+                   {
+                       "pair":  "Renminbi CNY",
+                       "value":  "6.6785",
+                       "note":  "Yuan per dolar AS. Persilangan yang sama antara perdagangan Tiongkok dan rantai pasokan Asia."
+                   },
+                   {
+                       "pair":  "Ringgit MYR",
+                       "value":  "4.1563",
+                       "note":  "Ringgit per dolar AS. Harga ini menutupi biaya lokal ketika Malaysia mengimpor energi dan elektronik."
+                   },
+                   {
+                       "pair":  "Rupee India INR",
+                       "value":  "92.84",
+                       "note":  "Rupee per dolar AS. India mengimpor sebagian besar minyak mentahnya, sehingga dolar dan minyak tiba bersamaan."
+                   },
+                   {
+                       "pair":  "Korea memenangkan KRW",
+                       "value":  "1,333.06",
+                       "note":  "Won per dolar AS. Perekonomian ekspor yang sensitif terhadap pendanaan dolar dan permintaan dunia."
+                   },
+                   {
+                       "pair":  "Dolar Singapura SGD",
+                       "value":  "1.2983",
+                       "note":  "Dolar Singapura per dolar AS. Persilangan perdagangan dan pendanaan regional."
+                   },
+                   {
+                       "pair":  "Baht Thailand THB",
+                       "value":  "33.91",
+                       "note":  "Baht per dolar AS. Pendapatan pariwisata dan ekspor masih kembali ke daya beli lokal."
+                   },
+                   {
+                       "pair":  "Peso Meksiko MXN",
+                       "value":  "19.849",
+                       "note":  "Peso per dolar AS. Rantai pasokan Amerika Utara membuat peso sensitif terhadap suku bunga dan berita kebijakan AS."
+                   },
+                   {
+                       "pair":  "BRL asli Brasil",
+                       "value":  "5.6487",
+                       "note":  "Reais per dolar AS. Seringkali dipandang sebagai ukuran arus pasar negara berkembang."
+                   }
+               ],
+    "cbankTag":  "BANK SENTRAL LAINNYA",
+    "cbankTitle":  "Bank sentral lain masih berada pada jalurnya masing-masing",
+    "cbankDesc":  "The Fed menetapkan suku bunga AS. Itu tidak menentukan milik orang lain. Menjajarkan beberapa bank sentral adalah cara untuk melihat kesenjangan suku bunga, bukan menentukan peringkat siapa yang benar. Mandat, alat, dan tanggal pertemuan berbeda-beda.",
+    "cbankAltA":  "Sungai Thames dan Tower Bridge di London",
+    "cbankAltB":  "Pemandangan jalanan malam di Tokyo",
+    "cbankNote":  "Tarif berasal dari masing-masing bank sentral atau penerbit resminya. Kisaran The Fed berasal dari keputusan 9 Des 2026. Tabel ini hanya untuk perbandingan, bukan perkiraan langkah selanjutnya.",
+    "cbankRows":  [
+                      {
+                          "name":  "Federal Reserve · target dana",
+                          "rate":  "4.00–4.25%",
+                          "note":  "Dinaikkan 25 bp pada 9 Des 2026. Pertemuan berikutnya pada 26–27 Jan 2027."
+                      },
+                      {
+                          "name":  "ECB · suku bunga fasilitas simpanan",
+                          "rate":  "2.75%",
+                          "note":  "Dinaikkan 25 bp pada 17 Des 2026, efektif 23 Des. Suku bunga refinancing utama adalah 2,90%."
+                      },
+                      {
+                          "name":  "Bank of Japan · pedoman tarif panggilan semalam",
+                          "rate":  "Sekitar 1,50%",
+                          "note":  "Dikumpulkan pada 18 Des 2026 dengan suara 7–2, efektif pada 21 Desember. Pertemuan berikutnya adalah 21–22 Jan 2027."
+                      },
+                      {
+                          "name":  "Bank of England · Suku Bunga Bank",
+                          "rate":  "4.00%",
+                          "note":  "Tidak berubah pada 17 Des 2026 dengan suara 5–4. Empat anggota menginginkan 4,25%. Keputusan selanjutnya adalah 4 Februari 2027."
+                      },
+                      {
+                          "name":  "PBOC · LPR 1 tahun",
+                          "rate":  "3.00%",
+                          "note":  "Diterbitkan 21 Des 2026. LPR di atas 5 tahun adalah 3,50%. LPR adalah acuan penetapan harga pinjaman, bukan objek yang sama dengan suku bunga kebijakan semalam."
+                      },
+                      {
+                          "name":  "Bank Negara Malaysia · kebijakan suku bunga semalam",
+                          "rate":  "2.75%",
+                          "note":  "Tidak berubah pada 5 Nov 2026. Tanggal keputusan berikutnya adalah 21 Jan 2027."
+                      }
+                  ],
+    "commodTag":  "MINYAK, MAKANAN, EMAS",
+    "commodTitle":  "Bagaimana minyak, pangan, dan emas mengubah tagihan impor",
+    "commodDesc":  "Sebagian besar komoditas dikutip dalam dolar. Negara pengimpor harus memperhatikan dua harga: harga barang dalam dolar, dan berapa banyak dolar yang dapat dibeli oleh mata uang lokal. Emas juga disimpan sebagai aset cadangan dan aset safe haven, dan bergerak mengikuti nilai tukar dan dolar. Angka-angka di bawah ini adalah statistik publik, bukan kutipan transaksi.",
+    "commodAltA":  "Kilang dan kapal tanker di samping pelabuhan, untuk impor energi",
+    "commodAltB":  "Setumpuk biji gandum, untuk harga pangan",
+    "commodAltC":  "Tampilan jarak dekat dari emas batangan, untuk cadangan dan permintaan tempat berlindung",
+    "commodNote":  "Brent adalah harga spot Brent Eropa FRED, pengamatan terakhir 22 Des 2026. Gandum adalah harga bulanan gandum global FRED untuk November 2026. Harga ons emas live tidak disertakan karena rangkaian harian resmi saat ini tidak tersedia untuk dikutip secara langsung.",
+    "commodCards":  [
+                        {
+                            "kicker":  "minyak mentah Brent",
+                            "value":  "USD 93,05/barel",
+                            "note":  "FRED, 22 Des 2026. Energi masih menjadi beban terbesar dalam tagihan impor banyak negara."
+                        },
+                        {
+                            "kicker":  "Gandum global",
+                            "value":  "Rp 196,35/ton",
+                            "note":  "Harga bulanan FRED, November 2026. Harga biji-bijian yang lebih rendah mengurangi tekanan impor pangan, namun mata uang yang lebih lemah dapat menaikkan biaya lokal lagi."
+                        },
+                        {
+                            "kicker":  "Emas",
+                            "value":  "Perhatikan dolar dan nilai tukar riil",
+                            "note":  "Emas sering kali bergerak berlawanan dengan dolar dan imbal hasil riil AS. Bank sentral juga memegangnya, namun bukan merupakan bagian dari cadangan devisa IMF."
+                        }
+                    ],
+    "importCards":  [
+                        {
+                            "kicker":  "Bagaimana RUU itu dibuat",
+                            "title":  "Harga dolar dikalikan nilai tukar",
+                            "body":  "Jika satu barel masih berharga 93 dolar dan mata uang lokal turun 10 persen terhadap dolar, maka biaya mata uang lokal naik sekitar 10 persen sebelum biaya pengangkutan dan pajak. Dolar yang lebih kuat dapat memperketat keuangan importir dengan sendirinya."
+                        },
+                        {
+                            "kicker":  "Siapa yang pertama kali merasakannya",
+                            "title":  "Importir energi dan pangan",
+                            "body":  "Jepang, India, Korea, dan banyak negara berkembang mengimpor minyak mentah. Harga gandum pakan tepung, pakan ternak, dan inflasi pangan. Eksportir dapat memperoleh keuntungan lebih banyak dari harga yang lebih tinggi, namun mata uang dalam negeri yang lebih kuat dapat memberikan sebagian dari keuntungan tersebut."
+                        },
+                        {
+                            "kicker":  "Tautan Fed",
+                            "title":  "Pendakian di AS dapat mencapai puncaknya",
+                            "body":  "Suku bunga AS yang lebih tinggi sering kali sejalan dengan penguatan dolar. Negara-negara lain dapat menghadapi biaya impor yang lebih tinggi meskipun mereka tidak melakukan kenaikan. Itulah sebabnya pembaca global memperhatikan The Fed dan mata uang dalam negeri."
+                        }
+                    ],
+    "flowsTag":  "ALIRAN DAN CADANGAN",
+    "flowsTitle":  "Uang pasar negara berkembang, dan cadangan devisa resmi",
+    "flowsDesc":  "Ketika dolar menguat, negara-negara berkembang yang memiliki utang dolar membutuhkan lebih banyak mata uang lokal untuk membayarnya, dan beberapa investor mengembalikan uangnya ke aset-aset AS. Indeks dolar negara berkembang H.10 dari Fed melacak dolar terhadap sekeranjang mata uang negara berkembang.",
+    "flowsAlt":  "Terminal peti kemas, digunakan untuk perdagangan dunia dan arus lintas batas",
+    "flowsNote":  "Indeks dolar berasal dari Fed H.10 pada 24 Des 2026. Cadangan saham berasal dari rilis IMF COFER bulan Desember 2026, mencakup kuartal ketiga tahun 2026. Perubahan saham mencakup penilaian nilai tukar dan bukan merupakan penghitungan pembelian atau penjualan bank sentral pada hari yang sama.",
+    "flowsCards":  [
+                       {
+                           "kicker":  "Indeks dolar EME",
+                           "title":  "133.79",
+                           "body":  "Fed H.10, 24 Des 2026, Januari 2006 = 100. Indeks yang lebih tinggi berarti dolar lebih kuat terhadap mata uang negara berkembang secara kelompok."
+                       },
+                       {
+                           "kicker":  "Indeks dolar yang luas",
+                           "title":  "125.37",
+                           "body":  "Indeks dolar luas pada hari yang sama. Indeks ini mencakup mitra dagang yang lebih luas dan berguna selain indeks pasar negara berkembang."
+                       },
+                       {
+                           "kicker":  "Tekanan utang",
+                           "title":  "Utang dolar semakin berat",
+                           "body":  "Jika pendapatan dalam mata uang lokal dan utang dalam dolar, maka melemahnya mata uang dalam negeri akan meningkatkan beban pembayaran. Itu berbeda dengan hipotek rumah tangga AS."
+                       },
+                       {
+                           "kicker":  "Mengalir",
+                           "title":  "Kesenjangan tarif menarik tabungan",
+                           "body":  "Ketika suku bunga pendek AS lebih tinggi, sebagian tabungan tetap berada dalam aset dolar. Negara-negara berkembang yang menginginkan mata uang yang lebih stabil sering kali menghadapi pilihan yang lebih sulit antara pertumbuhan dan suku bunga."
+                       }
+                   ],
+    "reserveTag":  "CADANGAN SAHAM",
+    "reserveTitle":  "Bagian mata uang dari cadangan yang dialokasikan, kuartal ketiga tahun 2026",
+    "reserveDesc":  "IMF melacak mata uang mana yang disimpan bank sentral dalam cadangan devisa. Dolar masih menjadi penyumbang terbesar, namun lebih rendah dibandingkan satu dekade lalu. Bagian yang lebih rendah dapat berasal dari penilaian atau dari perubahan komposisi cadangan, dan kedua laporan tersebut harus dibaca secara terpisah.",
+    "reserveRows":  [
+                        {
+                            "label":  "dolar AS",
+                            "value":  "56.33%",
+                            "share":  56.33
+                        },
+                        {
+                            "label":  "Euro",
+                            "value":  "20.60%",
+                            "share":  20.60
+                        },
+                        {
+                            "label":  "yen Jepang",
+                            "value":  "5.50%",
+                            "share":  5.50
+                        },
+                        {
+                            "label":  "Poundsterling",
+                            "value":  "4.67%",
+                            "share":  4.67
+                        },
+                        {
+                            "label":  "Renminbi",
+                            "value":  "2.06%",
+                            "share":  2.06
+                        }
+                    ],
+    "datesTag":  "JANUARI 2027",
+    "datesTitle":  "Tanggal yang harus disimpan saat tahun 2027 dibuka",
+    "datesDesc":  "Pasar dunia tidak hanya menunggu The Fed. Bulan Januari akan diadakan penetapan suku bunga pinjaman, keputusan bank sentral Asia, dan pertemuan kebijakan AS. Tanggal mengikuti kalender terbitan masing-masing institusi dan masih bisa berpindah.",
+    "datesRows":  [
+                      [
+                          "Sekitar 20 Januari 2027",
+                          "Tiongkok menerbitkan LPR bulan itu. Jika rilis biasanya pada hari ke-20 disesuaikan, pemberitahuan resmi akan berlaku."
+                      ],
+                      [
+                          "21 Januari 2027",
+                          "Bank Negara Malaysia mengumumkan keputusan suku bunga kebijakan semalam."
+                      ],
+                      [
+                          "21–22 Januari 2027",
+                          "Pertemuan kebijakan moneter Bank of Japan."
+                      ],
+                      [
+                          "26–27 Januari 2027",
+                          "Pertemuan FOMC, dengan konferensi pers."
+                      ],
+                      [
+                          "4 Februari 2027",
+                          "Keputusan Suku Bunga Bank Bank Inggris."
+                      ],
+                      [
+                          "Teks resmi masih menunggu keputusan",
+                          "Risalah rapat tanggal 8–9 Desember 2026 dijadwalkan pada pukul 14.00. Waktu Bagian Timur pada tanggal 30 Desember. Hingga federalreserve.gov memposting teks tersebut, parafrase bukanlah pengganti notulensi."
+                      ]
+                  ],
+    "sources":  "Angka-angka dasbor diperbarui setiap hari dari Fed New York, FRED, BEA, BLS, Fed H.4.1, kurva imbal hasil Treasury AS, dan kutipan indeks dolar publik. Bagian pengawasan dunia juga menggunakan nilai tukar Fed H.10, harga komoditas FRED, keputusan bank sentral yang dipublikasikan, dan saham cadangan IMF COFER. Pembacaan yang mendalam menjaga latar belakang hari penulisannya."
 };

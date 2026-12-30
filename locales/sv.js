@@ -48,48 +48,6 @@ window.FED_LOCALES["sv"] = {
                        "tone":  "muted"
                    }
                ],
-    "pills":  [
-                  {
-                      "id":  "overview",
-                      "label":  "Översikt"
-                  },
-                  {
-                      "id":  "mandate",
-                      "label":  "Mandat"
-                  },
-                  {
-                      "id":  "simulator",
-                      "label":  "Labb"
-                  },
-                  {
-                      "id":  "tools",
-                      "label":  "Verktyg"
-                  },
-                  {
-                      "id":  "path",
-                      "label":  "Väg"
-                  },
-                  {
-                      "id":  "timeline",
-                      "label":  "TIDSLINJE"
-                  },
-                  {
-                      "id":  "articles",
-                      "label":  "Läsa"
-                  },
-                  {
-                      "id":  "quiz",
-                      "label":  "Frågesport"
-                  },
-                  {
-                      "id":  "chairs",
-                      "label":  "STOLAR"
-                  },
-                  {
-                      "id":  "glossary",
-                      "label":  "Villkor"
-                  }
-              ],
     "ticker":  [
                    "Fed funds 4,00–4,25 %",
                    "IORB 4,15 %",
@@ -342,24 +300,6 @@ window.FED_LOCALES["sv"] = {
                               "explain":  "Alla tre krafterna kan lyfta dollarn. Policyns betydelse skiljer sig åt: amerikanska räntor, fristadsflöden eller en annan ekonomis eget problem."
                           }
                       ],
-    "dock":  [
-                 {
-                     "id":  "overview",
-                     "label":  "Hem"
-                 },
-                 {
-                     "id":  "simulator",
-                     "label":  "Labb"
-                 },
-                 {
-                     "id":  "articles",
-                     "label":  "Läsa"
-                 },
-                 {
-                     "id":  "quiz",
-                     "label":  "Frågesport"
-                 }
-             ],
     "chairTap":  "Tryck på ett kort för vad den anställningen lämnade efter sig",
     "chairsTapHint":  "Öppna ett kort för att se de viktigaste valen för den tiden.",
     "simTag":  "POLICYLAB",
@@ -508,7 +448,6 @@ window.FED_LOCALES["sv"] = {
     "sheetClose":  "Nära",
     "footer":  "Den här sidan sammanställer offentliga källor för att förklara Feds mandat, ränteverktyg och dollarns roll. Siffrorna ändras när officiella releaser uppdateras. Ingenting här är investeringar, handel eller juridisk rådgivning.",
     "sourcesLabel":  "Huvudkällor",
-    "sources":  "Dashboardsiffror uppdateras dagligen från New York Fed, FRED, BEA, BLS, Fed H.4.1, US Treasury yield-kurvan och en offentlig dollarindexkurs.",
     "articles":  [
                      {
                          "id":  "ch-fed",
@@ -890,5 +829,365 @@ window.FED_LOCALES["sv"] = {
                  "toolsBalLabel":  "Balansräkning ({date})",
                  "toolsBalValue":  "${value} biljoner",
                  "sources":  "Dashboardsiffror uppdateras dagligen från New York Fed, FRED, BEA, BLS, Fed H.4.1, US Treasury yield-kurvan och en offentlig dollarindexkurs. Djupa läsningar behåller bakgrunden till den dag de skrevs."
-             }
+             },
+    "pills":  [
+                  {
+                      "id":  "overview",
+                      "label":  "Översikt"
+                  },
+                  {
+                      "id":  "catalog",
+                      "label":  "Innehåll"
+                  },
+                  {
+                      "id":  "mandate",
+                      "label":  "USA-politik"
+                  },
+                  {
+                      "id":  "fx",
+                      "label":  "Valutor"
+                  },
+                  {
+                      "id":  "cbanks",
+                      "label":  "Centralbanker"
+                  },
+                  {
+                      "id":  "commod",
+                      "label":  "Råvaror"
+                  },
+                  {
+                      "id":  "flows",
+                      "label":  "Reserver"
+                  },
+                  {
+                      "id":  "articles",
+                      "label":  "Läs"
+                  },
+                  {
+                      "id":  "quiz",
+                      "label":  "Quiz"
+                  }
+              ],
+    "dock":  [
+                 {
+                     "id":  "overview",
+                     "label":  "Start"
+                 },
+                 {
+                     "id":  "catalog",
+                     "label":  "Innehåll"
+                 },
+                 {
+                     "id":  "flows",
+                     "label":  "Världen"
+                 },
+                 {
+                     "id":  "articles",
+                     "label":  "Läs"
+                 }
+             ],
+    "catalogTag":  "KATALOG",
+    "catalogTitle":  "Läs först efter katalog och öppna sedan detaljerna",
+    "catalogDesc":  "Sidan är uppdelad i fem grupper. Den första är hur Fed beslutar. Det andra är hur dollarn färdas. Den tredje omfattar andra valutor, centralbanker och råvaror. Den fjärde rymmer långläsningar och stolsporträtt. Den femte är för att kontrollera vad du lärt dig. Tryck på ett kort för att hoppa dit.",
+    "catalogCards":  [
+                         {
+                             "id":  "mandate",
+                             "img":  "images/boardroom.jpg",
+                             "alt":  "Federal Reserve Board mötesrum",
+                             "kicker":  "Grupp 1 · USA:s policy",
+                             "title":  "Mandat, verktyg, kalender och prickarna",
+                             "body":  "Denna grupp håller sig inom USA:s politik: inflations- och jobbmålen, räntekorridoren, balansräkningen, möteskalendern och tjänstemännens ränteprognoser för 2027."
+                         },
+                         {
+                             "id":  "path",
+                             "img":  "images/hero-eccles.jpg",
+                             "alt":  "Eccles-byggnaden i Washington",
+                             "kicker":  "Grupp 2 · Dollarbana",
+                             "title":  "Hur en kursändring når valutor och räkningar",
+                             "body":  "Utgå från den federala fondens ränta och följ finansieringskostnaderna, dollarn, importpriser och hushållens kassaflöde. Tidslinjen ordnar dessa steg i ordning."
+                         },
+                         {
+                             "id":  "world",
+                             "img":  "images/world-map.jpg",
+                             "alt":  "En världskarta på träskivor",
+                             "kicker":  "Grupp 3 · Världsöversikt",
+                             "title":  "Valutakurser, andra centralbanker, olja, mat och reserver",
+                             "body":  "Läsare utanför USA tittar vanligtvis på sin egen valuta, importräkning och finansieringsvillkor. Denna grupp separerar valuta, styrräntor, råvarupriser och reservaktier."
+                         },
+                         {
+                             "id":  "articles",
+                             "img":  "images/fomc-2026.jpg",
+                             "alt":  "Ett möte med Federal Open Market Committee",
+                             "kicker":  "Grupp 4 · Läser och arkiverar",
+                             "title":  "Långa nyheter läser och före detta stolar",
+                             "body":  "Långläsningarna packar upp veckans policynyheter. Stolskorten jämför hur olika termer kommunicerade och hanterade kriser."
+                         },
+                         {
+                             "id":  "quiz",
+                             "img":  "images/eccles-eagle.jpg",
+                             "alt":  "Örnrelief på Eccles-byggnaden",
+                             "kicker":  "Grupp 5 · Kontrollera dig själv",
+                             "title":  "Checklista, frågesport och ordlista",
+                             "body":  "Efter att ha läst, använd checklistan och sedan frågesporten. Ordlista i guld öppnar en anteckning i vanligt språk."
+                         }
+                     ],
+    "worldTag":  "VÄRLDSÖVERSIKT",
+    "worldTitle":  "När Fed flyttar förändras även redovisningar runt om i världen",
+    "worldDesc":  "Dollarn är en vanlig valuta för import, upplåning och reserver i många länder. En förändring i amerikanska kurser kan flytta växelkurser, andra centralbankers val och dollarpriserna på olja, mat och guld. Avsnitten nedan håller dessa ämnen isär. Figurer är daterade och avsedda för lärande.",
+    "worldAlt":  "En världskarta på träskivor, använd för världsklockorkatalogen",
+    "worldCards":  [
+                       {
+                           "kicker":  "FX",
+                           "title":  "Hur många dollar köper en enhet lokal valuta",
+                           "body":  "Många energi- och livsmedelskontrakt är prissatta i dollar. Om den lokala valutan försvagas kostar samma last mer hemma."
+                       },
+                       {
+                           "kicker":  "centralbanker",
+                           "title":  "Andra räntor behöver inte följa Fed",
+                           "body":  "Europa, Japan, Storbritannien, Kina och Malaysia står inför sin egen inflation och tillväxt. Förändringar i ränteskillnader påverkar var pengarna stannar."
+                       },
+                       {
+                           "kicker":  "Handelsvaror",
+                           "title":  "Olja och mat skriver om importräkningen först",
+                           "body":  "Råolja, vete och guld noteras i dollar. När dollarn stiger kan ett importerande land känna pressen även om råvarupriset i sig är oförändrat."
+                       },
+                       {
+                           "kicker":  "Flöden",
+                           "title":  "Tillväxtmarknaderna känner dollarn skarpare",
+                           "body":  "Om skulden är i dollar, höjer en starkare dollar den lokala kostnaden för återbetalning. Reservaktier visar hur mycket officiellt sparande som fortfarande finns i dollar."
+                       }
+                   ],
+    "fxTag":  "VALUTOR",
+    "fxTitle":  "Viktiga valutor mot dollarn, med hjälp av officiella referenskurser",
+    "fxDesc":  "Tabellen använder Fed H.10-releasen från 28 december 2026. Den senaste börsdagen är 24 december. Euro, pund och australiensiska dollar visas som amerikanska dollar per utländsk enhet. De andra är utländsk valuta per US-dollar. Dessa är köpkurser vid middagstid i New York, inte livehandelspriser.",
+    "fxAlt":  "En hög med sedlar från flera länder",
+    "fxNote":  "Källa: Federal Reserve H.10, släppt 28 december 2026, kurser för 24 december 2026. Semesterlikviditeten är tunn, så nivåerna är endast för studier.",
+    "fxRows":  [
+                   {
+                       "pair":  "Euro EUR",
+                       "value":  "1,0711 USD",
+                       "note":  "US-dollar per euro. När dollarindexet stiger är euron vanligtvis det första krysset folk kollar."
+                   },
+                   {
+                       "pair":  "Pund GBP",
+                       "value":  "1,2801 USD",
+                       "note":  "US-dollar per pund. Även om Bank of England håller, rör sig pundet fortfarande med den globala dollarn."
+                   },
+                   {
+                       "pair":  "Australiska dollar AUD",
+                       "value":  "0,6525 USD",
+                       "note":  "US-dollar per australiensisk dollar. En råvaruexportörs valuta, ofta använd som riskmätare."
+                   },
+                   {
+                       "pair":  "Yen JPY",
+                       "value":  "161.83",
+                       "note":  "Yen per US-dollar. De japanska räntorna ligger fortfarande under de amerikanska räntorna, så gapet är en del av yenens bakgrund."
+                   },
+                   {
+                       "pair":  "Renminbi CNY",
+                       "value":  "6.6785",
+                       "note":  "Yuan per US-dollar. Ett gemensamt kors för Kinas handel och asiatiska leveranskedjor."
+                   },
+                   {
+                       "pair":  "Ringgit MYR",
+                       "value":  "4.1563",
+                       "note":  "Ringgit per US-dollar. Detta pris matar lokala kostnader när Malaysia importerar energi och elektronik."
+                   },
+                   {
+                       "pair":  "Indiska rupier INR",
+                       "value":  "92.84",
+                       "note":  "Rupie per US-dollar. Indien importerar en stor del av sin råolja, så dollarn och oljan kommer tillsammans."
+                   },
+                   {
+                       "pair":  "Koreansk won KRW",
+                       "value":  "1,333.06",
+                       "note":  "Vinst per US-dollar. En exportekonomi som är känslig för dollarfinansiering och världens efterfrågan."
+                   },
+                   {
+                       "pair":  "Singapore dollar SGD",
+                       "value":  "1.2983",
+                       "note":  "Singaporedollar per US-dollar. Ett regionalt handels- och finansieringskors."
+                   },
+                   {
+                       "pair":  "Thailändska baht THB",
+                       "value":  "33.91",
+                       "note":  "Baht per US-dollar. Turism och exportinkomster återgår fortfarande till lokal köpkraft."
+                   },
+                   {
+                       "pair":  "Mexikansk peso MXN",
+                       "value":  "19.849",
+                       "note":  "Pesos per US-dollar. Nordamerikanska leveranskedjor gör peson känslig för amerikanska räntor och policynyheter."
+                   },
+                   {
+                       "pair":  "Brasiliansk real BRL",
+                       "value":  "5.6487",
+                       "note":  "Real per US-dollar. Ses ofta som en mätare av tillväxtmarknadsflöden."
+                   }
+               ],
+    "cbankTag":  "ANDRA CENTRALBANKER",
+    "cbankTitle":  "Andra centralbanker är fortfarande på sina egna spår",
+    "cbankDesc":  "Fed sätter amerikanska räntor. Det sätter inte någon annans. Att rada upp flera centralbanker är ett sätt att se ränteskillnader, inte en rangordning av vem som har rätt. Mandat, verktyg och mötesdatum skiljer sig åt.",
+    "cbankAltA":  "Themsen och Tower Bridge i London",
+    "cbankAltB":  "En nattlig gatubild i Tokyo",
+    "cbankNote":  "Kurserna kommer från varje centralbank eller dess auktoriserade utgivare. Feds sortiment är från beslutet den 9 december 2026. Tabellen är för jämförelse, inte en prognos för nästa drag.",
+    "cbankRows":  [
+                      {
+                          "name":  "Federal Reserve · fonder mål",
+                          "rate":  "4.00–4.25%",
+                          "note":  "Höjd 25 bp den 9 dec 2026. Nästa möte är 26–27 januari 2027."
+                      },
+                      {
+                          "name":  "ECB · ränta på inlåningsfaciliteten",
+                          "rate":  "2.75%",
+                          "note":  "Höjdes med 25 bp den 17 december 2026, från och med 23 december. Den huvudsakliga refinansieringsräntan är 2,90 %."
+                      },
+                      {
+                          "name":  "Bank of Japan · riktlinje för samtalsränta över natten",
+                          "rate":  "Cirka 1,50 %",
+                          "note":  "Upphävd 18 december 2026 med 7–2 röster, med verkan 21 december. Nästa möte är 21–22 januari 2027."
+                      },
+                      {
+                          "name":  "Bank of England · Bankkurs",
+                          "rate":  "4.00%",
+                          "note":  "Lämnades oförändrat den 17 december 2026 med 5–4 röster. Fyra ledamöter ville ha 4,25 %. Nästa beslut är den 4 februari 2027."
+                      },
+                      {
+                          "name":  "PBOC · 1-årig LPR",
+                          "rate":  "3.00%",
+                          "note":  "Publicerad 21 december 2026. LPR över 5 år är 3,50 %. LPR är en låneprissättningsreferens, inte samma objekt som en dagslånestyrränta."
+                      },
+                      {
+                          "name":  "Bank Negara Malaysia · styrränta över natten",
+                          "rate":  "2.75%",
+                          "note":  "Lämnas oförändrat den 5 nov 2026. Nästa beslutsdatum är 21 jan 2027."
+                      }
+                  ],
+    "commodTag":  "OLJA, MAT, GULD",
+    "commodTitle":  "Hur olja, mat och guld skriver om en importräkning",
+    "commodDesc":  "De flesta råvaror noteras i dollar. Ett importerande land måste titta på två priser: dollarpriset på varan och hur många dollar den lokala valutan kan köpa. Guld hålls också som en reserv- och fristadstillgång, och det rör sig med kurser och dollar. Siffrorna nedan är offentlig statistik, inte handlar om citat.",
+    "commodAltA":  "Ett raffinaderi och tankfartyg bredvid en hamn, för energiimport",
+    "commodAltB":  "En hög med vetekärnor, för matpriser",
+    "commodAltC":  "Närbild av guldtackor, för reserver och efterfrågan på tillflyktsorter",
+    "commodNote":  "Brent är FRED Europe Brent spotpris, senaste observation 22 december 2026. Vete är FREDs globala månadspris för vete för november 2026. Ett levande guld ounce pris utelämnas eftersom en aktuell officiell daglig serie inte var tillgänglig att citera direkt.",
+    "commodCards":  [
+                        {
+                            "kicker":  "Brent råolja",
+                            "value":  "USD 93,05 / fat",
+                            "note":  "FRED, 22 dec 2026. Energi är fortfarande den största linjen på många länders importräkningar."
+                        },
+                        {
+                            "kicker":  "Globalt vete",
+                            "value":  "196,35 USD/ton",
+                            "note":  "FRED månadspris, november 2026. Ett lägre spannmålspris minskar trycket på livsmedelsimport, men en svagare valuta kan lyfta den lokala kostnaden igen."
+                        },
+                        {
+                            "kicker":  "Guld",
+                            "value":  "Titta på dollarn och realkurserna",
+                            "note":  "Guld rör sig ofta mot dollarn och den amerikanska realräntan. Centralbanker innehar det också, men det är inte en del av IMF:s valutaandelar av valutareserver."
+                        }
+                    ],
+    "importCards":  [
+                        {
+                            "kicker":  "Hur räkningen är uppbyggd",
+                            "title":  "Dollarpris gånger växelkursen",
+                            "body":  "Om ett fat fortfarande kostar 93 dollar och den lokala valutan faller 10 procent mot dollarn, stiger den lokala valutakostnaden med cirka 10 procent före frakt och skatt. En starkare dollar kan i sig själv dra åt en importörs ekonomi."
+                        },
+                        {
+                            "kicker":  "Vem känner det först",
+                            "title":  "Energi- och livsmedelsimportörer",
+                            "body":  "Japan, Indien, Korea och många tillväxtmarknader importerar råolja. Vetepriserna matar mjöl, foder och matinflation. Exportörer kan tjäna mer på högre priser, men en starkare hemmavaluta kan ge tillbaka en del av det."
+                        },
+                        {
+                            "kicker":  "Fed-länken",
+                            "title":  "En vandring i USA kan nå butikshyllan",
+                            "body":  "Högre amerikanska priser reser ofta med en starkare dollar. Andra länder kan möta högre importkostnader även om de inte höjer. Det är därför globala läsare tittar på både Fed och hemmavalutan."
+                        }
+                    ],
+    "flowsTag":  "FLÖDEN OCH RESERVER",
+    "flowsTitle":  "Pengar på tillväxtmarknader och där officiella reserver sitter",
+    "flowsDesc":  "När dollarn stärks behöver tillväxtmarknader med dollarskuld mer lokal valuta för att betala tillbaka, och vissa investerare tar tillbaka pengar till amerikanska tillgångar. Fed H.10-dollarindex för tillväxtmarknader följer dollarn mot en korg av tillväxtmarknadsvalutor.",
+    "flowsAlt":  "En containerterminal, som används för världshandel och gränsöverskridande flöden",
+    "flowsNote":  "Dollarindexen är från Fed H.10 den 24 december 2026. Reservaktier kommer från IMF COFER-releasen från december 2026, som täcker tredje kvartalet 2026. Aktieförändringar inkluderar växelkursvärdering och är inte en räkning samma dag av köp eller försäljning av centralbanker.",
+    "flowsCards":  [
+                       {
+                           "kicker":  "EME dollar index",
+                           "title":  "133.79",
+                           "body":  "Fed H.10, 24 dec 2026, januari 2006 = 100. Ett högre index betyder att dollarn är starkare mot tillväxtmarknadernas valutor som grupp."
+                       },
+                       {
+                           "kicker":  "Brett dollarindex",
+                           "title":  "125.37",
+                           "body":  "Det breda dollarindexet samma dag. Den täcker en bredare uppsättning handelspartners och är användbar vid sidan av tillväxtmarknadsindex."
+                       },
+                       {
+                           "kicker":  "Skuldpress",
+                           "title":  "Dollarskulden blir tyngre",
+                           "body":  "Om inkomsten är i lokal valuta och skulden är i dollar, ökar en svagare hemmavaluta återbetalningsbördan. Det skiljer sig från ett hushållslån i USA."
+                       },
+                       {
+                           "kicker":  "Flöden",
+                           "title":  "Ränteskillnader lockar till besparingar",
+                           "body":  "När amerikanska korta räntor är högre, stannar vissa besparingar i dollartillgångar. Tillväxtmarknader som vill ha en stabilare valuta står ofta inför ett svårare val mellan tillväxt och kurser."
+                       }
+                   ],
+    "reserveTag":  "RESERVERA AKTIER",
+    "reserveTitle":  "Valutaandelar av allokerade reserver, tredje kvartalet 2026",
+    "reserveDesc":  "IMF spårar vilka valutor centralbankerna har i valutareserven. Dollarn är fortfarande den största andelen, men den är lägre än för ett decennium sedan. En lägre andel kan komma från värdering eller från en förändring i reservmix, och dessa två berättelser bör läsas separat.",
+    "reserveRows":  [
+                        {
+                            "label":  "amerikanska dollar",
+                            "value":  "56.33%",
+                            "share":  56.33
+                        },
+                        {
+                            "label":  "Euro",
+                            "value":  "20.60%",
+                            "share":  20.60
+                        },
+                        {
+                            "label":  "japanska yen",
+                            "value":  "5.50%",
+                            "share":  5.50
+                        },
+                        {
+                            "label":  "Pund sterling",
+                            "value":  "4.67%",
+                            "share":  4.67
+                        },
+                        {
+                            "label":  "Renminbi",
+                            "value":  "2.06%",
+                            "share":  2.06
+                        }
+                    ],
+    "datesTag":  "JANUARI 2027",
+    "datesTitle":  "Datum att hålla när 2027 öppnar",
+    "datesDesc":  "Världsmarknaderna väntar inte bara på Fed. Januari medför en fixering av prime-lån, asiatiska centralbanksbeslut och USA:s policymöte. Datum följer varje institutions publicerade kalender och kan fortfarande flyttas.",
+    "datesRows":  [
+                      [
+                          "Runt 20 januari 2027",
+                          "Kina publicerar den månadens LPR. Om det sedvanliga 20-dagsutbudet justeras är det den officiella meddelandet som styr."
+                      ],
+                      [
+                          "21 januari 2027",
+                          "Bank Negara Malaysia tillkännager sitt styrräntebeslut över natten."
+                      ],
+                      [
+                          "21–22 januari 2027",
+                          "Bank of Japans penningpolitiska möte."
+                      ],
+                      [
+                          "26–27 januari 2027",
+                          "FOMC-möte, med presskonferens."
+                      ],
+                      [
+                          "4 februari 2027",
+                          "Bank of England Bank Räntebeslut."
+                      ],
+                      [
+                          "Officiell text väntar fortfarande",
+                          "Protokoll från mötet 8–9 december 2026 var planerade till kl. 14.00. Eastern Time den 30 december. Tills federalreserve.gov publicerar texten är en omskrivning inte en ersättning för protokollet."
+                      ]
+                  ],
+    "sources":  "Dashboardsiffror uppdateras dagligen från New York Fed, FRED, BEA, BLS, Fed H.4.1, US Treasury yield-kurvan och en offentlig dollarindexkurs. World Watch-sektionerna använder också Fed H.10-växelkurser, FRED-råvarupriser, publicerade centralbanksbeslut och IMF COFER-reservandelar. Djupa läsningar behåller bakgrunden till den dag de skrevs."
 };

@@ -48,48 +48,6 @@ window.FED_LOCALES["de"] = {
                        "tone":  "muted"
                    }
                ],
-    "pills":  [
-                  {
-                      "id":  "overview",
-                      "label":  "Überblick"
-                  },
-                  {
-                      "id":  "mandate",
-                      "label":  "Mandat"
-                  },
-                  {
-                      "id":  "simulator",
-                      "label":  "Labor"
-                  },
-                  {
-                      "id":  "tools",
-                      "label":  "Werkzeuge"
-                  },
-                  {
-                      "id":  "path",
-                      "label":  "Weg"
-                  },
-                  {
-                      "id":  "timeline",
-                      "label":  "ZEITPLAN"
-                  },
-                  {
-                      "id":  "articles",
-                      "label":  "Lesen"
-                  },
-                  {
-                      "id":  "quiz",
-                      "label":  "Quiz"
-                  },
-                  {
-                      "id":  "chairs",
-                      "label":  "STÜHLE"
-                  },
-                  {
-                      "id":  "glossary",
-                      "label":  "Bedingungen"
-                  }
-              ],
     "ticker":  [
                    "Fed-Mittel 4,00–4,25 %",
                    "IORB 4,15 %",
@@ -342,24 +300,6 @@ window.FED_LOCALES["de"] = {
                               "explain":  "Alle drei Kräfte können den Dollar heben. Die politische Bedeutung ist unterschiedlich: US-Zinsen, Zufluchtsströme oder das eigene Problem einer anderen Volkswirtschaft."
                           }
                       ],
-    "dock":  [
-                 {
-                     "id":  "overview",
-                     "label":  "Heim"
-                 },
-                 {
-                     "id":  "simulator",
-                     "label":  "Labor"
-                 },
-                 {
-                     "id":  "articles",
-                     "label":  "Lesen"
-                 },
-                 {
-                     "id":  "quiz",
-                     "label":  "Quiz"
-                 }
-             ],
     "chairTap":  "Tippen Sie auf eine Karte für das, was diese Amtszeit hinterlassen hat",
     "chairsTapHint":  "Öffnen Sie eine Karte, um die wichtigsten Entscheidungen dieser Amtszeit anzuzeigen.",
     "simTag":  "POLITIKLABOR",
@@ -508,7 +448,6 @@ window.FED_LOCALES["de"] = {
     "sheetClose":  "Schließen",
     "footer":  "Auf dieser Seite werden öffentliche Quellen zusammengestellt, um das Mandat der Fed, die Zinsinstrumente und die Rolle des Dollars zu erläutern. Die Zahlen ändern sich, wenn offizielle Veröffentlichungen aktualisiert werden. Hier handelt es sich nicht um Anlage-, Handels- oder Rechtsberatung.",
     "sourcesLabel":  "Hauptquellen",
-    "sources":  "Die Dashboard-Zahlen werden täglich aktualisiert und stammen von der New York Fed, FRED, BEA, BLS, dem Fed H.4.1, der Renditekurve des US-Finanzministeriums und einem öffentlichen Dollar-Index-Kurs.",
     "articles":  [
                      {
                          "id":  "ch-fed",
@@ -890,5 +829,365 @@ window.FED_LOCALES["de"] = {
                  "toolsBalLabel":  "Bilanz ({date})",
                  "toolsBalValue":  "{value} Billionen US-Dollar",
                  "sources":  "Die Dashboard-Zahlen werden täglich aktualisiert und stammen von der New York Fed, FRED, BEA, BLS, dem Fed H.4.1, der Renditekurve des US-Finanzministeriums und einem öffentlichen Dollar-Index-Kurs. Tiefe Lektüre bewahrt den Hintergrund des Tages, an dem sie geschrieben wurden."
-             }
+             },
+    "pills":  [
+                  {
+                      "id":  "overview",
+                      "label":  "Überblick"
+                  },
+                  {
+                      "id":  "catalog",
+                      "label":  "Inhalt"
+                  },
+                  {
+                      "id":  "mandate",
+                      "label":  "US-Politik"
+                  },
+                  {
+                      "id":  "fx",
+                      "label":  "Währungen"
+                  },
+                  {
+                      "id":  "cbanks",
+                      "label":  "Zentralbanken"
+                  },
+                  {
+                      "id":  "commod",
+                      "label":  "Rohstoffe"
+                  },
+                  {
+                      "id":  "flows",
+                      "label":  "Reserven"
+                  },
+                  {
+                      "id":  "articles",
+                      "label":  "Lesen"
+                  },
+                  {
+                      "id":  "quiz",
+                      "label":  "Quiz"
+                  }
+              ],
+    "dock":  [
+                 {
+                     "id":  "overview",
+                     "label":  "Start"
+                 },
+                 {
+                     "id":  "catalog",
+                     "label":  "Inhalt"
+                 },
+                 {
+                     "id":  "flows",
+                     "label":  "Welt"
+                 },
+                 {
+                     "id":  "articles",
+                     "label":  "Lesen"
+                 }
+             ],
+    "catalogTag":  "KATALOG",
+    "catalogTitle":  "Lesen Sie zuerst den Katalog und öffnen Sie dann die Details",
+    "catalogDesc":  "Die Seite ist in fünf Gruppen unterteilt. Die erste ist, wie die Fed entscheidet. Die zweite Frage ist, wie sich der Dollar bewegt. Der dritte Bereich umfasst andere Währungen, Zentralbanken und Rohstoffe. Der vierte enthält lange Lesungen und Stuhlporträts. Der fünfte dient der Überprüfung des Gelernten. Tippen Sie auf eine Karte, um dorthin zu springen.",
+    "catalogCards":  [
+                         {
+                             "id":  "mandate",
+                             "img":  "images/boardroom.jpg",
+                             "alt":  "Sitzungsraum des Federal Reserve Board",
+                             "kicker":  "Gruppe 1 · US-Politik",
+                             "title":  "Mandat, Werkzeuge, Kalender und die Punkte",
+                             "body":  "Diese Gruppe bleibt innerhalb der US-Politik: die Inflations- und Beschäftigungsziele, der Zinskorridor, die Bilanz, der Sitzungskalender und die Zinsprognosen der Beamten für 2027."
+                         },
+                         {
+                             "id":  "path",
+                             "img":  "images/hero-eccles.jpg",
+                             "alt":  "Das Eccles-Gebäude in Washington",
+                             "kicker":  "Gruppe 2 · Dollarpfad",
+                             "title":  "Wie sich eine Kursänderung auf Währungen und Scheine auswirkt",
+                             "body":  "Beginnen Sie mit dem Federal Funds Rate und verfolgen Sie die Finanzierungskosten, den Dollar, die Importpreise und den Cashflow der Haushalte. Die Zeitleiste ordnet diese Schritte."
+                         },
+                         {
+                             "id":  "world",
+                             "img":  "images/world-map.jpg",
+                             "alt":  "Eine Weltkarte auf Holzbrettern",
+                             "kicker":  "Gruppe 3 · Weltüberblick",
+                             "title":  "Wechselkurse, andere Zentralbanken, Öl, Nahrungsmittel und Reserven",
+                             "body":  "Leser außerhalb der Vereinigten Staaten achten normalerweise auf ihre eigene Währung, Importrechnung und Finanzierungsbedingungen. Diese Gruppe trennt Devisen, Leitzinsen, Rohstoffpreise und Reserveaktien."
+                         },
+                         {
+                             "id":  "articles",
+                             "img":  "images/fomc-2026.jpg",
+                             "alt":  "Eine Sitzung des Offenmarktausschusses der Federal Reserve",
+                             "kicker":  "Gruppe 4 · Liest und archiviert",
+                             "title":  "Lange Nachrichten und ehemalige Vorsitzende",
+                             "body":  "Die langen Lektüren enthüllen die politischen Nachrichten der Woche. Auf den Stuhlkarten wird verglichen, wie unterschiedliche Begriffe mit Krisen kommunizierten und umgingen."
+                         },
+                         {
+                             "id":  "quiz",
+                             "img":  "images/eccles-eagle.jpg",
+                             "alt":  "Adlerrelief auf dem Eccles Building",
+                             "kicker":  "Gruppe 5 · Überprüfe dich selbst",
+                             "title":  "Checkliste, Quiz und Glossar",
+                             "body":  "Verwenden Sie nach dem Lesen die Checkliste und dann das Quiz. Gold-Glossarbegriffe öffnen eine Notiz in einfacher Sprache."
+                         }
+                     ],
+    "worldTag":  "WELTÜBERSICHT",
+    "worldTitle":  "Wenn sich die Fed bewegt, ändern sich auch die Geschäftsbücher auf der ganzen Welt",
+    "worldDesc":  "Der Dollar ist in vielen Ländern eine gemeinsame Währung für Importe, Kredite und Reserven. Eine Änderung der US-Zinssätze kann die Wechselkurse, die Entscheidungen anderer Zentralbanken und die Dollarpreise für Öl, Lebensmittel und Gold beeinflussen. In den folgenden Abschnitten werden diese Themen voneinander getrennt. Die Abbildungen sind veraltet und zum Lernen gedacht.",
+    "worldAlt":  "Eine Weltkarte auf Holztafeln, verwendet für den Weltuhrenkatalog",
+    "worldCards":  [
+                       {
+                           "kicker":  "FX",
+                           "title":  "Wie viele Dollar kann man mit einer Einheit der Landeswährung kaufen?",
+                           "body":  "Viele Energie- und Lebensmittelverträge werden in Dollar abgerechnet. Wenn die lokale Währung schwächer wird, kostet die gleiche Ladung im Inland mehr."
+                       },
+                       {
+                           "kicker":  "Zentralbanken",
+                           "title":  "Andere Zinssätze müssen der Fed nicht folgen",
+                           "body":  "Europa, Japan, Großbritannien, China und Malaysia sind jeweils mit ihrer eigenen Inflation und ihrem eigenen Wachstum konfrontiert. Änderungen der Zinsunterschiede wirken sich darauf aus, wo das Geld verbleibt."
+                       },
+                       {
+                           "kicker":  "Rohstoffe",
+                           "title":  "Öl und Lebensmittel schreiben zunächst das Importgesetz um",
+                           "body":  "Rohöl, Weizen und Gold werden in Dollar notiert. Wenn der Dollar steigt, kann ein Importland den Druck spüren, selbst wenn der Rohstoffpreis selbst unverändert bleibt."
+                       },
+                       {
+                           "kicker":  "Fließt",
+                           "title":  "Schwellenländer spüren den Dollar stärker",
+                           "body":  "Wenn die Schulden auf Dollar lauten, erhöht ein stärkerer Dollar die lokalen Rückzahlungskosten. Reserveaktien zeigen, wie viel offizielle Ersparnisse noch in Dollar vorhanden sind."
+                       }
+                   ],
+    "fxTag":  "WÄHRUNGEN",
+    "fxTitle":  "Wichtige Währungen gegenüber dem Dollar, unter Verwendung offizieller Referenzkurse",
+    "fxDesc":  "Die Tabelle basiert auf der H.10-Veröffentlichung der Fed vom 28. Dezember 2026. Der letzte notierte Handelstag ist der 24. Dezember. Euro, Pfund Sterling und der australische Dollar werden als US-Dollar pro ausländische Einheit angezeigt. Die anderen sind Fremdwährungen pro US-Dollar. Hierbei handelt es sich um Mittagskaufkurse in New York, nicht um aktuelle Handelspreise.",
+    "fxAlt":  "Ein Stapel Banknoten aus mehreren Ländern",
+    "fxNote":  "Quelle: Federal Reserve H.10, veröffentlicht am 28. Dezember 2026, Notierungen vom 24. Dezember 2026. Die Feiertagsliquidität ist gering, daher dienen die Werte nur zu Studienzwecken.",
+    "fxRows":  [
+                   {
+                       "pair":  "Euro EUR",
+                       "value":  "1,0711 USD",
+                       "note":  "US-Dollar pro Euro. Wenn der Dollar-Index steigt, ist der Euro normalerweise der erste Cross-People-Check."
+                   },
+                   {
+                       "pair":  "Pfund GBP",
+                       "value":  "1,2801 USD",
+                       "note":  "US-Dollar pro Pfund. Selbst wenn die Bank of England an ihrem Kurs festhält, bewegt sich das Pfund immer noch mit dem globalen Dollar."
+                   },
+                   {
+                       "pair":  "Australischer Dollar AUD",
+                       "value":  "0,6525 USD",
+                       "note":  "US-Dollar pro australischem Dollar. Die Währung eines Rohstoffexporteurs, die häufig als Risikomaßstab verwendet wird."
+                   },
+                   {
+                       "pair":  "Yen JPY",
+                       "value":  "161.83",
+                       "note":  "Yen pro US-Dollar. Die japanischen Zinssätze bleiben unter den US-Zinsen, daher ist die Differenz Teil des Yen-Hintergrunds."
+                   },
+                   {
+                       "pair":  "Renminbi CNY",
+                       "value":  "6.6785",
+                       "note":  "Yuan pro US-Dollar. Ein gemeinsames Kreuz für den China-Handel und asiatische Lieferketten."
+                   },
+                   {
+                       "pair":  "Ringgit MYR",
+                       "value":  "4.1563",
+                       "note":  "Ringgit pro US-Dollar. Dieser Preis trägt zu den lokalen Kosten bei, wenn Malaysia Energie und Elektronik importiert."
+                   },
+                   {
+                       "pair":  "Indische Rupie INR",
+                       "value":  "92.84",
+                       "note":  "Rupien pro US-Dollar. Indien importiert einen großen Teil seines Rohöls, sodass Dollar und Öl zusammen ankommen."
+                   },
+                   {
+                       "pair":  "Koreaner gewannen KRW",
+                       "value":  "1,333.06",
+                       "note":  "Won pro US-Dollar. Eine Exportwirtschaft, die empfindlich auf Dollarfinanzierung und Weltnachfrage reagiert."
+                   },
+                   {
+                       "pair":  "Singapur-Dollar SGD",
+                       "value":  "1.2983",
+                       "note":  "Singapur-Dollar pro US-Dollar. Ein regionales Handels- und Finanzierungskreuz."
+                   },
+                   {
+                       "pair":  "Thailändischer Baht THB",
+                       "value":  "33.91",
+                       "note":  "Baht pro US-Dollar. Tourismus- und Exporteinnahmen fließen immer noch in die lokale Kaufkraft ein."
+                   },
+                   {
+                       "pair":  "Mexikanischer Peso MXN",
+                       "value":  "19.849",
+                       "note":  "Pesos pro US-Dollar. Nordamerikanische Lieferketten machen den Peso empfindlich gegenüber US-Zinsen und politischen Nachrichten."
+                   },
+                   {
+                       "pair":  "Brasilianischer echter BRL",
+                       "value":  "5.6487",
+                       "note":  "Reais pro US-Dollar. Wird oft als Maß für die Ströme in Schwellenländern angesehen."
+                   }
+               ],
+    "cbankTag":  "ANDERE ZENTRALBANKEN",
+    "cbankTitle":  "Andere Zentralbanken sind immer noch auf ihrem eigenen Weg",
+    "cbankDesc":  "Die Fed legt die US-Zinsen fest. Es setzt niemanden anders. Die Aufstellung mehrerer Zentralbanken ist eine Möglichkeit, Zinsunterschiede zu erkennen, und keine Rangfolge, wer Recht hat. Mandate, Tools und Besprechungstermine sind unterschiedlich.",
+    "cbankAltA":  "Die Themse und die Tower Bridge in London",
+    "cbankAltB":  "Eine nächtliche Straßenszene in Tokio",
+    "cbankNote":  "Die Kurse stammen von jeder Zentralbank oder ihrem autorisierten Herausgeber. Die Spanne der Fed stammt aus der Entscheidung vom 9. Dezember 2026. Die Tabelle dient dem Vergleich und stellt keine Prognose für den nächsten Schritt dar.",
+    "cbankRows":  [
+                      {
+                          "name":  "Federal Reserve · Fondsziel",
+                          "rate":  "4.00–4.25%",
+                          "note":  "Am 9. Dezember 2026 um 25 Basispunkte erhöht. Die nächste Sitzung findet vom 26. bis 27. Januar 2027 statt."
+                      },
+                      {
+                          "name":  "EZB · Zinssatz für die Einlagefazilität",
+                          "rate":  "2.75%",
+                          "note":  "Am 17. Dezember 2026 um 25 Basispunkte erhöht, wirksam ab 23. Dezember. Der Hauptrefinanzierungssatz beträgt 2,90 %."
+                      },
+                      {
+                          "name":  "Bank of Japan · Richtlinie zum Tagesgeldtarif",
+                          "rate":  "Ungefähr 1,50 %",
+                          "note":  "Angehoben am 18. Dezember 2026 mit 7 zu 2 Stimmen, gültig ab 21. Dezember. Die nächste Sitzung findet vom 21. bis 22. Januar 2027 statt."
+                      },
+                      {
+                          "name":  "Bank of England · Bankzinssatz",
+                          "rate":  "4.00%",
+                          "note":  "Am 17. Dezember 2026 mit 5 zu 4 Stimmen unverändert gelassen. Vier Mitglieder forderten 4,25 %. Die nächste Entscheidung fällt am 4. Februar 2027."
+                      },
+                      {
+                          "name":  "PBOC · 1-Jahres-LPR",
+                          "rate":  "3.00%",
+                          "note":  "Veröffentlicht am 21. Dezember 2026. Der LPR über 5 Jahre beträgt 3,50 %. Bei der LPR handelt es sich um eine Kreditpreisreferenz, nicht um dasselbe Objekt wie einen Tagesgeldsatz."
+                      },
+                      {
+                          "name":  "Bank Negara Malaysia · Tagesgeldsatz",
+                          "rate":  "2.75%",
+                          "note":  "Unverändert am 5. November 2026 belassen. Der nächste Entscheidungstermin ist der 21. Januar 2027."
+                      }
+                  ],
+    "commodTag":  "ÖL, LEBENSMITTEL, GOLD",
+    "commodTitle":  "Wie Öl, Lebensmittel und Gold eine Importrechnung umschreiben",
+    "commodDesc":  "Die meisten Rohstoffe werden in Dollar notiert. Ein Importland muss auf zwei Preise achten: den Dollarpreis der Ware und wie viele Dollar man mit der Landeswährung kaufen kann. Gold wird auch als Reserve und Zufluchtsort gehalten und bewegt sich mit den Zinssätzen und dem Dollar. Bei den nachstehenden Zahlen handelt es sich um öffentliche Statistiken und nicht um Börsenkurse.",
+    "commodAltA":  "Eine Raffinerie und ein Tanker neben einem Hafen für Energieimporte",
+    "commodAltB":  "Ein Haufen Weizenkörner für Lebensmittelpreise",
+    "commodAltC":  "Nahaufnahme von Goldbarren, für Reserven und Hafennachfrage",
+    "commodNote":  "Brent ist der Brent-Spotpreis von FRED Europe, letzte Beobachtung vom 22. Dezember 2026. Weizen ist der monatliche FRED-Globalweizenpreis für November 2026. Ein Live-Preis für Goldunzen wird weggelassen, da eine aktuelle offizielle Tagesreihe nicht verfügbar war, um direkt zitiert zu werden.",
+    "commodCards":  [
+                        {
+                            "kicker":  "Brent-Rohöl",
+                            "value":  "93,05 USD/Barrel",
+                            "note":  "FRED, 22. Dezember 2026. Energie ist immer noch der größte Posten auf den Importrechnungen vieler Länder."
+                        },
+                        {
+                            "kicker":  "Globaler Weizen",
+                            "value":  "196,35 USD / Tonne",
+                            "note":  "FRED-Monatspreis, November 2026. Ein niedrigerer Getreidepreis verringert den Lebensmittelimportdruck, aber eine schwächere Währung kann die lokalen Kosten wieder erhöhen."
+                        },
+                        {
+                            "kicker":  "Gold",
+                            "value":  "Achten Sie auf den Dollar und die Realkurse",
+                            "note":  "Gold bewegt sich oft gegensätzlich zum Dollar und den US-Realrenditen. Auch die Zentralbanken halten es, es ist jedoch nicht Teil der IWF-Währungsanteile an den Devisenreserven."
+                        }
+                    ],
+    "importCards":  [
+                        {
+                            "kicker":  "Wie die Rechnung aufgebaut ist",
+                            "title":  "Dollarpreis mal Wechselkurs",
+                            "body":  "Wenn ein Barrel immer noch 93 Dollar kostet und die lokale Währung gegenüber dem Dollar um 10 Prozent fällt, steigen die Kosten in der lokalen Währung vor Fracht und Steuern um etwa 10 Prozent. Ein stärkerer Dollar kann die Finanzen eines Importeurs schon allein schon verschärfen."
+                        },
+                        {
+                            "kicker":  "Wer spürt es zuerst?",
+                            "title":  "Energie- und Lebensmittelimporteure",
+                            "body":  "Japan, Indien, Korea und viele Schwellenländer importieren Rohöl. Die Weizenpreise fördern die Mehl-, Futtermittel- und Nahrungsmittelinflation. Exporteure verdienen möglicherweise mehr an höheren Preisen, aber eine stärkere Heimatwährung kann einen Teil davon zurückgeben."
+                        },
+                        {
+                            "kicker":  "Der Fed-Link",
+                            "title":  "Eine US-Wanderung kann das Ladenregal erreichen",
+                            "body":  "Höhere US-Zinsen gehen oft mit einem stärkeren Dollar einher. Andere Länder können mit höheren Importkosten rechnen, selbst wenn sie nicht ansteigen. Aus diesem Grund beobachten weltweite Leser sowohl die Fed als auch die Heimatwährung."
+                        }
+                    ],
+    "flowsTag":  "FLÜSSE UND RESERVEN",
+    "flowsTitle":  "Geld aus Schwellenländern und wo die offiziellen Reserven liegen",
+    "flowsDesc":  "Wenn der Dollar stärker wird, benötigen Schwellenländer mit Dollarschulden mehr Landeswährung zur Rückzahlung, und einige Anleger bringen Geld zurück in US-Vermögenswerte. Der Fed-H.10-Emerging-Market-Dollar-Index bildet den Dollar gegenüber einem Korb von Schwellenländerwährungen ab.",
+    "flowsAlt":  "Ein Containerterminal, das für den Welthandel und grenzüberschreitende Warenströme genutzt wird",
+    "flowsNote":  "Die Dollar-Indizes stammen vom Fed H.10 vom 24. Dezember 2026. Die Reserveaktien stammen aus der COFER-Veröffentlichung des IWF vom Dezember 2026 und decken das dritte Quartal 2026 ab. Die Aktienänderungen umfassen die Wechselkursbewertung und sind keine Zählung der Käufe oder Verkäufe der Zentralbank am selben Tag.",
+    "flowsCards":  [
+                       {
+                           "kicker":  "EME-Dollar-Index",
+                           "title":  "133.79",
+                           "body":  "Fed H.10, 24. Dezember 2026, Januar 2006 = 100. Ein höherer Index bedeutet, dass der Dollar gegenüber den Währungen der Schwellenländer insgesamt stärker ist."
+                       },
+                       {
+                           "kicker":  "Breiter Dollar-Index",
+                           "title":  "125.37",
+                           "body":  "Der breite Dollar-Index am selben Tag. Er deckt einen breiteren Kreis von Handelspartnern ab und ist neben dem Schwellenmarktindex nützlich."
+                       },
+                       {
+                           "kicker":  "Schuldendruck",
+                           "title":  "Die Dollarschulden werden höher",
+                           "body":  "Wenn das Einkommen in der lokalen Währung und die Schulden in Dollar vorliegen, erhöht eine schwächere Heimatwährung die Rückzahlungslast. Das unterscheidet sich von einer US-Haushaltshypothek."
+                       },
+                       {
+                           "kicker":  "Fließt",
+                           "title":  "Tarifunterschiede ziehen Einsparungen an",
+                           "body":  "Wenn die US-Kurzzinsen höher sind, verbleiben einige Ersparnisse in Dollaranlagen. Schwellenländer, die eine stabilere Währung wünschen, stehen oft vor der schwierigeren Wahl zwischen Wachstum und Zinssätzen."
+                       }
+                   ],
+    "reserveTag":  "RESERVAKTIEN",
+    "reserveTitle":  "Währungsanteile der zugewiesenen Reserven, drittes Quartal 2026",
+    "reserveDesc":  "Der IWF verfolgt, welche Währungen die Zentralbanken in Devisenreserven halten. Der Dollar ist immer noch der größte Anteil, aber er ist niedriger als vor einem Jahrzehnt. Ein niedrigerer Anteil kann auf eine Bewertung oder eine Änderung im Reservenmix zurückzuführen sein, und diese beiden Geschichten sollten getrennt gelesen werden.",
+    "reserveRows":  [
+                        {
+                            "label":  "US-Dollar",
+                            "value":  "56.33%",
+                            "share":  56.33
+                        },
+                        {
+                            "label":  "Euro",
+                            "value":  "20.60%",
+                            "share":  20.60
+                        },
+                        {
+                            "label":  "Japanischer Yen",
+                            "value":  "5.50%",
+                            "share":  5.50
+                        },
+                        {
+                            "label":  "Pfund Sterling",
+                            "value":  "4.67%",
+                            "share":  4.67
+                        },
+                        {
+                            "label":  "Renminbi",
+                            "value":  "2.06%",
+                            "share":  2.06
+                        }
+                    ],
+    "datesTag":  "JANUAR 2027",
+    "datesTitle":  "Die Termine sollten Sie einhalten, da das Jahr 2027 beginnt",
+    "datesDesc":  "Die Weltmärkte warten nicht nur auf die Fed. Der Januar bringt eine Festlegung der Kreditzinsen, Beschlüsse der asiatischen Zentralbanken und das US-Politiktreffen mit sich. Die Termine richten sich nach dem veröffentlichten Kalender der jeweiligen Institution und können sich noch verschieben.",
+    "datesRows":  [
+                      [
+                          "Ungefähr 20. Januar 2027",
+                          "China veröffentlicht die LPR dieses Monats. Bei einer Anpassung der üblichen 20-Tage-Freigabe gilt die offizielle Bekanntmachung."
+                      ],
+                      [
+                          "21. Januar 2027",
+                          "Die Bank Negara Malaysia gibt ihre Entscheidung über den Tagesgeldsatz bekannt."
+                      ],
+                      [
+                          "21.–22. Januar 2027",
+                          "Geldpolitische Sitzung der Bank of Japan."
+                      ],
+                      [
+                          "26.–27. Januar 2027",
+                          "FOMC-Sitzung mit Pressekonferenz."
+                      ],
+                      [
+                          "4. Februar 2027",
+                          "Entscheidung der Bank of England zum Leitzins."
+                      ],
+                      [
+                          "Der offizielle Text steht noch aus",
+                          "Das Protokoll der Sitzung vom 8. bis 9. Dezember 2026 war für 14:00 Uhr angesetzt. Eastern Time am 30. Dezember. Bis Federalreserve.gov den Text veröffentlicht, ist eine Paraphrase kein Ersatz für das Protokoll."
+                      ]
+                  ],
+    "sources":  "Die Dashboard-Zahlen werden täglich aktualisiert und stammen von der New York Fed, FRED, BEA, BLS, dem Fed H.4.1, der Renditekurve des US-Finanzministeriums und einem öffentlichen Dollar-Index-Kurs. Die World-Watch-Abschnitte nutzen außerdem die H.10-Wechselkurse der US-Notenbank Fed, die FRED-Rohstoffpreise, veröffentlichte Entscheidungen der Zentralbanken und die COFER-Reserveaktien des IWF. Tiefe Lektüre bewahrt den Hintergrund des Tages, an dem sie geschrieben wurden."
 };

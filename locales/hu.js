@@ -48,48 +48,6 @@ window.FED_LOCALES["hu"] = {
                        "tone":  "muted"
                    }
                ],
-    "pills":  [
-                  {
-                      "id":  "overview",
-                      "label":  "Áttekintés"
-                  },
-                  {
-                      "id":  "mandate",
-                      "label":  "Megbízás"
-                  },
-                  {
-                      "id":  "simulator",
-                      "label":  "Labor"
-                  },
-                  {
-                      "id":  "tools",
-                      "label":  "Eszközök"
-                  },
-                  {
-                      "id":  "path",
-                      "label":  "Útvonal"
-                  },
-                  {
-                      "id":  "timeline",
-                      "label":  "IDŐVONAL"
-                  },
-                  {
-                      "id":  "articles",
-                      "label":  "Olvas"
-                  },
-                  {
-                      "id":  "quiz",
-                      "label":  "Kvíz"
-                  },
-                  {
-                      "id":  "chairs",
-                      "label":  "SZÉKEK"
-                  },
-                  {
-                      "id":  "glossary",
-                      "label":  "Feltételek"
-                  }
-              ],
     "ticker":  [
                    "Fed alapok 4,00–4,25%",
                    "IORB 4,15%",
@@ -342,24 +300,6 @@ window.FED_LOCALES["hu"] = {
                               "explain":  "Mindhárom erő képes felemelni a dollárt. A politika jelentése eltérő: az Egyesült Államok kamatai, menedékáramok vagy más gazdaság saját problémája."
                           }
                       ],
-    "dock":  [
-                 {
-                     "id":  "overview",
-                     "label":  "Otthon"
-                 },
-                 {
-                     "id":  "simulator",
-                     "label":  "Labor"
-                 },
-                 {
-                     "id":  "articles",
-                     "label":  "Olvas"
-                 },
-                 {
-                     "id":  "quiz",
-                     "label":  "Kvíz"
-                 }
-             ],
     "chairTap":  "Koppintson egy kártyára, hogy megtudja, mit hagyott hátra",
     "chairsTapHint":  "Nyisson meg egy kártyát, hogy megtekinthesse az adott futamidő legfontosabb választási lehetőségeit.",
     "simTag":  "POLITIKAI LABOR",
@@ -508,7 +448,6 @@ window.FED_LOCALES["hu"] = {
     "sheetClose":  "Közeli",
     "footer":  "Ez az oldal nyilvános forrásokat gyűjt össze, hogy elmagyarázza a Fed megbízatását, kamatozási eszközeit és a dollár szerepét. A hivatalos kiadások frissítésekor az adatok változnak. Itt semmi sem befektetés, kereskedés vagy jogi tanácsadás.",
     "sourcesLabel":  "Fő források",
-    "sources":  "Az irányítópult adatai naponta frissülnek a New York-i Fed, a FRED, a BEA, a BLS, a Fed H.4.1, az amerikai kincstári hozamgörbe és egy nyilvános dollár-index alapján.",
     "articles":  [
                      {
                          "id":  "ch-fed",
@@ -890,5 +829,365 @@ window.FED_LOCALES["hu"] = {
                  "toolsBalLabel":  "Mérleg ({date})",
                  "toolsBalValue":  "{value} billió dollár",
                  "sources":  "Az irányítópult adatai naponta frissülnek a New York-i Fed, a FRED, a BEA, a BLS, a Fed H.4.1, az amerikai kincstári hozamgörbe és egy nyilvános dollár-index alapján. A mély olvasmányok a megírásuk napjának hátterét képezik."
-             }
+             },
+    "pills":  [
+                  {
+                      "id":  "overview",
+                      "label":  "Áttekintés"
+                  },
+                  {
+                      "id":  "catalog",
+                      "label":  "Tartalom"
+                  },
+                  {
+                      "id":  "mandate",
+                      "label":  "USA-politika"
+                  },
+                  {
+                      "id":  "fx",
+                      "label":  "Devizák"
+                  },
+                  {
+                      "id":  "cbanks",
+                      "label":  "Központi bankok"
+                  },
+                  {
+                      "id":  "commod",
+                      "label":  "Nyersanyagok"
+                  },
+                  {
+                      "id":  "flows",
+                      "label":  "Tartalékok"
+                  },
+                  {
+                      "id":  "articles",
+                      "label":  "Olvasás"
+                  },
+                  {
+                      "id":  "quiz",
+                      "label":  "Kvíz"
+                  }
+              ],
+    "dock":  [
+                 {
+                     "id":  "overview",
+                     "label":  "Kezdőlap"
+                 },
+                 {
+                     "id":  "catalog",
+                     "label":  "Tartalom"
+                 },
+                 {
+                     "id":  "flows",
+                     "label":  "Világ"
+                 },
+                 {
+                     "id":  "articles",
+                     "label":  "Olvasás"
+                 }
+             ],
+    "catalogTag":  "KATALÓGUS",
+    "catalogTitle":  "Először olvassa el katalógusonként, majd nyissa meg a részleteket",
+    "catalogDesc":  "Az oldal öt csoportra oszlik. Az első az, hogy a Fed hogyan dönt. A második az, hogy a dollár hogyan mozog. A harmadik más valutákat, központi bankokat és nyersanyagokat foglal magában. A negyedik hosszú olvasmányokat és székportrékat tárol. Az ötödik a tanultak ellenőrzésére szolgál. Koppintson egy kártyára, hogy odaugorjon.",
+    "catalogCards":  [
+                         {
+                             "id":  "mandate",
+                             "img":  "images/boardroom.jpg",
+                             "alt":  "A Federal Reserve Board ülésterme",
+                             "kicker":  "1. csoport · Egyesült Államok politikája",
+                             "title":  "Mandátum, eszközök, naptár és a pontok",
+                             "body":  "Ez a csoport az Egyesült Államok politikáján belül marad: az inflációs és foglalkoztatási célok, a kamatfolyosó, a mérleg, az ülésnaptár és a tisztviselők 2027-es kamatprognózisa."
+                         },
+                         {
+                             "id":  "path",
+                             "img":  "images/hero-eccles.jpg",
+                             "alt":  "Az Eccles épület Washingtonban",
+                             "kicker":  "2. csoport · Dollár út",
+                             "title":  "Hogyan éri el az árfolyamváltozás a valutákat és a számlákat",
+                             "body":  "Kezdje a szövetségi alap kamatlábából, és kövesse a finanszírozási költségeket, a dollárt, az importárakat és a háztartási pénzáramlást. Az idővonal rendbe teszi ezeket a lépéseket."
+                         },
+                         {
+                             "id":  "world",
+                             "img":  "images/world-map.jpg",
+                             "alt":  "Világtérkép fa deszkán",
+                             "kicker":  "3. csoport · Világáttekintés",
+                             "title":  "Árfolyamok, egyéb központi bankok, olaj, élelmiszer és tartalékok",
+                             "body":  "Az Egyesült Államokon kívüli olvasók általában figyelik saját pénznemüket, importszámlájukat és finanszírozási feltételeit. Ez a csoport elkülöníti a devizát, az irányadó kamatokat, a nyersanyagárakat és a tartalék részvényeket."
+                         },
+                         {
+                             "id":  "articles",
+                             "img":  "images/fomc-2026.jpg",
+                             "alt":  "A Szövetségi Nyíltpiaci Bizottság ülése",
+                             "kicker":  "4. csoport · Olvasás és archiválás",
+                             "title":  "Hosszú hírek olvassák és egykori székek",
+                             "body":  "A hosszú olvasmányok kibontják a heti politika híreit. A székkártyák összehasonlítják, hogy a különböző kifejezések hogyan kommunikáltak és hogyan kezelték a válságokat."
+                         },
+                         {
+                             "id":  "quiz",
+                             "img":  "images/eccles-eagle.jpg",
+                             "alt":  "Sas dombormű az Eccles épületen",
+                             "kicker":  "5. csoport · Ellenőrizze magát",
+                             "title":  "Ellenőrzőlista, kvíz és szószedet",
+                             "body":  "Elolvasás után használja az ellenőrző listát, majd a kvízt. Az arany szószedet kifejezések egyszerű nyelvű jegyzetet nyitnak."
+                         }
+                     ],
+    "worldTag":  "VILÁGÁTTEKINTÉS",
+    "worldTitle":  "Amikor a Fed megmozdul, a főkönyvek is változnak világszerte",
+    "worldDesc":  "A dollár sok országban az import, a hitelfelvétel és a tartalékok közös pénzneme. Az amerikai árfolyamok változása megváltoztathatja az árfolyamokat, más központi bankok döntéseit, valamint az olaj, az élelmiszerek és az arany dollárárát. Az alábbi szakaszok elkülönítik ezeket a témákat. Az ábrák dátummal vannak ellátva, és tanulásra készültek.",
+    "worldAlt":  "Világtérkép fa deszkán, a világórakatalógushoz használt",
+    "worldCards":  [
+                       {
+                           "kicker":  "FX",
+                           "title":  "Hány dollárt vásárol egy egység helyi valutából",
+                           "body":  "Sok energia- és élelmiszerszerződés ára dollárban történik. Ha a helyi valuta gyengül, ugyanaz a rakomány többe kerül itthon."
+                       },
+                       {
+                           "kicker":  "Központi bankok",
+                           "title":  "Más kamatoknak nem kell követniük a Fed-et",
+                           "body":  "Európa, Japán, Nagy-Britannia, Kína és Malajzia egyaránt szembesül a saját inflációjával és növekedésével. A kamatrés változásai hatással vannak arra, hogy hol marad a pénz."
+                       },
+                       {
+                           "kicker":  "Áruk",
+                           "title":  "Olaj és élelmiszer először írja át az importszámlát",
+                           "body":  "A kőolajat, a búzát és az aranyat dollárban jegyzik. Amikor a dollár emelkedik, az importáló ország akkor is érezheti a nyomást, ha maga a nyersanyag ára nem változik."
+                       },
+                       {
+                           "kicker":  "Flows",
+                           "title":  "A feltörekvő piacok élesebben érzik a dollárt",
+                           "body":  "Ha az adósság dollárban van, az erősebb dollár növeli a helyi törlesztési költséget. A tartalékrészvények azt mutatják, hogy mennyi a hivatalos megtakarítás még mindig dollárban."
+                       }
+                   ],
+    "fxTag":  "PEVIZÁK",
+    "fxTitle":  "Főbb valuták a dollárral szemben, hivatalos referencia-kamatlábak alkalmazásával",
+    "fxDesc":  "A táblázat a Fed H.10 2026. december 28-i kiadását használja. A legutóbbi jegyzett kereskedési nap december 24. Az euró, a font és az ausztrál dollár amerikai dollárként jelenik meg külföldi egységenként. A többi deviza egy amerikai dollár. Ezek New York-i déli vételi árak, nem pedig élő kereskedelmi árak.",
+    "fxAlt":  "Egy halom bankjegy több országból",
+    "fxNote":  "Forrás: Federal Reserve H.10, 2026. december 28-án, 2026. december 24-i jegyzések. Az ünnepi likviditás csekély, ezért a szintek csak tanulmányozásra szolgálnak.",
+    "fxRows":  [
+                   {
+                       "pair":  "Euro EUR",
+                       "value":  "1,0711 USD",
+                       "note":  "amerikai dollár eurónként. Amikor a dollárindex emelkedik, általában az euró az első kereszt."
+                   },
+                   {
+                       "pair":  "font GBP",
+                       "value":  "1,2801 USD",
+                       "note":  "USA dollár fontonként. Még ha a Bank of England tart is, a font továbbra is a globális dollárral együtt mozog."
+                   },
+                   {
+                       "pair":  "ausztrál dollár AUD",
+                       "value":  "0,6525 USD",
+                       "note":  "USA dollár egy ausztrál dollár. Áruexportőr pénzneme, amelyet gyakran kockázatmérőként használnak."
+                   },
+                   {
+                       "pair":  "Yen JPY",
+                       "value":  "161.83",
+                       "note":  "Jen per amerikai dollár. A japán árfolyamok továbbra is az amerikai árfolyamok alatt vannak, így a különbség a jen hátterének része."
+                   },
+                   {
+                       "pair":  "Renminbi CNY",
+                       "value":  "6.6785",
+                       "note":  "Jüan egy amerikai dollár. A kínai kereskedelem és az ázsiai ellátási láncok közös keresztje."
+                   },
+                   {
+                       "pair":  "Ringgit MYR",
+                       "value":  "4.1563",
+                       "note":  "Ringgit per amerikai dollár. Ez az ár fedezi a helyi költségeket, amikor Malajzia energiát és elektronikát importál."
+                   },
+                   {
+                       "pair":  "indiai rúpia INR",
+                       "value":  "92.84",
+                       "note":  "Rúpia egy amerikai dollár. India nyersolajának nagy részét importálja, így a dollár és az olaj együtt érkezik."
+                   },
+                   {
+                       "pair":  "Koreai won KRW",
+                       "value":  "1,333.06",
+                       "note":  "Nyert egy amerikai dollár. A dollárfinanszírozásra és a világkeresletre érzékeny exportgazdaság."
+                   },
+                   {
+                       "pair":  "szingapúri dollár SGD",
+                       "value":  "1.2983",
+                       "note":  "szingapúri dollár egy amerikai dollár. Regionális kereskedelmi és finanszírozási kereszt."
+                   },
+                   {
+                       "pair":  "Thai baht THB",
+                       "value":  "33.91",
+                       "note":  "Baht egy amerikai dollárért. Az idegenforgalom és az exportbevételek továbbra is visszatérnek a helyi vásárlóerőhöz."
+                   },
+                   {
+                       "pair":  "mexikói peso MXN",
+                       "value":  "19.849",
+                       "note":  "Peso per amerikai dollár. Az észak-amerikai ellátási láncok érzékennyé teszik a pesót az amerikai árfolyamokra és politikai hírekre."
+                   },
+                   {
+                       "pair":  "Brazil real BRL",
+                       "value":  "5.6487",
+                       "note":  "Reál per amerikai dollár. Gyakran a feltörekvő piacok áramlásának mérőeszközeként nézik."
+                   }
+               ],
+    "cbankTag":  "EGYÉB KÖZPONTI BANKOK",
+    "cbankTitle":  "A többi központi bank továbbra is a saját utakon jár",
+    "cbankDesc":  "A Fed határozza meg az amerikai kamatokat. Nem határozza meg senki másét. Több jegybank sorba állítása egy módja annak, hogy meglássák a kamatkülönbségeket, nem pedig annak rangsorolása, hogy kinek van igaza. A megbízások, az eszközök és a találkozó dátumai eltérőek.",
+    "cbankAltA":  "A Temze és a Tower Bridge Londonban",
+    "cbankAltB":  "Éjszakai utcakép Tokióban",
+    "cbankNote":  "Az árfolyamok az egyes központi bankoktól vagy azok felhatalmazott kiadójától származnak. A Fed tartománya a 2026. december 9-i határozatból származik. A táblázat az összehasonlítást szolgálja, nem a következő lépés előrejelzése.",
+    "cbankRows":  [
+                      {
+                          "name":  "Federal Reserve · alapcél",
+                          "rate":  "4.00–4.25%",
+                          "note":  "25 bázisponttal 2026. december 9-én emelkedett. A következő ülés 2027. január 26–27."
+                      },
+                      {
+                          "name":  "EKB · betéti rendelkezésre állás kamata",
+                          "rate":  "2.75%",
+                          "note":  "2026. december 17-én 25 bázisponttal emelt, hatályos december 23-án. Az irányadó refinanszírozási kamatláb 2,90%."
+                      },
+                      {
+                          "name":  "Bank of Japan · egynapos hívási díjszabás",
+                          "rate":  "kb 1,50%",
+                          "note":  "2026. december 18-án, 7–2 szavazattal, hatályos december 21-én. A következő ülés 2027. január 21–22."
+                      },
+                      {
+                          "name":  "Bank of England · Banki kamatláb",
+                          "rate":  "4.00%",
+                          "note":  "2026. december 17-én 5-4 szavazattal változatlanul hagyták. Négy tag 4,25%-ot akart. A következő döntés 2027. február 4."
+                      },
+                      {
+                          "name":  "PBOC · 1 éves LPR",
+                          "rate":  "3.00%",
+                          "note":  "Közzétéve: 2026. december 21. Az 5 éven túli LPR 3,50%. Az LPR egy hitelárazási referencia, nem ugyanaz, mint az egynapos irányadó kamat."
+                      },
+                      {
+                          "name":  "Bank Negara Malaysia · egynapos irányadó kamat",
+                          "rate":  "2.75%",
+                          "note":  "2026. november 5-én változatlanul hagyták. A következő döntés időpontja 2027. január 21."
+                      }
+                  ],
+    "commodTag":  "OLAJ, ÉLELMISZER, ARANY",
+    "commodTitle":  "Hogyan írja át az olaj, az élelmiszer és az arany az importszámlát",
+    "commodDesc":  "A legtöbb árut dollárban jegyzik. Egy importáló országnak két árat kell figyelnie: az áru dollárárát és azt, hogy a helyi pénznem hány dollárt vásárolhat. Az aranyat tartalékként és menedékként is tartják, és az árfolyammal és a dollárral együtt mozog. Az alábbi számok nyilvános statisztikák, nem idézetek.",
+    "commodAltA":  "Finomító és tartályhajó a kikötő mellett, energia importra",
+    "commodAltB":  "Egy halom búzaszem, élelmiszerárakért",
+    "commodAltC":  "Közeli kép az aranyrudakról, a tartalékok és a kereslet számára",
+    "commodNote":  "A Brent a FRED Europe Brent azonnali ára, legutóbbi megfigyelés 2026. december 22. A búza a FRED globális búza havi ára 2026 novemberében. Az élő aranyuncia árat kihagytuk, mert az aktuális hivatalos napi sorozat nem volt elérhető közvetlenül idézésre.",
+    "commodCards":  [
+                        {
+                            "kicker":  "Brent nyersolaj",
+                            "value":  "93,05 USD / hordó",
+                            "note":  "FRED, 2026. december 22. Sok ország importszámláján még mindig az energia jelenti a legnagyobb sort."
+                        },
+                        {
+                            "kicker":  "Globális búza",
+                            "value":  "196,35 USD/tonna",
+                            "note":  "FRED havi ár, 2026. november. Az alacsonyabb gabonaár enyhíti az élelmiszerimportra nehezedő nyomást, de a gyengébb deviza ismét megemelheti a helyi költségeket."
+                        },
+                        {
+                            "kicker":  "Arany",
+                            "value":  "Figyelje a dollárt és a reálárfolyamokat",
+                            "note":  "Az arany gyakran a dollárral és az Egyesült Államok reálhozamával szemben mozog. A jegybankok is birtokolják, de ez nem része az IMF devizatartalékainak devizarészesedésének."
+                        }
+                    ],
+    "importCards":  [
+                        {
+                            "kicker":  "Hogyan épül fel a számla",
+                            "title":  "A dollár árfolyama az árfolyam szorzata",
+                            "body":  "Ha egy hordó továbbra is 93 dollárba kerül, és a helyi valuta 10 százalékot esik a dollárral szemben, a helyi pénznemben számított költség körülbelül 10 százalékkal emelkedik a fuvar és az adók előtt. Egy erősebb dollár önmagában is megszoríthatja az importőr pénzügyeit."
+                        },
+                        {
+                            "kicker":  "Aki először érzi",
+                            "title":  "Energia- és élelmiszerimportőrök",
+                            "body":  "Japán, India, Korea és számos feltörekvő piac nyersolajat importál. A búzaárak a takarmánylisztet, a takarmányt és az élelmiszer-inflációt befolyásolják. Az exportőrök többet kereshetnek a magasabb árakból, de egy erősebb hazai valuta visszaadhatja ebből valamennyit."
+                        },
+                        {
+                            "kicker":  "A Fed linkje",
+                            "title":  "Egy amerikai túra elérheti a bolt polcát",
+                            "body":  "A magasabb amerikai kamatlábak gyakran erősebb dollárral járnak. Más országok magasabb importköltségekkel szembesülhetnek, még akkor is, ha nem emelnek emelést. Ezért figyelik a globális olvasók a Fed-et és a hazai valutát is."
+                        }
+                    ],
+    "flowsTag":  "ÁRAMLÁSOK ÉS TARTALÉKOK",
+    "flowsTitle":  "Feltörekvő piaci pénz, és ahol a hivatalos tartalékok vannak",
+    "flowsDesc":  "Amikor a dollár erősödik, a dolláradóssággal rendelkező feltörekvő piacoknak több helyi valutára van szükségük a törlesztéshez, és egyes befektetők pénzt visznek vissza az Egyesült Államok eszközeibe. A Fed H.10 feltörekvő piaci dollárindexe a dollárt a feltörekvő piaci devizák kosarával szemben követi.",
+    "flowsAlt":  "Egy konténerterminál, amelyet világkereskedelemre és határon átnyúló forgalomra használnak",
+    "flowsNote":  "A dollárindexek a Fed H.10-től származnak, 2026. december 24-én. A tartalékrészvények az IMF COFER 2026. decemberi kiadásából származnak, amely 2026 harmadik negyedévét fedi le. A részvényváltozások az árfolyam-értékelést is magukban foglalják, és nem jelentik a központi bank általi vételek vagy eladások egynapos számát.",
+    "flowsCards":  [
+                       {
+                           "kicker":  "EME dollár index",
+                           "title":  "133.79",
+                           "body":  "Fed H.10, 2026. december 24., 2006. január = 100. A magasabb index azt jelenti, hogy a dollár erősebb a feltörekvő piaci devizákhoz képest."
+                       },
+                       {
+                           "kicker":  "Széles dollár index",
+                           "title":  "125.37",
+                           "body":  "A széles dollár index ugyanazon a napon. A kereskedelmi partnerek szélesebb körét fedi le, és a feltörekvő piacok indexe mellett hasznos."
+                       },
+                       {
+                           "kicker":  "Adósságnyomás",
+                           "title":  "A dolláradósság egyre súlyosabb",
+                           "body":  "Ha a bevétel helyi pénznemben, az adósság pedig dollárban van, a gyengébb hazai valuta megnöveli a törlesztési terheket. Ez különbözik az amerikai háztartási jelzáloghiteltől."
+                       },
+                       {
+                           "kicker":  "Flows",
+                           "title":  "A kamatlábak megtakarításokat vonzanak",
+                           "body":  "Amikor az Egyesült Államokban magasabb kamatlábak vannak, a megtakarítások egy része dolláreszközökben marad. Azok a feltörekvő piacok, amelyek stabilabb valutát szeretnének, gyakran nehezebben választanak a növekedés és a kamatlábak között."
+                       }
+                   ],
+    "reserveTag":  "TARTALÉKRÉSZVÉNYEK",
+    "reserveTitle":  "A lekötött tartalék devizarészesedése, 2026 harmadik negyedéve",
+    "reserveDesc":  "Az IMF nyomon követi, hogy a központi bankok milyen valutákat tartanak devizatartalékban. Még mindig a dollár a legnagyobb részesedés, de alacsonyabb, mint egy évtizeddel ezelőtt. Az alacsonyabb részesedés származhat értékelésből vagy a tartalékösszetétel változásából, és ezt a két történetet külön kell olvasni.",
+    "reserveRows":  [
+                        {
+                            "label":  "amerikai dollár",
+                            "value":  "56.33%",
+                            "share":  56.33
+                        },
+                        {
+                            "label":  "Euro",
+                            "value":  "20.60%",
+                            "share":  20.60
+                        },
+                        {
+                            "label":  "japán jen",
+                            "value":  "5.50%",
+                            "share":  5.50
+                        },
+                        {
+                            "label":  "font sterling",
+                            "value":  "4.67%",
+                            "share":  4.67
+                        },
+                        {
+                            "label":  "Renminbi",
+                            "value":  "2.06%",
+                            "share":  2.06
+                        }
+                    ],
+    "datesTag":  "2027. JANUÁR",
+    "datesTitle":  "Megtartandó dátumok: 2027 nyitás",
+    "datesDesc":  "A világpiacok nem csak a Fed-re várnak. Januárban jön a hitel-prime fixing, az ázsiai központi banki döntések és az Egyesült Államok politikai ülése. A dátumok az egyes intézmények közzétett naptárát követik, és továbbra is változhatnak.",
+    "datesRows":  [
+                      [
+                          "2027. január 20. körül",
+                          "Kína közzéteszi az adott havi LPR-t. Ha a szokásos 20. napos kiadást módosítják, a hivatalos értesítés az irányadó."
+                      ],
+                      [
+                          "2027. január 21",
+                          "A Bank Negara Malaysia bejelentette egynapos irányadó kamatdöntését."
+                      ],
+                      [
+                          "2027. január 21–22",
+                          "A Bank of Japan monetáris politikai ülése."
+                      ],
+                      [
+                          "2027. január 26–27",
+                          "FOMC ülés, sajtótájékoztatóval."
+                      ],
+                      [
+                          "2027. február 4",
+                          "Bank of England Bank Kamatláb döntés."
+                      ],
+                      [
+                          "A hivatalos szöveg még függőben van",
+                          "A 2026. december 8–9-i ülés jegyzőkönyvét 14:00 órára tűzték ki. Keleti idő szerint december 30-án Amíg a federalreserve.gov fel nem küldi a szöveget, a parafrázis nem helyettesíti a jegyzőkönyvet."
+                      ]
+                  ],
+    "sources":  "Az irányítópult adatai naponta frissülnek a New York-i Fed, a FRED, a BEA, a BLS, a Fed H.4.1, az amerikai kincstári hozamgörbe és egy nyilvános dollár-index alapján. A világfigyelő szekciók a Fed H.10 árfolyamait, a FRED nyersanyagárakat, a közzétett központi banki döntéseket és az IMF COFER tartalékrészvényeit is használják. A mély olvasmányok a megírásuk napjának hátterét képezik."
 };

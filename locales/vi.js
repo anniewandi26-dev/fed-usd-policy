@@ -48,48 +48,6 @@ window.FED_LOCALES["vi"] = {
                        "tone":  "muted"
                    }
                ],
-    "pills":  [
-                  {
-                      "id":  "overview",
-                      "label":  "Tổng quan"
-                  },
-                  {
-                      "id":  "mandate",
-                      "label":  "Nhiệm vụ"
-                  },
-                  {
-                      "id":  "simulator",
-                      "label":  "phòng thí nghiệm"
-                  },
-                  {
-                      "id":  "tools",
-                      "label":  "Công cụ"
-                  },
-                  {
-                      "id":  "path",
-                      "label":  "Con đường"
-                  },
-                  {
-                      "id":  "timeline",
-                      "label":  "DÒNG THỜI GIAN"
-                  },
-                  {
-                      "id":  "articles",
-                      "label":  "Đọc"
-                  },
-                  {
-                      "id":  "quiz",
-                      "label":  "Câu đố"
-                  },
-                  {
-                      "id":  "chairs",
-                      "label":  "GHẾ"
-                  },
-                  {
-                      "id":  "glossary",
-                      "label":  "Điều khoản"
-                  }
-              ],
     "ticker":  [
                    "Quỹ Fed 4,00–4,25%",
                    "IORB 4,15%",
@@ -342,24 +300,6 @@ window.FED_LOCALES["vi"] = {
                               "explain":  "Cả ba lực lượng đều có thể nâng đồng đô la lên. Ý nghĩa chính sách khác nhau: lãi suất của Mỹ, dòng tiền trú ẩn an toàn hoặc vấn đề của chính nền kinh tế khác."
                           }
                       ],
-    "dock":  [
-                 {
-                     "id":  "overview",
-                     "label":  "Trang chủ"
-                 },
-                 {
-                     "id":  "simulator",
-                     "label":  "phòng thí nghiệm"
-                 },
-                 {
-                     "id":  "articles",
-                     "label":  "Đọc"
-                 },
-                 {
-                     "id":  "quiz",
-                     "label":  "Câu đố"
-                 }
-             ],
     "chairTap":  "Nhấn vào thẻ cho những gì nhiệm kỳ đó để lại",
     "chairsTapHint":  "Mở một lá bài để xem những lựa chọn quan trọng của nhiệm kỳ đó.",
     "simTag":  "PHÒNG THÍ NGHIỆM CHÍNH SÁCH",
@@ -508,7 +448,6 @@ window.FED_LOCALES["vi"] = {
     "sheetClose":  "Đóng",
     "footer":  "Trang này tổng hợp các nguồn công khai để giải thích nhiệm vụ, công cụ tỷ giá của Fed và vai trò của đồng đô la. Số liệu thay đổi khi cập nhật bản phát hành chính thức. Không có gì ở đây là đầu tư, giao dịch hoặc tư vấn pháp lý.",
     "sourcesLabel":  "Nguồn chính",
-    "sources":  "Số liệu trên trang tổng quan được làm mới hàng ngày từ Fed New York, FRED, BEA, BLS, Fed H.4.1, đường cong lãi suất Kho bạc Hoa Kỳ và báo giá chỉ số đô la công khai.",
     "articles":  [
                      {
                          "id":  "ch-fed",
@@ -890,5 +829,365 @@ window.FED_LOCALES["vi"] = {
                  "toolsBalLabel":  "Bảng cân đối kế toán ({date})",
                  "toolsBalValue":  "${value} nghìn tỷ đô la",
                  "sources":  "Số liệu trên trang tổng quan được làm mới hàng ngày từ Fed New York, FRED, BEA, BLS, Fed H.4.1, đường cong lãi suất Kho bạc Hoa Kỳ và báo giá chỉ số đô la công khai. Những lần đọc sâu giữ lại phông nền của ngày chúng được viết."
-             }
+             },
+    "pills":  [
+                  {
+                      "id":  "overview",
+                      "label":  "Tổng quan"
+                  },
+                  {
+                      "id":  "catalog",
+                      "label":  "Mục lục"
+                  },
+                  {
+                      "id":  "mandate",
+                      "label":  "Chính sách Mỹ"
+                  },
+                  {
+                      "id":  "fx",
+                      "label":  "Tiền tệ"
+                  },
+                  {
+                      "id":  "cbanks",
+                      "label":  "Ngân hàng trung ương"
+                  },
+                  {
+                      "id":  "commod",
+                      "label":  "Hàng hóa"
+                  },
+                  {
+                      "id":  "flows",
+                      "label":  "Dự trữ"
+                  },
+                  {
+                      "id":  "articles",
+                      "label":  "Đọc"
+                  },
+                  {
+                      "id":  "quiz",
+                      "label":  "Câu đố"
+                  }
+              ],
+    "dock":  [
+                 {
+                     "id":  "overview",
+                     "label":  "Tổng quan"
+                 },
+                 {
+                     "id":  "catalog",
+                     "label":  "Mục lục"
+                 },
+                 {
+                     "id":  "flows",
+                     "label":  "Thế giới"
+                 },
+                 {
+                     "id":  "articles",
+                     "label":  "Đọc"
+                 }
+             ],
+    "catalogTag":  "DANH MỤC",
+    "catalogTitle":  "Đọc theo danh mục trước, sau đó mở chi tiết",
+    "catalogDesc":  "Trang này được chia thành năm nhóm. Đầu tiên là cách Fed quyết định. Thứ hai là cách đồng đô la di chuyển. Thứ ba bao gồm các loại tiền tệ, ngân hàng trung ương và hàng hóa khác. Cái thứ tư chứa những bài đọc dài và những bức chân dung về chiếc ghế. Thứ năm là để kiểm tra những gì bạn đã học. Nhấn vào một thẻ để nhảy đến đó.",
+    "catalogCards":  [
+                         {
+                             "id":  "mandate",
+                             "img":  "images/boardroom.jpg",
+                             "alt":  "Phòng họp của Ủy ban Dự trữ Liên bang",
+                             "kicker":  "Nhóm 1 · Chính sách của Hoa Kỳ",
+                             "title":  "Nhiệm vụ, công cụ, lịch và dấu chấm",
+                             "body":  "Nhóm này nằm trong chính sách của Hoa Kỳ: mục tiêu lạm phát và việc làm, hành lang lãi suất, bảng cân đối kế toán, lịch họp và dự báo tỷ lệ năm 2027 của các quan chức."
+                         },
+                         {
+                             "id":  "path",
+                             "img":  "images/hero-eccles.jpg",
+                             "alt":  "Tòa nhà Eccles ở Washington",
+                             "kicker":  "Nhóm 2 · Con đường đô la",
+                             "title":  "Cách thức thay đổi tỷ giá ảnh hưởng đến tiền tệ và hóa đơn",
+                             "body":  "Bắt đầu từ tỷ lệ quỹ liên bang và theo dõi chi phí tài trợ, đồng đô la, giá nhập khẩu và dòng tiền hộ gia đình. Dòng thời gian sắp xếp các bước đó theo thứ tự."
+                         },
+                         {
+                             "id":  "world",
+                             "img":  "images/world-map.jpg",
+                             "alt":  "Bản đồ thế giới trên bảng gỗ",
+                             "kicker":  "Nhóm 3 · Tổng quan thế giới",
+                             "title":  "Tỷ giá hối đoái, các ngân hàng trung ương khác, dầu mỏ, lương thực và dự trữ",
+                             "body":  "Độc giả bên ngoài Hoa Kỳ thường xem loại tiền tệ, hóa đơn nhập khẩu và điều kiện tài trợ của chính họ. Nhóm này tách biệt ngoại hối, lãi suất chính sách, giá hàng hóa và cổ phiếu dự trữ."
+                         },
+                         {
+                             "id":  "articles",
+                             "img":  "images/fomc-2026.jpg",
+                             "alt":  "Cuộc họp của Ủy ban Thị trường mở Liên bang",
+                             "kicker":  "Nhóm 4 · Đọc và lưu trữ",
+                             "title":  "Đọc tin tức dài và ghế cũ",
+                             "body":  "Bài đọc dài giải thích tin tức chính sách trong tuần. Các thẻ chủ tọa so sánh các thuật ngữ khác nhau được truyền đạt và xử lý khủng hoảng như thế nào."
+                         },
+                         {
+                             "id":  "quiz",
+                             "img":  "images/eccles-eagle.jpg",
+                             "alt":  "Phù điêu đại bàng trên Tòa nhà Eccles",
+                             "kicker":  "Nhóm 5 · Tự kiểm tra",
+                             "title":  "Danh sách kiểm tra, bài kiểm tra và bảng thuật ngữ",
+                             "body":  "Sau khi đọc, hãy sử dụng danh sách kiểm tra, sau đó là bài kiểm tra. Thuật ngữ thuật ngữ vàng mở ra một ghi chú bằng ngôn ngữ đơn giản."
+                         }
+                     ],
+    "worldTag":  "TỔNG QUAN THẾ GIỚI",
+    "worldTitle":  "Khi Fed hành động, sổ cái trên toàn thế giới cũng thay đổi",
+    "worldDesc":  "Đồng đô la là đồng tiền chung để nhập khẩu, vay và dự trữ ở nhiều quốc gia. Sự thay đổi tỷ giá của Hoa Kỳ có thể tác động đến tỷ giá hối đoái, sự lựa chọn của các ngân hàng trung ương khác và giá dầu, thực phẩm và vàng bằng đồng đô la. Các phần dưới đây tách biệt các chủ đề đó. Số liệu được ghi ngày tháng và có ý nghĩa cho việc học tập.",
+    "worldAlt":  "Bản đồ thế giới trên bảng gỗ, được sử dụng cho danh mục đồng hồ thế giới",
+    "worldCards":  [
+                       {
+                           "kicker":  "ngoại hối",
+                           "title":  "Một đơn vị nội tệ mua được bao nhiêu đô la",
+                           "body":  "Nhiều hợp đồng năng lượng và thực phẩm được định giá bằng đô la. Nếu đồng nội tệ suy yếu, hàng hóa tương tự sẽ có giá cao hơn ở quê nhà."
+                       },
+                       {
+                           "kicker":  "Ngân hàng trung ương",
+                           "title":  "Các mức lãi suất khác không phải tuân theo Fed",
+                           "body":  "Châu Âu, Nhật Bản, Anh, Trung Quốc và Malaysia đều phải đối mặt với lạm phát và tăng trưởng của riêng mình. Những thay đổi về chênh lệch tỷ giá ảnh hưởng đến nơi tiền ở."
+                       },
+                       {
+                           "kicker":  "Hàng hóa",
+                           "title":  "Dầu thực phẩm viết lại hóa đơn nhập khẩu trước",
+                           "body":  "Dầu thô, lúa mì và vàng được tính bằng đô la. Khi đồng đô la tăng giá, nước nhập khẩu có thể cảm nhận được sức ép ngay cả khi giá hàng hóa không thay đổi."
+                       },
+                       {
+                           "kicker":  "Dòng chảy",
+                           "title":  "Các thị trường mới nổi cảm thấy đồng đô la mạnh hơn",
+                           "body":  "Nếu nợ bằng đô la, đồng đô la mạnh hơn sẽ làm tăng chi phí trả nợ địa phương. Cổ phiếu dự trữ cho thấy số tiền tiết kiệm chính thức vẫn còn bằng đô la."
+                       }
+                   ],
+    "fxTag":  "TIỀN TỆ",
+    "fxTitle":  "Các loại tiền tệ chính so với đồng đô la, sử dụng tỷ giá tham chiếu chính thức",
+    "fxDesc":  "Bảng này sử dụng bản phát hành H.10 của Fed ngày 28 tháng 12 năm 2026. Ngày giao dịch niêm yết gần nhất là ngày 24 tháng 12. Euro, bảng Anh và đồng đô la Úc được hiển thị dưới dạng đô la Mỹ trên mỗi đơn vị nước ngoài. Phần còn lại là ngoại tệ trên mỗi đô la Mỹ. Đây là tỷ giá mua vào buổi trưa ở New York, không phải giá giao dịch trực tiếp.",
+    "fxAlt":  "Một đống tiền giấy của nhiều quốc gia",
+    "fxNote":  "Nguồn: Cục Dự trữ Liên bang H.10, phát hành ngày 28 tháng 12 năm 2026, báo giá cho ngày 24 tháng 12 năm 2026. Thanh khoản trong kỳ nghỉ lễ rất mỏng nên mức độ chỉ mang tính chất nghiên cứu.",
+    "fxRows":  [
+                   {
+                       "pair":  "Euro EUR",
+                       "value":  "1,0711 USD",
+                       "note":  "Đô la Mỹ mỗi euro. Khi chỉ số đô la tăng lên, đồng euro thường được mọi người kiểm tra đầu tiên."
+                   },
+                   {
+                       "pair":  "Bảng Anh GBP",
+                       "value":  "1,2801 USD",
+                       "note":  "đô la Mỹ mỗi pound. Ngay cả khi Ngân hàng Anh nắm giữ, đồng bảng Anh vẫn biến động theo đồng đô la toàn cầu."
+                   },
+                   {
+                       "pair":  "Đô la Úc AUD",
+                       "value":  "0,6525 USD",
+                       "note":  "Đô la Mỹ trên mỗi đô la Úc. Đồng tiền của nước xuất khẩu hàng hóa, thường được sử dụng làm thước đo rủi ro."
+                   },
+                   {
+                       "pair":  "Yên JPY",
+                       "value":  "161.83",
+                       "note":  "Yên trên mỗi đô la Mỹ. Lãi suất của Nhật Bản vẫn thấp hơn lãi suất của Mỹ nên chênh lệch này là một phần của bối cảnh đồng Yên."
+                   },
+                   {
+                       "pair":  "Nhân dân tệ CNY",
+                       "value":  "6.6785",
+                       "note":  "Nhân dân tệ trên mỗi đô la Mỹ. Điểm chung cho thương mại Trung Quốc và chuỗi cung ứng châu Á."
+                   },
+                   {
+                       "pair":  "Ringgit MYR",
+                       "value":  "4.1563",
+                       "note":  "Ringgit trên mỗi đô la Mỹ. Mức giá này cung cấp chi phí địa phương khi Malaysia nhập khẩu năng lượng và điện tử."
+                   },
+                   {
+                       "pair":  "Rupee Ấn Độ INR",
+                       "value":  "92.84",
+                       "note":  "Rupee trên mỗi đô la Mỹ. Ấn Độ nhập khẩu một lượng lớn dầu thô, do đó đồng đô la và dầu sẽ đến cùng nhau."
+                   },
+                   {
+                       "pair":  "Won Hàn Quốc KRW",
+                       "value":  "1,333.06",
+                       "note":  "Won trên mỗi đô la Mỹ. Một nền kinh tế xuất khẩu nhạy cảm với nguồn tài trợ bằng đô la và nhu cầu thế giới."
+                   },
+                   {
+                       "pair":  "Đô la Singapore SGD",
+                       "value":  "1.2983",
+                       "note":  "Đô la Singapore trên mỗi đô la Mỹ. Một liên kết thương mại và tài trợ khu vực."
+                   },
+                   {
+                       "pair":  "Bạt Thái Lan THB",
+                       "value":  "33.91",
+                       "note":  "Baht trên mỗi đô la Mỹ. Thu nhập từ du lịch và xuất khẩu vẫn phục hồi sức mua của địa phương."
+                   },
+                   {
+                       "pair":  "Peso Mexico MXN",
+                       "value":  "19.849",
+                       "note":  "Peso trên mỗi đô la Mỹ. Chuỗi cung ứng ở Bắc Mỹ khiến đồng peso nhạy cảm với tin tức chính sách và lãi suất của Mỹ."
+                   },
+                   {
+                       "pair":  "BRL thực Brazil",
+                       "value":  "5.6487",
+                       "note":  "Reais trên mỗi đô la Mỹ. Thường được xem như thước đo dòng chảy của thị trường mới nổi."
+                   }
+               ],
+    "cbankTag":  "NGÂN HÀNG TRUNG ƯƠNG KHÁC",
+    "cbankTitle":  "Các ngân hàng trung ương khác vẫn đang đi đúng hướng",
+    "cbankDesc":  "Fed ấn định lãi suất của Hoa Kỳ. Nó không đặt của bất cứ ai khác. Xếp hàng một số ngân hàng trung ương là một cách để thấy khoảng cách lãi suất, chứ không phải để xếp hạng xem ai đúng. Nhiệm vụ, công cụ và ngày họp khác nhau.",
+    "cbankAltA":  "Sông Thames và cầu Tháp ở London",
+    "cbankAltB":  "Khung cảnh đường phố về đêm ở Tokyo",
+    "cbankNote":  "Tỷ giá đến từ mỗi ngân hàng trung ương hoặc nhà xuất bản được ủy quyền của nó. Phạm vi của Fed được tính từ quyết định ngày 9 tháng 12 năm 2026. Bảng này dùng để so sánh, không phải là dự báo về động thái tiếp theo.",
+    "cbankRows":  [
+                      {
+                          "name":  "Cục Dự trữ Liên bang · mục tiêu quỹ",
+                          "rate":  "4.00–4.25%",
+                          "note":  "Tăng 25 bp vào ngày 9 tháng 12 năm 2026. Cuộc họp tiếp theo là ngày 26–27 tháng 1 năm 2027."
+                      },
+                      {
+                          "name":  "ECB · lãi suất cơ sở tiền gửi",
+                          "rate":  "2.75%",
+                          "note":  "Tăng 25 bp vào ngày 17 tháng 12 năm 2026, có hiệu lực từ ngày 23 tháng 12. Tỷ lệ tái cấp vốn chính là 2,90%."
+                      },
+                      {
+                          "name":  "Ngân hàng Nhật Bản · hướng dẫn lãi suất cuộc gọi qua đêm",
+                          "rate":  "Khoảng 1,50%",
+                          "note":  "Được nêu ra vào ngày 18 tháng 12 năm 2026 bằng số phiếu 7–2, có hiệu lực từ ngày 21 tháng 12. Cuộc họp tiếp theo là ngày 21–22 tháng 1 năm 2027."
+                      },
+                      {
+                          "name":  "Ngân hàng Anh · Tỷ giá ngân hàng",
+                          "rate":  "4.00%",
+                          "note":  "Không thay đổi vào ngày 17 tháng 12 năm 2026 bằng phiếu bầu 5–4. Bốn thành viên muốn 4,25%. Quyết định tiếp theo là ngày 4 tháng 2 năm 2027."
+                      },
+                      {
+                          "name":  "PBOC · LPR 1 năm",
+                          "rate":  "3.00%",
+                          "note":  "Được xuất bản ngày 21 tháng 12 năm 2026. LPR trong 5 năm là 3,50%. LPR là tham chiếu về giá cho vay, không cùng mục đích với lãi suất chính sách qua đêm."
+                      },
+                      {
+                          "name":  "Ngân hàng Negara Malaysia · lãi suất chính sách qua đêm",
+                          "rate":  "2.75%",
+                          "note":  "Không thay đổi vào ngày 5 tháng 11 năm 2026. Ngày quyết định tiếp theo là ngày 21 tháng 1 năm 2027."
+                      }
+                  ],
+    "commodTag":  "DẦU, THỰC PHẨM, VÀNG",
+    "commodTitle":  "Dầu, thực phẩm và vàng viết lại hóa đơn nhập khẩu như thế nào",
+    "commodDesc":  "Hầu hết hàng hóa được niêm yết bằng đô la. Nước nhập khẩu phải theo dõi hai mức giá: giá đô la của hàng hóa và số tiền nội tệ có thể mua được bao nhiêu đô la. Vàng cũng được giữ như một tài sản dự trữ và trú ẩn, và nó biến động theo tỷ giá và đồng đô la. Các số liệu dưới đây là số liệu thống kê công khai, không phải báo giá.",
+    "commodAltA":  "Một nhà máy lọc dầu và tàu chở dầu bên cạnh một cảng để nhập khẩu năng lượng",
+    "commodAltB":  "Một đống hạt lúa mì, giá lương thực",
+    "commodAltC":  "Cận cảnh các thỏi vàng, dành cho nhu cầu dự trữ và trú ẩn an toàn",
+    "commodNote":  "Brent là giá giao ngay FRED Châu Âu Brent, quan sát mới nhất vào ngày 22 tháng 12 năm 2026. Lúa mì là giá lúa mì toàn cầu FRED hàng tháng cho tháng 11 năm 2026. Giá ounce vàng trực tiếp bị bỏ qua vì không có chuỗi ngày chính thức hiện tại để trích dẫn trực tiếp.",
+    "commodCards":  [
+                        {
+                            "kicker":  "Dầu thô Brent",
+                            "value":  "93,05 USD/thùng",
+                            "note":  "FRED, ngày 22 tháng 12 năm 2026. Năng lượng vẫn là dòng lớn nhất trong hóa đơn nhập khẩu của nhiều quốc gia."
+                        },
+                        {
+                            "kicker":  "Lúa mì toàn cầu",
+                            "value":  "196,35 USD/tấn",
+                            "note":  "Giá hàng tháng của FRED, tháng 11 năm 2026. Giá ngũ cốc thấp hơn giúp giảm bớt áp lực nhập khẩu thực phẩm, nhưng đồng tiền yếu hơn có thể lại nâng chi phí nội địa lên."
+                        },
+                        {
+                            "kicker":  "Vàng",
+                            "value":  "Xem đồng đô la và tỷ giá thực",
+                            "note":  "Vàng thường di chuyển ngược chiều với đồng đô la và lợi suất thực của Hoa Kỳ. Các ngân hàng trung ương cũng nắm giữ nó, nhưng nó không phải là một phần của dự trữ ngoại hối của IMF."
+                        }
+                    ],
+    "importCards":  [
+                        {
+                            "kicker":  "Dự luật được xây dựng như thế nào",
+                            "title":  "Giá đô la nhân với tỷ giá hối đoái",
+                            "body":  "Nếu một thùng vẫn có giá 93 đô la và đồng nội tệ giảm 10% so với đồng đô la thì chi phí bằng nội tệ sẽ tăng khoảng 10% trước cước phí và thuế. Đồng đô la mạnh hơn có thể tự thắt chặt tài chính của nhà nhập khẩu."
+                        },
+                        {
+                            "kicker":  "Ai cảm nhận được đầu tiên",
+                            "title":  "Các nhà nhập khẩu năng lượng và thực phẩm",
+                            "body":  "Nhật Bản, Ấn Độ, Hàn Quốc và nhiều thị trường mới nổi nhập khẩu dầu thô. Giá lúa mì cung cấp bột mì, thức ăn chăn nuôi và lạm phát lương thực. Các nhà xuất khẩu có thể kiếm được nhiều tiền hơn từ giá cao hơn, nhưng đồng nội tệ mạnh hơn có thể mang lại một phần lợi nhuận đó."
+                        },
+                        {
+                            "kicker":  "Liên kết Fed",
+                            "title":  "Một chuyến đi bộ đường dài ở Hoa Kỳ có thể chạm tới kệ hàng",
+                            "body":  "Tỷ giá ở Mỹ cao hơn thường đi kèm với đồng đô la mạnh hơn. Các quốc gia khác có thể phải đối mặt với chi phí nhập khẩu cao hơn ngay cả khi họ không tăng. Đó là lý do tại sao độc giả toàn cầu theo dõi cả Fed và đồng nội tệ."
+                        }
+                    ],
+    "flowsTag":  "DÒNG DÒNG VÀ DỰ TRỮ",
+    "flowsTitle":  "Tiền của thị trường mới nổi và nơi dự trữ chính thức",
+    "flowsDesc":  "Khi đồng đô la mạnh lên, các thị trường mới nổi có nợ bằng đô la cần nhiều nội tệ hơn để trả nợ và một số nhà đầu tư mang tiền trở lại tài sản của Hoa Kỳ. Chỉ số đô la của thị trường mới nổi Fed H.10 theo dõi đồng đô la so với rổ tiền tệ của thị trường mới nổi.",
+    "flowsAlt":  "Một bến container, được sử dụng cho thương mại thế giới và các luồng xuyên biên giới",
+    "flowsNote":  "Các chỉ số đô la được lấy từ Fed H.10 vào ngày 24 tháng 12 năm 2026. Cổ phiếu dự trữ được lấy từ bản phát hành COFER của IMF vào tháng 12 năm 2026, bao gồm quý 3 năm 2026. Các thay đổi về cổ phiếu bao gồm định giá tỷ giá hối đoái và không phải là số liệu mua hoặc bán của ngân hàng trung ương trong cùng ngày.",
+    "flowsCards":  [
+                       {
+                           "kicker":  "Chỉ số đô la EME",
+                           "title":  "133.79",
+                           "body":  "Fed H.10, ngày 24 tháng 12 năm 2026, tháng 1 năm 2006 = 100. Chỉ số cao hơn có nghĩa là đồng đô la mạnh hơn so với các loại tiền tệ của thị trường mới nổi nói chung."
+                       },
+                       {
+                           "kicker":  "Chỉ số đô la rộng",
+                           "title":  "125.37",
+                           "body":  "Chỉ số đô la rộng rãi trong cùng ngày. Nó bao gồm một nhóm đối tác thương mại rộng hơn và hữu ích bên cạnh chỉ số thị trường mới nổi."
+                       },
+                       {
+                           "kicker":  "Áp lực nợ",
+                           "title":  "Nợ đô la ngày càng nặng hơn",
+                           "body":  "Nếu thu nhập bằng nội tệ và nợ bằng đô la, đồng nội tệ yếu hơn sẽ làm tăng gánh nặng trả nợ. Điều đó khác với khoản thế chấp hộ gia đình ở Hoa Kỳ."
+                       },
+                       {
+                           "kicker":  "Dòng chảy",
+                           "title":  "Chênh lệch lãi suất thu hút tiết kiệm",
+                           "body":  "Khi lãi suất ngắn hạn của Hoa Kỳ cao hơn, một số khoản tiết kiệm sẽ được giữ lại bằng tài sản bằng đồng đô la. Các thị trường mới nổi muốn có một đồng tiền ổn định hơn thường phải đối mặt với sự lựa chọn khó khăn hơn giữa tăng trưởng và tỷ giá."
+                       }
+                   ],
+    "reserveTag":  "DỰ PHÒNG CỔ PHIẾU",
+    "reserveTitle":  "Tỷ trọng tiền tệ dự trữ được phân bổ, quý 3 năm 2026",
+    "reserveDesc":  "IMF theo dõi loại tiền tệ mà ngân hàng trung ương nắm giữ trong dự trữ ngoại hối. Đồng đô la vẫn chiếm tỷ trọng lớn nhất nhưng thấp hơn so với một thập kỷ trước. Tỷ trọng thấp hơn có thể đến từ việc định giá hoặc từ sự thay đổi trong cơ cấu dự trữ và hai câu chuyện đó nên được đọc riêng.",
+    "reserveRows":  [
+                        {
+                            "label":  "đô la Mỹ",
+                            "value":  "56.33%",
+                            "share":  56.33
+                        },
+                        {
+                            "label":  "Euro",
+                            "value":  "20.60%",
+                            "share":  20.60
+                        },
+                        {
+                            "label":  "Yên Nhật",
+                            "value":  "5.50%",
+                            "share":  5.50
+                        },
+                        {
+                            "label":  "bảng Anh",
+                            "value":  "4.67%",
+                            "share":  4.67
+                        },
+                        {
+                            "label":  "Nhân dân tệ",
+                            "value":  "2.06%",
+                            "share":  2.06
+                        }
+                    ],
+    "datesTag":  "THÁNG 1 NĂM 2027",
+    "datesTitle":  "Những ngày cần giữ khi năm 2027 mở ra",
+    "datesDesc":  "Thị trường thế giới không chỉ chờ đợi Fed. Tháng Giêng mang đến việc ấn định khoản vay gốc, các quyết định của ngân hàng trung ương châu Á và cuộc họp chính sách của Hoa Kỳ. Ngày theo lịch công bố của mỗi cơ sở và vẫn có thể di chuyển.",
+    "datesRows":  [
+                      [
+                          "Khoảng ngày 20 tháng 1 năm 2027",
+                          "Trung Quốc công bố LPR của tháng đó. Nếu bản phát hành ngày thứ 20 thông thường được điều chỉnh thì thông báo chính thức sẽ có hiệu lực."
+                      ],
+                      [
+                          "21 tháng 1 năm 2027",
+                          "Ngân hàng Negara Malaysia công bố quyết định lãi suất chính sách qua đêm."
+                      ],
+                      [
+                          "21–22 tháng 1 năm 2027",
+                          "Cuộc họp chính sách tiền tệ của Ngân hàng Nhật Bản"
+                      ],
+                      [
+                          "26–27 tháng 1 năm 2027",
+                          "Cuộc họp FOMC, với một cuộc họp báo."
+                      ],
+                      [
+                          "4 tháng 2 năm 2027",
+                          "Quyết định về lãi suất của Ngân hàng Anh."
+                      ],
+                      [
+                          "Văn bản chính thức vẫn đang chờ xử lý",
+                          "Biên bản cuộc họp ngày 8-9 tháng 12 năm 2026 được ấn định vào lúc 2 giờ chiều. Giờ miền Đông vào ngày 30 tháng 12. Cho đến khi liên bangreserve.gov đăng văn bản, một cách diễn giải không thể thay thế cho biên bản."
+                      ]
+                  ],
+    "sources":  "Số liệu trên trang tổng quan được làm mới hàng ngày từ Fed New York, FRED, BEA, BLS, Fed H.4.1, đường cong lãi suất Kho bạc Hoa Kỳ và báo giá chỉ số đô la công khai. Các phần theo dõi thế giới cũng sử dụng tỷ giá hối đoái H.10 của Fed, giá hàng hóa FRED, các quyết định được ngân hàng trung ương công bố và cổ phiếu dự trữ IMF COFER. Những lần đọc sâu giữ lại phông nền của ngày chúng được viết."
 };

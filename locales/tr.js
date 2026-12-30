@@ -48,48 +48,6 @@ window.FED_LOCALES["tr"] = {
                        "tone":  "muted"
                    }
                ],
-    "pills":  [
-                  {
-                      "id":  "overview",
-                      "label":  "Genel Bakış"
-                  },
-                  {
-                      "id":  "mandate",
-                      "label":  "Yetki"
-                  },
-                  {
-                      "id":  "simulator",
-                      "label":  "Laboratuvar"
-                  },
-                  {
-                      "id":  "tools",
-                      "label":  "Aletler"
-                  },
-                  {
-                      "id":  "path",
-                      "label":  "Yol"
-                  },
-                  {
-                      "id":  "timeline",
-                      "label":  "ZAMAN ÇİZELGİSİ"
-                  },
-                  {
-                      "id":  "articles",
-                      "label":  "Okumak"
-                  },
-                  {
-                      "id":  "quiz",
-                      "label":  "Sınav"
-                  },
-                  {
-                      "id":  "chairs",
-                      "label":  "SANDALYELER"
-                  },
-                  {
-                      "id":  "glossary",
-                      "label":  "Şartlar"
-                  }
-              ],
     "ticker":  [
                    "Fed fonları %4,00–4,25",
                    "IORB%4,15",
@@ -342,24 +300,6 @@ window.FED_LOCALES["tr"] = {
                               "explain":  "Her üç güç de doları kaldırabilir. Politikanın anlamı farklıdır: ABD oranları, liman akışları veya başka bir ekonominin kendi sorunu."
                           }
                       ],
-    "dock":  [
-                 {
-                     "id":  "overview",
-                     "label":  "Ev"
-                 },
-                 {
-                     "id":  "simulator",
-                     "label":  "Laboratuvar"
-                 },
-                 {
-                     "id":  "articles",
-                     "label":  "Okumak"
-                 },
-                 {
-                     "id":  "quiz",
-                     "label":  "Sınav"
-                 }
-             ],
     "chairTap":  "Görev süresinin geride bıraktığı şey için bir karta dokunun",
     "chairsTapHint":  "Söz konusu görev süresinin önemli seçimlerini görmek için bir kart açın.",
     "simTag":  "POLİTİKA LABORATUVARI",
@@ -508,7 +448,6 @@ window.FED_LOCALES["tr"] = {
     "sheetClose":  "Kapalı",
     "footer":  "Bu sayfa, Fed\u0027in yetkisini, oran araçlarını ve doların rolünü açıklamak için kamuya açık kaynakları derlemektedir. Resmi sürümler güncellendiğinde rakamlar değişir. Burada hiçbir şey yatırım, ticaret veya hukuki tavsiye değildir.",
     "sourcesLabel":  "Ana kaynaklar",
-    "sources":  "Gösterge tablosu rakamları New York Fed, FRED, BEA, BLS, Fed H.4.1, ABD Hazine tahvil getiri eğrisi ve halka açık dolar endeksi kotasyonundan günlük olarak yenileniyor.",
     "articles":  [
                      {
                          "id":  "ch-fed",
@@ -890,5 +829,365 @@ window.FED_LOCALES["tr"] = {
                  "toolsBalLabel":  "Bilanço ({date})",
                  "toolsBalValue":  "{value} trilyon dolar",
                  "sources":  "Gösterge tablosu rakamları New York Fed, FRED, BEA, BLS, Fed H.4.1, ABD Hazine tahvil getiri eğrisi ve halka açık dolar endeksi kotasyonundan günlük olarak yenileniyor. Derin okumalar, yazıldıkları günün arka planını korur."
-             }
+             },
+    "pills":  [
+                  {
+                      "id":  "overview",
+                      "label":  "Genel bakış"
+                  },
+                  {
+                      "id":  "catalog",
+                      "label":  "İçindekiler"
+                  },
+                  {
+                      "id":  "mandate",
+                      "label":  "ABD politikası"
+                  },
+                  {
+                      "id":  "fx",
+                      "label":  "Para birimleri"
+                  },
+                  {
+                      "id":  "cbanks",
+                      "label":  "Merkez bankaları"
+                  },
+                  {
+                      "id":  "commod",
+                      "label":  "Emtia"
+                  },
+                  {
+                      "id":  "flows",
+                      "label":  "Rezervler"
+                  },
+                  {
+                      "id":  "articles",
+                      "label":  "Oku"
+                  },
+                  {
+                      "id":  "quiz",
+                      "label":  "Test"
+                  }
+              ],
+    "dock":  [
+                 {
+                     "id":  "overview",
+                     "label":  "Ana sayfa"
+                 },
+                 {
+                     "id":  "catalog",
+                     "label":  "İçindekiler"
+                 },
+                 {
+                     "id":  "flows",
+                     "label":  "Dünya"
+                 },
+                 {
+                     "id":  "articles",
+                     "label":  "Oku"
+                 }
+             ],
+    "catalogTag":  "KATALOG",
+    "catalogTitle":  "Önce kataloğa göre okuyun, ardından ayrıntıları açın",
+    "catalogDesc":  "Sayfa beş gruba ayrılmıştır. Birincisi Fed\u0027in nasıl karar vereceği. İkincisi doların nasıl hareket ettiği. Üçüncüsü diğer para birimlerini, merkez bankalarını ve emtiaları kapsar. Dördüncüsü uzun okumalar ve sandalye portrelerini barındırıyor. Beşincisi öğrendiklerinizi kontrol etmek içindir. Oraya atlamak için bir karta dokunun.",
+    "catalogCards":  [
+                         {
+                             "id":  "mandate",
+                             "img":  "images/boardroom.jpg",
+                             "alt":  "Federal Rezerv Kurulu toplantı odası",
+                             "kicker":  "Grup 1 · ABD politikası",
+                             "title":  "Talimat, araçlar, takvim ve noktalar",
+                             "body":  "Bu grup ABD politikasının içinde kalıyor: enflasyon ve istihdam hedefleri, oran koridoru, bilanço, toplantı takvimi ve yetkililerin 2027 oran tahminleri."
+                         },
+                         {
+                             "id":  "path",
+                             "img":  "images/hero-eccles.jpg",
+                             "alt":  "Washington\u0027daki Eccles Binası",
+                             "kicker":  "Grup 2 · Dolar yolu",
+                             "title":  "Kur değişikliği para birimlerine ve faturalara nasıl yansıyor?",
+                             "body":  "Federal fon oranından başlayın ve fonlama maliyetlerini, doları, ithalat fiyatlarını ve hane halkı nakit akışını takip edin. Zaman çizelgesi bu adımları sıraya koyar."
+                         },
+                         {
+                             "id":  "world",
+                             "img":  "images/world-map.jpg",
+                             "alt":  "Ahşap tahtalarda bir dünya haritası",
+                             "kicker":  "Grup 3 · Dünyaya genel bakış",
+                             "title":  "Döviz kurları, diğer merkez bankaları, petrol, gıda ve rezervler",
+                             "body":  "Amerika Birleşik Devletleri dışındaki okuyucular genellikle kendi para birimlerini, ithalat faturalarını ve finansman koşullarını izlerler. Bu grupta döviz, politika faizleri, emtia fiyatları ve rezerv payları ayrılıyor."
+                         },
+                         {
+                             "id":  "articles",
+                             "img":  "images/fomc-2026.jpg",
+                             "alt":  "Federal Açık Piyasa Komitesi toplantısı",
+                             "kicker":  "Grup 4 · Okuma ve arşivleme",
+                             "title":  "Uzun haber okumaları ve eski başkanlar",
+                             "body":  "Uzun okumalar haftanın politika haberlerini açığa çıkarıyor. Sandalye kartları, farklı terimlerin krizleri nasıl ilettiğini ve ele aldığını karşılaştırıyor."
+                         },
+                         {
+                             "id":  "quiz",
+                             "img":  "images/eccles-eagle.jpg",
+                             "alt":  "Eccles Binasındaki kartal kabartması",
+                             "kicker":  "Grup 5 · Kendinizi kontrol edin",
+                             "title":  "Kontrol listesi, sınav ve sözlük",
+                             "body":  "Okuduktan sonra kontrol listesini ve ardından testi kullanın. Altın sözlük terimleri sade dilli bir notu açar."
+                         }
+                     ],
+    "worldTag":  "DÜNYAYA GENEL BAKIŞ",
+    "worldTitle":  "Fed harekete geçtiğinde dünya çapında defterler de değişir",
+    "worldDesc":  "Dolar birçok ülkede ithalat, borçlanma ve rezervler için ortak bir para birimidir. ABD kurlarındaki bir değişiklik döviz kurlarını, diğer merkez bankalarının tercihlerini ve petrol, gıda ve altının dolar fiyatlarını etkileyebilir. Aşağıdaki bölümler bu konuları birbirinden ayrı tutmaktadır. Şekiller tarihlidir ve öğrenme amaçlıdır.",
+    "worldAlt":  "Dünya saatleri kataloğu için kullanılan, ahşap tahtalar üzerinde bir dünya haritası",
+    "worldCards":  [
+                       {
+                           "kicker":  "döviz",
+                           "title":  "Bir birim yerel para birimi kaç dolar alıyor?",
+                           "body":  "Birçok enerji ve gıda sözleşmesi dolarla fiyatlandırılıyor. Yerel para biriminin zayıflaması durumunda aynı kargo yurt içinde daha pahalıya geliyor."
+                       },
+                       {
+                           "kicker":  "Merkez bankaları",
+                           "title":  "Diğer oranların Fed\u0027i takip etmesi gerekmiyor",
+                           "body":  "Avrupa, Japonya, İngiltere, Çin ve Malezya\u0027nın her biri kendi enflasyonu ve büyümesiyle karşı karşıya. Faiz oranlarındaki değişiklikler paranın nerede kalacağını etkiler."
+                       },
+                       {
+                           "kicker":  "Emtialar",
+                           "title":  "Önce petrol ve gıda ithalat faturasını yeniden yazıyor",
+                           "body":  "Ham, buğday ve altın dolar cinsinden fiyatlandırılıyor. Dolar yükseldiğinde, emtia fiyatı değişmese bile ithalatçı bir ülke baskıyı hissedebilir."
+                       },
+                       {
+                           "kicker":  "Akışlar",
+                           "title":  "Gelişmekte olan piyasalar doları daha sert hissediyor",
+                           "body":  "Borç dolar cinsindense, daha güçlü bir dolar yerel geri ödeme maliyetini artırır. Rezerv hisseleri, resmi tasarrufların ne kadarının hala dolar cinsinden olduğunu gösteriyor."
+                       }
+                   ],
+    "fxTag":  "PARA BİRİMLERİ",
+    "fxTitle":  "Resmi referans kurlarını kullanan, dolara karşı başlıca para birimleri",
+    "fxDesc":  "Tabloda 28 Aralık 2026 tarihli Fed H.10 sürümü kullanılmaktadır. En son işlem günü 24 Aralık\u0027tır. Euro, sterlin ve Avustralya doları, yabancı birim başına ABD doları olarak gösterilir. Diğerleri ABD doları başına dövizdir. Bunlar New York\u0027taki öğlen alım oranlarıdır, canlı ticaret fiyatları değil.",
+    "fxAlt":  "Çeşitli ülkelerden bir yığın banknot",
+    "fxNote":  "Kaynak: Federal Reserve H.10, 28 Aralık 2026\u0027da yayınlandı, 24 Aralık 2026 için alıntılar. Tatil likiditesi zayıf olduğundan seviyeler yalnızca çalışma amaçlıdır.",
+    "fxRows":  [
+                   {
+                       "pair":  "Avro Avro",
+                       "value":  "1.0711 ABD Doları",
+                       "note":  "Euro başına ABD doları. Dolar endeksi yükseldiğinde, genellikle insanların ilk çapraz kontrolü euro olur."
+                   },
+                   {
+                       "pair":  "İngiliz Sterlini GBP",
+                       "value":  "1.2801 ABD Doları",
+                       "note":  "Pound başına ABD doları. İngiltere Bankası tutsa bile sterlin hala küresel dolarla birlikte hareket ediyor."
+                   },
+                   {
+                       "pair":  "Avustralya doları AUD",
+                       "value":  "0,6525 ABD Doları",
+                       "note":  "Avustralya doları başına ABD doları. Bir emtia ihracatçısının para birimi, genellikle risk göstergesi olarak kullanılır."
+                   },
+                   {
+                       "pair":  "Yen JPY",
+                       "value":  "161.83",
+                       "note":  "ABD doları başına yen. Japonya oranları ABD oranlarının altında kalıyor, dolayısıyla aradaki fark yen arka planının bir parçası."
+                   },
+                   {
+                       "pair":  "Renminbi CNY",
+                       "value":  "6.6785",
+                       "note":  "ABD doları başına Yuan. Çin ticareti ve Asya tedarik zincirleri için ortak bir kesişim."
+                   },
+                   {
+                       "pair":  "Ringgiti MYR",
+                       "value":  "4.1563",
+                       "note":  "ABD doları başına ringgit. Bu fiyat, Malezya\u0027nın enerji ve elektronik ithalatı yaptığında yerel maliyetleri besliyor."
+                   },
+                   {
+                       "pair":  "Hindistan rupisi INR",
+                       "value":  "92.84",
+                       "note":  "ABD doları başına Rupi. Hindistan ham petrolünün büyük bir kısmını ithal ediyor, dolayısıyla dolar ve petrol birlikte geliyor."
+                   },
+                   {
+                       "pair":  "Kore wonu KRW",
+                       "value":  "1,333.06",
+                       "note":  "ABD doları başına kazandı. Dolar finansmanına ve dünya talebine duyarlı bir ihracat ekonomisi."
+                   },
+                   {
+                       "pair":  "Singapur doları SGD",
+                       "value":  "1.2983",
+                       "note":  "ABD doları başına Singapur doları. Bölgesel bir ticaret ve finansman çaprazı."
+                   },
+                   {
+                       "pair":  "Tayland bahtı THB",
+                       "value":  "33.91",
+                       "note":  "ABD doları başına Baht. Turizm ve ihracat gelirleri hâlâ yerel satın alma gücüne dönüyor."
+                   },
+                   {
+                       "pair":  "Meksika Pesosu MXN",
+                       "value":  "19.849",
+                       "note":  "ABD doları başına Peso. Kuzey Amerika tedarik zincirleri pesoyu ABD faiz oranlarına ve politika haberlerine karşı duyarlı hale getiriyor."
+                   },
+                   {
+                       "pair":  "Brezilya reali BRL",
+                       "value":  "5.6487",
+                       "note":  "ABD doları başına Real. Genellikle gelişen piyasa akışlarının bir göstergesi olarak izlenir."
+                   }
+               ],
+    "cbankTag":  "DİĞER MERKEZ BANKALARI",
+    "cbankTitle":  "Diğer merkez bankaları hâlâ kendi yollarında",
+    "cbankDesc":  "Fed ABD faiz oranlarını belirliyor. Başkasınınkini belirlemez. Birkaç merkez bankasını sıraya koymak, kimin haklı olduğuna dair bir sıralama değil, oran farklarını görmenin bir yoludur. Yetkiler, araçlar ve toplantı tarihleri ​​farklılık gösterir.",
+    "cbankAltA":  "Londra\u0027daki Thames Nehri ve Tower Bridge",
+    "cbankAltB":  "Tokyo\u0027da bir gece sokak sahnesi",
+    "cbankNote":  "Oranlar her merkez bankasından veya yetkili yayıncısından gelir. Fed aralığı 9 Aralık 2026 kararına aittir. Tablo karşılaştırma amaçlıdır, bir sonraki hamlenin tahmini değildir.",
+    "cbankRows":  [
+                      {
+                          "name":  "Federal Reserve · fon hedefi",
+                          "rate":  "4.00–4.25%",
+                          "note":  "9 Aralık 2026\u0027da 25 baz puan artırıldı. Bir sonraki toplantı 26-27 Ocak 2027\u0027de."
+                      },
+                      {
+                          "name":  "ECB · mevduat olanağı oranı",
+                          "rate":  "2.75%",
+                          "note":  "17 Aralık 2026\u0027dan itibaren 23 Aralık\u0027tan itibaren 25 baz puan artırıldı. Ana yeniden finansman oranı %2,90\u0027dır."
+                      },
+                      {
+                          "name":  "Japonya Merkez Bankası · gecelik arama ücreti kılavuzu",
+                          "rate":  "Yaklaşık %1,50",
+                          "note":  "18 Aralık 2026\u0027da 7-2 oyla, 21 Aralık\u0027tan itibaren gündeme getirildi. Bir sonraki toplantı 21-22 Ocak 2027\u0027de yapılacak."
+                      },
+                      {
+                          "name":  "İngiltere Merkez Bankası · Banka Oranı",
+                          "rate":  "4.00%",
+                          "note":  "17 Aralık 2026\u0027da 5-4 oyla değişmeden bırakıldı. Dört üye yüzde 4,25 istedi. Bir sonraki karar 4 Şubat 2027."
+                      },
+                      {
+                          "name":  "PBOC · 1 yıllık LPR",
+                          "rate":  "3.00%",
+                          "note":  "21 Aralık 2026\u0027da yayınlandı. 5 yıldan fazla LPR %3,50\u0027dir. LPR bir kredi fiyatlandırma referansıdır, gecelik politika faiziyle aynı amaç değildir."
+                      },
+                      {
+                          "name":  "Bank Negara Malezya · gecelik politika faizi",
+                          "rate":  "2.75%",
+                          "note":  "5 Kasım 2026\u0027da değişmeden bırakılmıştır. Bir sonraki karar tarihi 21 Ocak 2027\u0027dir."
+                      }
+                  ],
+    "commodTag":  "PETROL, GIDA, ALTIN",
+    "commodTitle":  "Petrol, gıda ve altın ithalat faturasını nasıl yeniden yazıyor?",
+    "commodDesc":  "Çoğu emtia dolarla fiyatlandırılıyor. İthalat yapan bir ülkenin iki fiyatı izlemesi gerekiyor: malın dolar cinsinden fiyatı ve yerel para biriminin kaç dolar satın alabileceği. Altın aynı zamanda rezerv ve liman varlığı olarak tutuluyor ve kurlar ve dolarla birlikte hareket ediyor. Aşağıdaki rakamlar genel istatistiklerdir, alıntılarla ilgili değildir.",
+    "commodAltA":  "Enerji ithalatı için limanın yanında bir rafineri ve tanker",
+    "commodAltB":  "Gıda fiyatları için bir yığın buğday tanesi",
+    "commodAltC":  "Rezervler ve liman talebi için altın külçelerinin yakından görünümü",
+    "commodNote":  "Brent, FRED Avrupa Brent spot fiyatıdır, 22 Aralık 2026\u0027daki en son gözlemdir. Buğday, FRED\u0027in Kasım 2026 küresel buğday aylık fiyatıdır. Güncel bir resmi günlük serinin doğrudan belirtilmesi mümkün olmadığından canlı altın ons fiyatı dışarıda bırakıldı.",
+    "commodCards":  [
+                        {
+                            "kicker":  "Brent ham petrolü",
+                            "value":  "93,05 ABD Doları / varil",
+                            "note":  "FRED, 22 Aralık 2026. Enerji hâlâ birçok ülkenin ithalat faturalarında en büyük kalemi oluşturuyor."
+                        },
+                        {
+                            "kicker":  "Küresel buğday",
+                            "value":  "196,35 ABD Doları / ton",
+                            "note":  "FRED aylık fiyatı, Kasım 2026. Daha düşük bir tahıl fiyatı gıda ithalatı baskısını hafifletiyor, ancak daha zayıf bir para birimi yerel maliyeti yeniden artırabilir."
+                        },
+                        {
+                            "kicker":  "Altın",
+                            "value":  "Doları ve gerçek oranları izleyin",
+                            "note":  "Altın sıklıkla doların ve ABD reel getirilerinin tersi yönde hareket ediyor. Merkez bankaları da bu parayı elinde tutuyor ancak IMF döviz rezervlerinin döviz rezervlerinin bir parçası değil."
+                        }
+                    ],
+    "importCards":  [
+                        {
+                            "kicker":  "Tasarı nasıl oluşturuldu?",
+                            "title":  "Dolar fiyatı çarpı döviz kuru",
+                            "body":  "Bir varilin maliyeti hala 93 dolarsa ve yerel para birimi dolar karşısında yüzde 10 değer kaybederse, yerel para birimindeki maliyet navlun ve vergi hariç yaklaşık yüzde 10 artar. Daha güçlü bir dolar, ithalatçının mali durumunu tek başına sıkılaştırabilir."
+                        },
+                        {
+                            "kicker":  "Bunu ilk kim hissediyor",
+                            "title":  "Enerji ve gıda ithalatçıları",
+                            "body":  "Japonya, Hindistan, Kore ve birçok gelişmekte olan ülke ham petrol ithal ediyor. Buğday fiyatları un, yem ve gıda enflasyonunu besliyor. İhracatçılar yüksek fiyatlardan daha fazla kazanabilir, ancak daha güçlü bir yerel para birimi bunun bir kısmını geri verebilir."
+                        },
+                        {
+                            "kicker":  "Fed\u0027in bağlantısı",
+                            "title":  "ABD\u0027deki artış mağaza raflarına ulaşabilir",
+                            "body":  "Daha yüksek ABD oranları genellikle daha güçlü bir dolarla birlikte seyahat eder. Diğer ülkeler zam yapmasalar bile daha yüksek ithalat maliyetleriyle karşı karşıya kalabilirler. Bu nedenle küresel okuyucular hem Fed\u0027i hem de yerel para birimini izliyor."
+                        }
+                    ],
+    "flowsTag":  "AKIŞLAR VE REZERVLER",
+    "flowsTitle":  "Gelişmekte olan piyasa parası ve resmi rezervlerin bulunduğu yer",
+    "flowsDesc":  "Dolar güçlendiğinde, dolar borcu olan gelişmekte olan piyasaların geri ödeme için daha fazla yerel para birimine ihtiyacı oluyor ve bazı yatırımcılar parayı ABD varlıklarına geri getiriyor. Fed H.10 gelişen piyasa dolar endeksi, doların gelişmekte olan piyasa para birimlerinden oluşan bir sepet karşısındaki durumunu takip ediyor.",
+    "flowsAlt":  "Dünya ticareti ve sınır ötesi akışlar için kullanılan bir konteyner terminali",
+    "flowsNote":  "Dolar endeksleri 24 Aralık 2026 tarihli Fed H.10\u0027dan alınmıştır. Rezerv hisseleri, 2026\u0027nın üçüncü çeyreğini kapsayan Aralık 2026 tarihli IMF COFER açıklamasından alınmıştır. Hisse değişiklikleri döviz kuru değerlemesini içerir ve merkez bankasının alım veya satımının aynı gün sayımı değildir.",
+    "flowsCards":  [
+                       {
+                           "kicker":  "EME dolar endeksi",
+                           "title":  "133.79",
+                           "body":  "Fed H.10, 24 Aralık 2026, Ocak 2006 = 100. Daha yüksek bir endeks, doların grup olarak gelişen piyasa para birimlerine karşı daha güçlü olduğu anlamına geliyor."
+                       },
+                       {
+                           "kicker":  "Geniş dolar endeksi",
+                           "title":  "125.37",
+                           "body":  "Aynı gündeki geniş dolar endeksi. Daha geniş bir ticaret ortağı grubunu kapsar ve gelişmekte olan piyasa endeksinin yanında faydalıdır."
+                       },
+                       {
+                           "kicker":  "Borç baskısı",
+                           "title":  "Dolar borcu ağırlaşıyor",
+                           "body":  "Gelirin yerel para birimi cinsinden ve borcun dolar cinsinden olması durumunda, daha zayıf bir yerel para birimi geri ödeme yükünü artırır. Bu, ABD\u0027deki ev ipoteğinden farklıdır."
+                       },
+                       {
+                           "kicker":  "Akışlar",
+                           "title":  "Faiz farkı tasarrufları cezbediyor",
+                           "body":  "ABD kısa vadeli faiz oranları yüksek olduğunda tasarrufların bir kısmı dolar varlıklarında kalıyor. Daha istikrarlı bir para birimi isteyen gelişmekte olan piyasalar genellikle büyüme ve oranlar arasında daha zor bir seçimle karşı karşıya kalıyor."
+                       }
+                   ],
+    "reserveTag":  "REZERVASYON PAYLAŞIMLARI",
+    "reserveTitle":  "Tahsis edilen rezervlerin döviz payları, 2026 üçüncü çeyreği",
+    "reserveDesc":  "IMF, merkez bankalarının döviz rezervlerinde hangi para birimlerini tuttuğunu takip ediyor. Dolar hala en büyük paya sahip ancak on yıl öncesine göre daha düşük. Değerlemeden veya rezerv karışımındaki değişiklikten daha düşük bir pay gelebilir ve bu iki hikaye ayrı ayrı okunmalıdır.",
+    "reserveRows":  [
+                        {
+                            "label":  "ABD doları",
+                            "value":  "56.33%",
+                            "share":  56.33
+                        },
+                        {
+                            "label":  "Euro",
+                            "value":  "20.60%",
+                            "share":  20.60
+                        },
+                        {
+                            "label":  "Japon yeni",
+                            "value":  "5.50%",
+                            "share":  5.50
+                        },
+                        {
+                            "label":  "İngiliz Sterlini",
+                            "value":  "4.67%",
+                            "share":  4.67
+                        },
+                        {
+                            "label":  "Renminbi",
+                            "value":  "2.06%",
+                            "share":  2.06
+                        }
+                    ],
+    "datesTag":  "OCAK 2027",
+    "datesTitle":  "2027 açılırken saklanacak tarihler",
+    "datesDesc":  "Dünya piyasaları sadece Fed\u0027i beklemiyor. Ocak ayı, kredi faiz oranlarının belirlenmesini, Asya merkez bankası kararlarını ve ABD politika toplantısını getiriyor. Tarihler her kurumun yayınlanmış takvimini takip eder ve yine de değişebilir.",
+    "datesRows":  [
+                      [
+                          "20 Ocak 2027 civarı",
+                          "Çin o ayın LPR\u0027sini yayınlıyor. Olağan 20. gün sürümünde ayarlama yapılırsa resmi bildirim geçerli olur."
+                      ],
+                      [
+                          "21 Ocak 2027",
+                          "Bank Negara Malaysia gecelik politika faizi kararını açıkladı."
+                      ],
+                      [
+                          "21–22 Ocak 2027",
+                          "Japonya Merkez Bankası para politikası toplantısı."
+                      ],
+                      [
+                          "26–27 Ocak 2027",
+                          "FOMC toplantısı, basın toplantısıyla birlikte."
+                      ],
+                      [
+                          "4 Şubat 2027",
+                          "İngiltere Bankası Banka Oranı kararı."
+                      ],
+                      [
+                          "Resmi metin hâlâ beklemede",
+                          "8-9 Aralık 2026 tarihli toplantının tutanakları öğleden sonra 14.00\u0027te planlandı. Doğu Saati 30 Aralık. Federalreserve.gov metni yayınlayana kadar, bir açıklama tutanakların yerine geçmez."
+                      ]
+                  ],
+    "sources":  "Gösterge tablosu rakamları New York Fed, FRED, BEA, BLS, Fed H.4.1, ABD Hazine tahvil getiri eğrisi ve halka açık dolar endeksi kotasyonundan günlük olarak yenileniyor. Dünyayı gözlemleyen bölümlerde aynı zamanda Fed H.10 döviz kurları, FRED emtia fiyatları, yayınlanan merkez bankası kararları ve IMF COFER rezerv hisseleri de kullanılıyor. Derin okumalar, yazıldıkları günün arka planını korur."
 };

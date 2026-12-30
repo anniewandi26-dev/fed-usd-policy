@@ -48,48 +48,6 @@ window.FED_LOCALES["pt"] = {
                        "tone":  "muted"
                    }
                ],
-    "pills":  [
-                  {
-                      "id":  "overview",
-                      "label":  "Visão geral"
-                  },
-                  {
-                      "id":  "mandate",
-                      "label":  "Mandato"
-                  },
-                  {
-                      "id":  "simulator",
-                      "label":  "Laboratório"
-                  },
-                  {
-                      "id":  "tools",
-                      "label":  "Ferramentas"
-                  },
-                  {
-                      "id":  "path",
-                      "label":  "Caminho"
-                  },
-                  {
-                      "id":  "timeline",
-                      "label":  "LINHA DO TEMPO"
-                  },
-                  {
-                      "id":  "articles",
-                      "label":  "Ler"
-                  },
-                  {
-                      "id":  "quiz",
-                      "label":  "Questionário"
-                  },
-                  {
-                      "id":  "chairs",
-                      "label":  "CADEIRAS"
-                  },
-                  {
-                      "id":  "glossary",
-                      "label":  "Termos"
-                  }
-              ],
     "ticker":  [
                    "Fundos Federais 4,00–4,25%",
                    "IORB 4,15%",
@@ -342,24 +300,6 @@ window.FED_LOCALES["pt"] = {
                               "explain":  "Todas as três forças podem levantar o dólar. O significado da política é diferente: taxas dos EUA, fluxos de refúgio ou o próprio problema de outra economia."
                           }
                       ],
-    "dock":  [
-                 {
-                     "id":  "overview",
-                     "label":  "Lar"
-                 },
-                 {
-                     "id":  "simulator",
-                     "label":  "Laboratório"
-                 },
-                 {
-                     "id":  "articles",
-                     "label":  "Ler"
-                 },
-                 {
-                     "id":  "quiz",
-                     "label":  "Questionário"
-                 }
-             ],
     "chairTap":  "Toque em um cartão para ver o que esse mandato deixou para trás",
     "chairsTapHint":  "Abra um cartão para ver as principais opções desse mandato.",
     "simTag":  "LABORATÓRIO DE POLÍTICAS",
@@ -508,7 +448,6 @@ window.FED_LOCALES["pt"] = {
     "sheetClose":  "Fechar",
     "footer":  "Esta página compila fontes públicas para explicar o mandato do Fed, as ferramentas de taxas e o papel do dólar. Os números mudam quando os lançamentos oficiais são atualizados. Nada aqui é investimento, negociação ou aconselhamento jurídico.",
     "sourcesLabel":  "Principais fontes",
-    "sources":  "Os números do painel são atualizados diariamente com base no Fed de Nova York, FRED, BEA, BLS, Fed H.4.1, curva de rendimento do Tesouro dos EUA e cotação do índice público do dólar.",
     "articles":  [
                      {
                          "id":  "ch-fed",
@@ -890,5 +829,365 @@ window.FED_LOCALES["pt"] = {
                  "toolsBalLabel":  "Balanço ({date})",
                  "toolsBalValue":  "US${value} trilhões",
                  "sources":  "Os números do painel são atualizados diariamente com base no Fed de Nova York, FRED, BEA, BLS, Fed H.4.1, curva de rendimento do Tesouro dos EUA e cotação do índice público do dólar. As leituras profundas mantêm o pano de fundo do dia em que foram escritas."
-             }
+             },
+    "pills":  [
+                  {
+                      "id":  "overview",
+                      "label":  "Visão geral"
+                  },
+                  {
+                      "id":  "catalog",
+                      "label":  "Catálogo"
+                  },
+                  {
+                      "id":  "mandate",
+                      "label":  "Política dos EUA"
+                  },
+                  {
+                      "id":  "fx",
+                      "label":  "Moedas"
+                  },
+                  {
+                      "id":  "cbanks",
+                      "label":  "Bancos centrais"
+                  },
+                  {
+                      "id":  "commod",
+                      "label":  "Commodities"
+                  },
+                  {
+                      "id":  "flows",
+                      "label":  "Reservas"
+                  },
+                  {
+                      "id":  "articles",
+                      "label":  "Ler"
+                  },
+                  {
+                      "id":  "quiz",
+                      "label":  "Quiz"
+                  }
+              ],
+    "dock":  [
+                 {
+                     "id":  "overview",
+                     "label":  "Início"
+                 },
+                 {
+                     "id":  "catalog",
+                     "label":  "Catálogo"
+                 },
+                 {
+                     "id":  "flows",
+                     "label":  "Mundo"
+                 },
+                 {
+                     "id":  "articles",
+                     "label":  "Ler"
+                 }
+             ],
+    "catalogTag":  "CATÁLOGO",
+    "catalogTitle":  "Leia primeiro o catálogo e depois abra os detalhes",
+    "catalogDesc":  "A página está dividida em cinco grupos. A primeira é como o Fed decide. A segunda é como o dólar viaja. O terceiro abrange outras moedas, bancos centrais e mercadorias. O quarto contém longas leituras e retratos de cadeiras. A quinta é para verificar o que você aprendeu. Toque em um cartão para pular para lá.",
+    "catalogCards":  [
+                         {
+                             "id":  "mandate",
+                             "img":  "images/boardroom.jpg",
+                             "alt":  "Sala de reuniões do Conselho da Reserva Federal",
+                             "kicker":  "Grupo 1 · Política dos EUA",
+                             "title":  "Mandato, ferramentas, calendário e os pontos",
+                             "body":  "Este grupo permanece dentro da política dos EUA: as metas de inflação e emprego, o corredor de taxas, o balanço, o calendário de reuniões e as projeções de taxas de 2027 dos funcionários."
+                         },
+                         {
+                             "id":  "path",
+                             "img":  "images/hero-eccles.jpg",
+                             "alt":  "O Edifício Eccles em Washington",
+                             "kicker":  "Grupo 2 · Trajetória do dólar",
+                             "title":  "Como uma mudança de taxa atinge moedas e notas",
+                             "body":  "Comece pela taxa de fundos federais e siga os custos de financiamento, o dólar, os preços de importação e o fluxo de caixa das famílias. A linha do tempo coloca essas etapas em ordem."
+                         },
+                         {
+                             "id":  "world",
+                             "img":  "images/world-map.jpg",
+                             "alt":  "Um mapa mundial em tábuas de madeira",
+                             "kicker":  "Grupo 3 · Visão geral do mundo",
+                             "title":  "Taxas de câmbio, outros bancos centrais, petróleo, alimentos e reservas",
+                             "body":  "Leitores fora dos Estados Unidos geralmente acompanham sua própria moeda, fatura de importação e condições de financiamento. Este grupo separa câmbio, taxas diretoras, preços de commodities e ações de reserva."
+                         },
+                         {
+                             "id":  "articles",
+                             "img":  "images/fomc-2026.jpg",
+                             "alt":  "Uma reunião do Comitê Federal de Mercado Aberto",
+                             "kicker":  "Grupo 4 · Lê e arquiva",
+                             "title":  "Longas leituras de notícias e ex-presidentes",
+                             "body":  "As longas leituras revelam as notícias políticas da semana. Os cartões dos presidentes comparam como diferentes termos comunicaram e lidaram com crises."
+                         },
+                         {
+                             "id":  "quiz",
+                             "img":  "images/eccles-eagle.jpg",
+                             "alt":  "Relevo da águia no Edifício Eccles",
+                             "kicker":  "Grupo 5 · Verifique você mesmo",
+                             "title":  "Lista de verificação, questionário e glossário",
+                             "body":  "Após a leitura, use a lista de verificação e depois o questionário. Os termos do glossário dourado abrem uma nota em linguagem simples."
+                         }
+                     ],
+    "worldTag":  "VISÃO GERAL MUNDIAL",
+    "worldTitle":  "Quando o Fed se move, os livros contábeis em todo o mundo também mudam",
+    "worldDesc":  "O dólar é uma moeda comum para importações, empréstimos e reservas em muitos países. Uma alteração nas taxas dos EUA pode alterar as taxas de câmbio, as escolhas de outros bancos centrais e os preços em dólares do petróleo, dos alimentos e do ouro. As seções abaixo mantêm esses tópicos separados. As figuras são datadas e destinadas ao aprendizado.",
+    "worldAlt":  "Um mapa-múndi em tábuas de madeira, usado para o catálogo de relógios mundiais",
+    "worldCards":  [
+                       {
+                           "kicker":  "FX",
+                           "title":  "Quantos dólares uma unidade da moeda local compra",
+                           "body":  "Muitos contratos de energia e alimentos são cotados em dólares. Se a moeda local enfraquecer, a mesma carga custará mais no país."
+                       },
+                       {
+                           "kicker":  "Bancos centrais",
+                           "title":  "Outras taxas não precisam seguir o Fed",
+                           "body":  "A Europa, o Japão, a Grã-Bretanha, a China e a Malásia enfrentam cada um a sua própria inflação e crescimento. Mudanças nas diferenças entre taxas afetam onde o dinheiro fica."
+                       },
+                       {
+                           "kicker":  "Mercadorias",
+                           "title":  "Petróleo e alimentos reescrevem primeiro a lei de importação",
+                           "body":  "O petróleo bruto, o trigo e o ouro são cotados em dólares. Quando o dólar sobe, um país importador pode sentir a pressão mesmo que o próprio preço da mercadoria se mantenha inalterado."
+                       },
+                       {
+                           "kicker":  "Fluxos",
+                           "title":  "Os mercados emergentes sentem o dólar mais acentuadamente",
+                           "body":  "Se a dívida for em dólares, um dólar mais forte aumenta o custo local de reembolso. As ações de reserva mostram quanta poupança oficial ainda existe em dólares."
+                       }
+                   ],
+    "fxTag":  "MOEDAS",
+    "fxTitle":  "Principais moedas em relação ao dólar, utilizando taxas de referência oficiais",
+    "fxDesc":  "A tabela utiliza a versão H.10 do Fed de 28 de dezembro de 2026. O último dia de negociação cotado é 24 de dezembro. O euro, a libra esterlina e o dólar australiano são apresentados como dólares americanos por unidade estrangeira. Os demais são moeda estrangeira por dólar norte-americano. Estas são taxas de compra ao meio-dia em Nova York, e não preços comerciais em tempo real.",
+    "fxAlt":  "Uma pilha de notas de vários países",
+    "fxNote":  "Fonte: Federal Reserve H.10, divulgado em 28 de dezembro de 2026, cotações para 24 de dezembro de 2026. A liquidez nas férias é escassa, portanto os níveis são apenas para estudo.",
+    "fxRows":  [
+                   {
+                       "pair":  "Euro EUR",
+                       "value":  "1,0711 USD",
+                       "note":  "Dólares americanos por euro. Quando o índice do dólar sobe, o euro é geralmente o primeiro cheque cruzado."
+                   },
+                   {
+                       "pair":  "Libra GBP",
+                       "value":  "1,2801 USD",
+                       "note":  "Dólares americanos por libra. Mesmo que o Banco de Inglaterra se mantenha, a libra ainda se move com o dólar global."
+                   },
+                   {
+                       "pair":  "dólar australiano AUD",
+                       "value":  "0,6525 USD",
+                       "note":  "Dólares americanos por dólar australiano. A moeda de um exportador de commodities, frequentemente usada como indicador de risco."
+                   },
+                   {
+                       "pair":  "Iene JPY",
+                       "value":  "161.83",
+                       "note":  "Iene por dólar americano. As taxas japonesas permanecem abaixo das taxas dos EUA, portanto a diferença faz parte do cenário do iene."
+                   },
+                   {
+                       "pair":  "Renminbi CNY",
+                       "value":  "6.6785",
+                       "note":  "Yuan por dólar americano. Uma cruz comum para o comércio da China e as cadeias de abastecimento asiáticas."
+                   },
+                   {
+                       "pair":  "Ringgit MYR",
+                       "value":  "4.1563",
+                       "note":  "Ringgit por dólar americano. Este preço alimenta os custos locais quando a Malásia importa energia e produtos eletrónicos."
+                   },
+                   {
+                       "pair":  "Rupia indiana INR",
+                       "value":  "92.84",
+                       "note":  "Rúpias por dólar americano. A Índia importa uma grande parte do seu petróleo bruto, pelo que o dólar e o petróleo chegam juntos."
+                   },
+                   {
+                       "pair":  "Coreano ganhou KRW",
+                       "value":  "1,333.06",
+                       "note":  "Ganhou por dólar americano. Uma economia exportadora que é sensível ao financiamento em dólares e à procura mundial."
+                   },
+                   {
+                       "pair":  "Dólar de Singapura SGD",
+                       "value":  "1.2983",
+                       "note":  "Dólares de Cingapura por dólar americano. Uma cruz regional de comércio e financiamento."
+                   },
+                   {
+                       "pair":  "Baht tailandês THB",
+                       "value":  "33.91",
+                       "note":  "Baht por dólar americano. As receitas do turismo e das exportações ainda regressam ao poder de compra local."
+                   },
+                   {
+                       "pair":  "Peso mexicano MXN",
+                       "value":  "19.849",
+                       "note":  "Pesos por dólar americano. As cadeias de abastecimento norte-americanas tornam o peso sensível às taxas e às notícias políticas dos EUA."
+                   },
+                   {
+                       "pair":  "Real brasileiro BRL",
+                       "value":  "5.6487",
+                       "note":  "Reais por dólar americano. Muitas vezes visto como um indicador dos fluxos dos mercados emergentes."
+                   }
+               ],
+    "cbankTag":  "OUTROS BANCOS CENTRAIS",
+    "cbankTitle":  "Outros bancos centrais ainda estão no seu próprio caminho",
+    "cbankDesc":  "O Fed define as taxas dos EUA. Não define o de mais ninguém. Alinhar vários bancos centrais é uma forma de ver as disparidades nas taxas, e não uma classificação de quem está certo. Mandatos, ferramentas e datas de reuniões são diferentes.",
+    "cbankAltA":  "O rio Tâmisa e a Tower Bridge em Londres",
+    "cbankAltB":  "Uma cena noturna de rua em Tóquio",
+    "cbankNote":  "As taxas vêm de cada banco central ou de seu editor autorizado. A faixa do Fed é da decisão de 9 de dezembro de 2026. A tabela é para comparação, não uma previsão do próximo movimento.",
+    "cbankRows":  [
+                      {
+                          "name":  "Reserva Federal · meta de fundos",
+                          "rate":  "4.00–4.25%",
+                          "note":  "Aumentado em 25 pb em 9 de dezembro de 2026. A próxima reunião será de 26 a 27 de janeiro de 2027."
+                      },
+                      {
+                          "name":  "BCE · taxa da facilidade permanente de depósito",
+                          "rate":  "2.75%",
+                          "note":  "Aumentada em 25 pb em 17 de dezembro de 2026, com efeitos a partir de 23 de dezembro. A taxa principal de refinanciamento é de 2,90%."
+                      },
+                      {
+                          "name":  "Banco do Japão · diretriz para taxas de chamadas overnight",
+                          "rate":  "Cerca de 1,50%",
+                          "note":  "Criado em 18 de dezembro de 2026 por 7 votos a 2, a partir de 21 de dezembro. A próxima reunião será de 21 a 22 de janeiro de 2027."
+                      },
+                      {
+                          "name":  "Banco da Inglaterra · Taxa Bancária",
+                          "rate":  "4.00%",
+                          "note":  "Deixado inalterado em 17 de dezembro de 2026 por 5–4 votos. Quatro membros queriam 4,25%. A próxima decisão é 4 de fevereiro de 2027."
+                      },
+                      {
+                          "name":  "PBOC · LPR de 1 ano",
+                          "rate":  "3.00%",
+                          "note":  "Publicado em 21 de dezembro de 2026. O LPR para maiores de 5 anos é de 3,50%. A LPR é uma referência de preços de empréstimos e não o mesmo objeto que uma taxa diretora overnight."
+                      },
+                      {
+                          "name":  "Banco Negara Malásia · taxa diretora overnight",
+                          "rate":  "2.75%",
+                          "note":  "Deixado inalterado em 5 de novembro de 2026. A próxima data de decisão é 21 de janeiro de 2027."
+                      }
+                  ],
+    "commodTag":  "PETRÓLEO, ALIMENTOS, OURO",
+    "commodTitle":  "Como o petróleo, os alimentos e o ouro reescrevem uma lei de importação",
+    "commodDesc":  "A maioria das commodities é cotada em dólares. Um país importador tem de observar dois preços: o preço em dólares do bem e quantos dólares a moeda local pode comprar. O ouro também é mantido como reserva e ativo de refúgio, e se movimenta com as taxas e o dólar. Os números abaixo são estatísticas públicas e não cotações de negociação.",
+    "commodAltA":  "Uma refinaria e um navio-tanque ao lado de um porto, para importação de energia",
+    "commodAltB":  "Uma pilha de grãos de trigo, pelos preços dos alimentos",
+    "commodAltC":  "Close-up de barras de ouro, para reservas e demanda por refúgio",
+    "commodNote":  "Brent é o preço à vista FRED Europe Brent, última observação de 22 de dezembro de 2026. Trigo é o preço mensal global do trigo FRED para novembro de 2026. O preço da onça de ouro em tempo real foi deixado de fora porque uma série diária oficial atual não estava disponível para citação direta.",
+    "commodCards":  [
+                        {
+                            "kicker":  "Brent bruto",
+                            "value":  "US$ 93,05/barril",
+                            "note":  "FRED, 22 de dezembro de 2026. A energia ainda é a maior rubrica nas contas de importação de muitos países."
+                        },
+                        {
+                            "kicker":  "Trigo global",
+                            "value":  "US$ 196,35/tonelada",
+                            "note":  "Preço mensal FRED, Novembro de 2026. Um preço mais baixo dos cereais alivia a pressão sobre a importação de alimentos, mas uma moeda mais fraca pode aumentar novamente o custo local."
+                        },
+                        {
+                            "kicker":  "Ouro",
+                            "value":  "Observe o dólar e as taxas reais",
+                            "note":  "O ouro muitas vezes se move na direção oposta ao dólar e aos rendimentos reais dos EUA. Os bancos centrais também o detêm, mas não faz parte das participações monetárias do FMI nas reservas cambiais."
+                        }
+                    ],
+    "importCards":  [
+                        {
+                            "kicker":  "Como a conta é construída",
+                            "title":  "Preço do dólar vezes a taxa de câmbio",
+                            "body":  "Se o barril ainda custar 93 dólares e a moeda local cair 10% em relação ao dólar, o custo em moeda local aumentará cerca de 10% antes do frete e dos impostos. Um dólar mais forte pode, por si só, apertar as finanças de um importador."
+                        },
+                        {
+                            "kicker":  "Quem sente primeiro",
+                            "title":  "Importadores de energia e alimentos",
+                            "body":  "Japão, Índia, Coreia e muitos mercados emergentes importam petróleo bruto. Os preços do trigo alimentam a inflação da farinha, da ração e dos alimentos. Os exportadores podem ganhar mais com preços mais elevados, mas uma moeda nacional mais forte pode devolver parte desse valor."
+                        },
+                        {
+                            "kicker":  "A ligação do Fed",
+                            "title":  "Uma caminhada nos EUA pode chegar à prateleira da loja",
+                            "body":  "Taxas mais altas nos EUA geralmente viajam com um dólar mais forte. Outros países podem enfrentar custos de importação mais elevados, mesmo que não aumentem. É por isso que os leitores globais observam tanto o Fed como a moeda nacional."
+                        }
+                    ],
+    "flowsTag":  "FLUXOS E RESERVAS",
+    "flowsTitle":  "Dinheiro dos mercados emergentes e onde ficam as reservas oficiais",
+    "flowsDesc":  "Quando o dólar se fortalece, os mercados emergentes com dívida em dólares precisam de mais moeda local para pagar, e alguns investidores trazem dinheiro de volta para os activos dos EUA. O índice H.10 do dólar dos mercados emergentes da Fed acompanha o dólar face a um cabaz de moedas dos mercados emergentes.",
+    "flowsAlt":  "Um terminal de contentores, utilizado para o comércio mundial e fluxos transfronteiriços",
+    "flowsNote":  "Os índices do dólar são do Fed H.10 em 24 de dezembro de 2026. As ações de reserva são do comunicado COFER do FMI de dezembro de 2026, cobrindo o terceiro trimestre de 2026. As alterações nas ações incluem a avaliação da taxa de câmbio e não são uma contagem no mesmo dia das compras ou vendas do banco central.",
+    "flowsCards":  [
+                       {
+                           "kicker":  "Índice do dólar EME",
+                           "title":  "133.79",
+                           "body":  "Fed H.10, 24 de dezembro de 2026, janeiro de 2006 = 100. Um índice mais alto significa que o dólar está mais forte em relação às moedas dos mercados emergentes como um grupo."
+                       },
+                       {
+                           "kicker":  "Índice amplo do dólar",
+                           "title":  "125.37",
+                           "body":  "O índice amplo do dólar no mesmo dia. Abrange um conjunto mais amplo de parceiros comerciais e é útil junto com o índice de mercados emergentes."
+                       },
+                       {
+                           "kicker":  "Pressão da dívida",
+                           "title":  "Dívida em dólar fica mais pesada",
+                           "body":  "Se o rendimento for na moeda local e a dívida for em dólares, uma moeda local mais fraca aumenta o encargo do reembolso. Isso é diferente de uma hipoteca residencial nos EUA."
+                       },
+                       {
+                           "kicker":  "Fluxos",
+                           "title":  "Diferenças nas taxas atraem poupanças",
+                           "body":  "Quando as taxas curtas dos EUA são mais altas, algumas poupanças permanecem em ativos em dólares. Os mercados emergentes que pretendem uma moeda mais estável enfrentam muitas vezes uma escolha mais difícil entre crescimento e taxas."
+                       }
+                   ],
+    "reserveTag":  "AÇÕES DE RESERVA",
+    "reserveTitle":  "Ações monetárias de reservas alocadas, terceiro trimestre de 2026",
+    "reserveDesc":  "O FMI monitoriza quais as moedas que os bancos centrais detêm nas reservas cambiais. O dólar ainda é a maior fatia, mas é inferior ao de uma década atrás. Uma percentagem mais baixa pode resultar da valorização ou de uma alteração no mix de reservas, e estas duas histórias devem ser lidas separadamente.",
+    "reserveRows":  [
+                        {
+                            "label":  "dólar americano",
+                            "value":  "56.33%",
+                            "share":  56.33
+                        },
+                        {
+                            "label":  "Euro",
+                            "value":  "20.60%",
+                            "share":  20.60
+                        },
+                        {
+                            "label":  "Iene japonês",
+                            "value":  "5.50%",
+                            "share":  5.50
+                        },
+                        {
+                            "label":  "Libra esterlina",
+                            "value":  "4.67%",
+                            "share":  4.67
+                        },
+                        {
+                            "label":  "Renminbi",
+                            "value":  "2.06%",
+                            "share":  2.06
+                        }
+                    ],
+    "datesTag":  "JANEIRO DE 2027",
+    "datesTitle":  "Datas a serem mantidas na abertura de 2027",
+    "datesDesc":  "Os mercados mundiais não esperam apenas pela Fed. Janeiro traz uma fixação da taxa de juro dos empréstimos, decisões dos bancos centrais asiáticos e a reunião de política dos EUA. As datas seguem o calendário publicado de cada instituição e ainda podem sofrer alterações.",
+    "datesRows":  [
+                      [
+                          "Por volta de 20 de janeiro de 2027",
+                          "A China publica o LPR daquele mês. Se a divulgação habitual do 20º dia for ajustada, o aviso oficial prevalecerá."
+                      ],
+                      [
+                          "21 de janeiro de 2027",
+                          "O Banco Negara Malaysia anuncia sua decisão sobre a taxa diretora overnight."
+                      ],
+                      [
+                          "21–22 de janeiro de 2027",
+                          "Reunião de política monetária do Banco do Japão."
+                      ],
+                      [
+                          "26–27 de janeiro de 2027",
+                          "Reunião do FOMC, com conferência de imprensa."
+                      ],
+                      [
+                          "4 de fevereiro de 2027",
+                          "Decisão sobre a taxa bancária do Banco da Inglaterra."
+                      ],
+                      [
+                          "Texto oficial ainda pendente",
+                          "A ata da reunião de 8 a 9 de dezembro de 2026 foi agendada para as 14h. Horário do Leste, em 30 de dezembro. Até que federalreserve.gov publique o texto, uma paráfrase não substitui a ata."
+                      ]
+                  ],
+    "sources":  "Os números do painel são atualizados diariamente com base no Fed de Nova York, FRED, BEA, BLS, Fed H.4.1, curva de rendimento do Tesouro dos EUA e cotação do índice público do dólar. As seções de observação mundial também usam taxas de câmbio H.10 do Fed, preços de commodities FRED, decisões publicadas do banco central e ações de reserva COFER do FMI. As leituras profundas mantêm o pano de fundo do dia em que foram escritas."
 };

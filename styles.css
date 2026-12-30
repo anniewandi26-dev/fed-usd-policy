@@ -1127,9 +1127,18 @@ img {
   color: var(--gold);
 }
 
+#catalog,
 #mandate,
 #simulator,
 #tools,
+#calendar,
+#sep,
+#world,
+#fx,
+#cbanks,
+#commod,
+#flows,
+#dates,
 #path,
 #timeline,
 #checklist,
@@ -1139,6 +1148,146 @@ img {
 #articles,
 .article-card {
   scroll-margin-top: 118px;
+}
+
+.catalog-grid,
+.watch-grid,
+.commod-grid {
+  display: grid;
+  gap: 10px;
+}
+
+.catalog-card,
+.watch-card,
+.commod-card,
+.fx-row,
+.bank-card,
+.import-card {
+  background: var(--bg-shell);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  color: inherit;
+  text-align: left;
+}
+
+.catalog-card {
+  display: block;
+  width: 100%;
+  padding: 0;
+  cursor: pointer;
+}
+
+.catalog-card img,
+.section-photo img,
+.photo-pair img {
+  width: 100%;
+  height: 132px;
+  object-fit: cover;
+}
+
+.catalog-copy,
+.watch-card,
+.commod-card,
+.bank-card,
+.import-card,
+.fx-row {
+  padding: 12px;
+}
+
+.catalog-kicker,
+.watch-kicker,
+.fx-pair,
+.bank-name {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  color: var(--gold);
+}
+
+.catalog-title,
+.watch-title,
+.commod-value,
+.fx-value,
+.bank-rate {
+  display: block;
+  margin-top: 4px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.catalog-body,
+.watch-body,
+.commod-note,
+.fx-note,
+.bank-note,
+.import-body {
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+.section-photo,
+.photo-pair {
+  margin: -16px -16px 14px;
+}
+
+.section-photo-follow {
+  margin: 0 -16px 14px;
+}
+
+.photo-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+}
+
+.photo-pair img {
+  height: 118px;
+}
+
+.fx-list,
+.bank-list,
+.import-list {
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.fx-row,
+.bank-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px 12px;
+  align-items: start;
+}
+
+.fx-value,
+.bank-rate {
+  margin-top: 0;
+  color: var(--gold);
+  white-space: nowrap;
+}
+
+.fx-note,
+.bank-note {
+  grid-column: 1 / -1;
+  margin-top: 0;
+}
+
+.reserve-row .bar-fill {
+  background: var(--gold);
+}
+
+html.is-rtl .catalog-card,
+html.is-rtl .watch-card,
+html.is-rtl .commod-card,
+html.is-rtl .fx-row,
+html.is-rtl .bank-card,
+html.is-rtl .import-card {
+  text-align: right;
 }
 
 html.i18n-pending .app-shell,

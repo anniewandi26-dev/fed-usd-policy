@@ -48,48 +48,6 @@ window.FED_LOCALES["fil"] = {
                        "tone":  "muted"
                    }
                ],
-    "pills":  [
-                  {
-                      "id":  "overview",
-                      "label":  "Pangkalahatang-ideya"
-                  },
-                  {
-                      "id":  "mandate",
-                      "label":  "Utos"
-                  },
-                  {
-                      "id":  "simulator",
-                      "label":  "Lab"
-                  },
-                  {
-                      "id":  "tools",
-                      "label":  "Mga gamit"
-                  },
-                  {
-                      "id":  "path",
-                      "label":  "Daan"
-                  },
-                  {
-                      "id":  "timeline",
-                      "label":  "TIMELINE"
-                  },
-                  {
-                      "id":  "articles",
-                      "label":  "Basahin"
-                  },
-                  {
-                      "id":  "quiz",
-                      "label":  "Pagsusulit"
-                  },
-                  {
-                      "id":  "chairs",
-                      "label":  "MGA upuan"
-                  },
-                  {
-                      "id":  "glossary",
-                      "label":  "Mga tuntunin"
-                  }
-              ],
     "ticker":  [
                    "Mga pondo ng Fed 4.00–4.25%",
                    "IORB 4.15%",
@@ -342,24 +300,6 @@ window.FED_LOCALES["fil"] = {
                               "explain":  "Lahat ng tatlong pwersa ay kayang iangat ang dolyar. Magkaiba ang kahulugan ng patakaran: U.S. rates, haven flows, o sariling problema ng ibang ekonomiya."
                           }
                       ],
-    "dock":  [
-                 {
-                     "id":  "overview",
-                     "label":  "Bahay"
-                 },
-                 {
-                     "id":  "simulator",
-                     "label":  "Lab"
-                 },
-                 {
-                     "id":  "articles",
-                     "label":  "Basahin"
-                 },
-                 {
-                     "id":  "quiz",
-                     "label":  "Pagsusulit"
-                 }
-             ],
     "chairTap":  "Mag-tap ng card para sa kung ano ang naiwan sa panunungkulan na iyon",
     "chairsTapHint":  "Magbukas ng card para makita ang mga pangunahing pagpipilian ng panunungkulan na iyon.",
     "simTag":  "POLICY LAB",
@@ -508,7 +448,6 @@ window.FED_LOCALES["fil"] = {
     "sheetClose":  "Isara",
     "footer":  "Ang pahinang ito ay nagsasama-sama ng mga pampublikong mapagkukunan upang ipaliwanag ang utos ng Fed, mga tool sa pag-rate, at ang papel ng dolyar. Nagbabago ang mga numero kapag nag-update ng opisyal na paglabas. Wala dito ang pamumuhunan, pangangalakal, o legal na payo.",
     "sourcesLabel":  "Pangunahing pinagmumulan",
-    "sources":  "Ang mga numero ng dashboard ay nagre-refresh araw-araw mula sa New York Fed, FRED, BEA, BLS, Fed H.4.1, U.S. Treasury yield curve, at isang pampublikong dollar-index quote.",
     "articles":  [
                      {
                          "id":  "ch-fed",
@@ -890,5 +829,365 @@ window.FED_LOCALES["fil"] = {
                  "toolsBalLabel":  "Balanse sheet ({date})",
                  "toolsBalValue":  "${value} trilyon",
                  "sources":  "Ang mga numero ng dashboard ay nagre-refresh araw-araw mula sa New York Fed, FRED, BEA, BLS, Fed H.4.1, U.S. Treasury yield curve, at isang pampublikong dollar-index quote. Ang mga malalim na pagbabasa ay nagpapanatili sa backdrop ng araw na isinulat ang mga ito."
-             }
+             },
+    "pills":  [
+                  {
+                      "id":  "overview",
+                      "label":  "Pangkalahatan"
+                  },
+                  {
+                      "id":  "catalog",
+                      "label":  "Talaan"
+                  },
+                  {
+                      "id":  "mandate",
+                      "label":  "Patakaran ng US"
+                  },
+                  {
+                      "id":  "fx",
+                      "label":  "Mga pera"
+                  },
+                  {
+                      "id":  "cbanks",
+                      "label":  "Bangko sentral"
+                  },
+                  {
+                      "id":  "commod",
+                      "label":  "Kalakal"
+                  },
+                  {
+                      "id":  "flows",
+                      "label":  "Reserba"
+                  },
+                  {
+                      "id":  "articles",
+                      "label":  "Basahin"
+                  },
+                  {
+                      "id":  "quiz",
+                      "label":  "Pagsusulit"
+                  }
+              ],
+    "dock":  [
+                 {
+                     "id":  "overview",
+                     "label":  "Tahanan"
+                 },
+                 {
+                     "id":  "catalog",
+                     "label":  "Talaan"
+                 },
+                 {
+                     "id":  "flows",
+                     "label":  "Daigdig"
+                 },
+                 {
+                     "id":  "articles",
+                     "label":  "Basahin"
+                 }
+             ],
+    "catalogTag":  "CATALOG",
+    "catalogTitle":  "Basahin muna ayon sa catalog, pagkatapos ay buksan ang mga detalye",
+    "catalogDesc":  "Ang pahina ay nahahati sa limang pangkat. Ang una ay kung paano nagpasya ang Fed. Ang pangalawa ay kung paano naglalakbay ang dolyar. Ang pangatlo ay sumasaklaw sa iba pang mga pera, mga sentral na bangko, at mga kalakal. Ang pang-apat ay may hawak na mahabang pagbabasa at mga larawan ng upuan. Ang panglima ay para sa pagsuri sa iyong natutunan. Mag-tap ng card para tumalon doon.",
+    "catalogCards":  [
+                         {
+                             "id":  "mandate",
+                             "img":  "images/boardroom.jpg",
+                             "alt":  "Silid ng pulong ng Federal Reserve Board",
+                             "kicker":  "Pangkat 1 · Patakaran ng U.S",
+                             "title":  "Utos, mga kasangkapan, kalendaryo, at mga tuldok",
+                             "body":  "Ang grupong ito ay nananatili sa loob ng patakaran ng U.S.: ang inflation at mga layunin sa trabaho, ang rate ng koridor, ang balanse, ang kalendaryo ng pagpupulong, at ang 2027 rate projection ng mga opisyal."
+                         },
+                         {
+                             "id":  "path",
+                             "img":  "images/hero-eccles.jpg",
+                             "alt":  "Ang Eccles Building sa Washington",
+                             "kicker":  "Pangkat 2 · Dollar path",
+                             "title":  "Paano naaabot ng pagbabago sa rate ang mga currency at bill",
+                             "body":  "Magsimula sa rate ng pederal na pondo at sundin ang mga gastos sa pagpopondo, dolyar, presyo ng pag-import, at daloy ng pera ng sambahayan. Inaayos ng timeline ang mga hakbang na iyon."
+                         },
+                         {
+                             "id":  "world",
+                             "img":  "images/world-map.jpg",
+                             "alt":  "Isang mapa ng mundo sa mga kahoy na tabla",
+                             "kicker":  "Pangkat 3 · Pangkalahatang-ideya ng mundo",
+                             "title":  "Mga halaga ng palitan, iba pang mga sentral na bangko, langis, pagkain, at mga reserba",
+                             "body":  "Ang mga mambabasa sa labas ng Estados Unidos ay karaniwang nanonood ng kanilang sariling pera, pag-import ng bill, at mga kondisyon ng pagpopondo. Ang pangkat na ito ay naghihiwalay sa FX, mga rate ng patakaran, mga presyo ng kalakal, at mga bahagi ng reserba."
+                         },
+                         {
+                             "id":  "articles",
+                             "img":  "images/fomc-2026.jpg",
+                             "alt":  "Isang pulong ng Federal Open Market Committee",
+                             "kicker":  "Pangkat 4 · Pagbasa at pag-archive",
+                             "title":  "Mahabang balitang binabasa at dating upuan",
+                             "body":  "Ang mga mahabang pagbabasa ay i-unpack ang balita sa patakaran ng linggo. Inihahambing ng mga chair card kung paano nakipag-ugnayan at pinangangasiwaan ng iba\u0027t ibang termino ang mga krisis."
+                         },
+                         {
+                             "id":  "quiz",
+                             "img":  "images/eccles-eagle.jpg",
+                             "alt":  "Eagle relief sa Eccles Building",
+                             "kicker":  "Pangkat 5 · Suriin ang iyong sarili",
+                             "title":  "Checklist, pagsusulit, at glossary",
+                             "body":  "Pagkatapos basahin, gamitin ang checklist, pagkatapos ay ang pagsusulit. Ang mga gintong glossary na termino ay nagbubukas ng isang payak na tala sa wika."
+                         }
+                     ],
+    "worldTag":  "PANGKALAHATANG-IDEYA NG MUNDO",
+    "worldTitle":  "Kapag lumipat ang Fed, nagbabago rin ang mga ledger sa buong mundo",
+    "worldDesc":  "Ang dolyar ay isang karaniwang pera para sa mga pag-import, paghiram, at mga reserba sa maraming bansa. Maaaring ilipat ng pagbabago sa mga rate ng U.S. ang mga halaga ng palitan, mga pagpipilian ng iba pang mga sentral na bangko, at ang mga presyo ng dolyar ng langis, pagkain, at ginto. Ang mga seksyon sa ibaba ay nagpapanatili sa mga paksang iyon. Ang mga numero ay napetsahan at para sa pag-aaral.",
+    "worldAlt":  "Isang mapa ng mundo sa mga tabla na gawa sa kahoy, na ginagamit para sa catalog ng world-watch",
+    "worldCards":  [
+                       {
+                           "kicker":  "FX",
+                           "title":  "Ilang dolyar ang binibili ng isang yunit ng lokal na pera",
+                           "body":  "Maraming mga kontrata sa enerhiya at pagkain ang nakapresyo sa dolyar. Kung humina ang lokal na pera, mas malaki ang halaga ng parehong kargamento sa bahay."
+                       },
+                       {
+                           "kicker":  "Mga sentral na bangko",
+                           "title":  "Ang ibang mga rate ay hindi kailangang sundin ang Fed",
+                           "body":  "Ang Europa, Japan, Britain, China, at Malaysia ay nahaharap sa kanilang sariling inflation at paglago. Ang mga pagbabago sa mga gaps sa rate ay nakakaapekto sa kung saan nananatili ang pera."
+                       },
+                       {
+                           "kicker":  "Mga kalakal",
+                           "title":  "Muling isulat ng langis at pagkain ang singil sa pag-import",
+                           "body":  "Ang krudo, trigo, at ginto ay sinipi sa dolyar. Kapag tumaas ang dolyar, mararamdaman ng isang bansang nag-aangkat ang pagpisil kahit na ang mismong presyo ng bilihin ay hindi nagbabago."
+                       },
+                       {
+                           "kicker":  "dumadaloy",
+                           "title":  "Mas matindi ang pakiramdam ng mga umuusbong na merkado sa dolyar",
+                           "body":  "Kung ang utang ay nasa dolyar, ang mas malakas na dolyar ay nagpapataas ng lokal na halaga ng pagbabayad. Ang mga reserbang bahagi ay nagpapakita kung gaano karaming opisyal na ipon ang nasa dolyar."
+                       }
+                   ],
+    "fxTag":  "MGA PERA",
+    "fxTitle":  "Mga pangunahing pera laban sa dolyar, gamit ang mga opisyal na rate ng sanggunian",
+    "fxDesc":  "Ginagamit ng talahanayan ang paglabas ng Fed H.10 noong Disyembre 28, 2026. Ang pinakahuling naka-quote na araw ng kalakalan ay Disyembre 24. Ang Euro, sterling, at ang Australian dollar ay ipinapakita bilang U.S. dollars bawat dayuhang yunit. Ang iba ay foreign currency sa bawat U.S. dollar. Ito ay mga rate ng pagbili ng tanghali sa New York, hindi ang mga live na presyo ng kalakalan.",
+    "fxAlt":  "Isang tumpok ng mga banknotes mula sa ilang bansa",
+    "fxNote":  "Pinagmulan: Federal Reserve H.10, inilabas noong Disyembre 28, 2026, mga panipi para sa Disyembre 24, 2026. Ang liquidity ng holiday ay manipis, kaya ang mga antas ay para sa pag-aaral lamang.",
+    "fxRows":  [
+                   {
+                       "pair":  "Euro EUR",
+                       "value":  "1.0711 USD",
+                       "note":  "U.S. dollars bawat euro. Kapag ang dollar index ay tumaas, ang euro ay karaniwang ang unang cross people check."
+                   },
+                   {
+                       "pair":  "Pound GBP",
+                       "value":  "1.2801 USD",
+                       "note":  "U.S. dollars bawat libra. Kahit na hawak ng Bank of England, gumagalaw pa rin ang sterling sa pandaigdigang dolyar."
+                   },
+                   {
+                       "pair":  "Australian dollar AUD",
+                       "value":  "0.6525 USD",
+                       "note":  "U.S. dollars bawat Australian dollar. Ang pera ng isang commodity exporter, kadalasang ginagamit bilang panukat ng panganib."
+                   },
+                   {
+                       "pair":  "Yen JPY",
+                       "value":  "161.83",
+                       "note":  "Yen kada U.S. dollar. Ang mga rate ng Hapon ay nananatiling mas mababa sa mga rate ng U.S., kaya ang agwat ay bahagi ng backdrop ng yen."
+                   },
+                   {
+                       "pair":  "Renminbi CNY",
+                       "value":  "6.6785",
+                       "note":  "Yuan kada U.S. dollar. Isang karaniwang krus para sa kalakalan ng China at mga supply chain ng Asya."
+                   },
+                   {
+                       "pair":  "Ringgit MYR",
+                       "value":  "4.1563",
+                       "note":  "Ringgit kada U.S. dollar. Ang presyong ito ay nagpapakain sa mga lokal na gastos kapag ang Malaysia ay nag-import ng enerhiya at electronics."
+                   },
+                   {
+                       "pair":  "Indian rupee INR",
+                       "value":  "92.84",
+                       "note":  "Mga Rupee kada U.S. dollar. Ang India ay nag-import ng malaking bahagi ng krudo nito, kaya ang dolyar at langis ay magkakasama."
+                   },
+                   {
+                       "pair":  "Korean won KRW",
+                       "value":  "1,333.06",
+                       "note":  "Nanalo sa bawat dolyar ng U.S. Isang ekonomiyang pang-export na sensitibo sa pagpopondo ng dolyar at pangangailangan sa mundo."
+                   },
+                   {
+                       "pair":  "Singapore dollar SGD",
+                       "value":  "1.2983",
+                       "note":  "Singapore dollars kada U.S. dollar. Isang rehiyonal na kalakalan at pagpopondo cross."
+                   },
+                   {
+                       "pair":  "Thai baht THB",
+                       "value":  "33.91",
+                       "note":  "Baht bawat U.S. dollar. Ang kita ng turismo at pag-export ay bumabalik pa rin sa lokal na kapangyarihan sa pagbili."
+                   },
+                   {
+                       "pair":  "Mexican piso MXN",
+                       "value":  "19.849",
+                       "note":  "Mga piso sa bawat dolyar ng U.S. Ginagawa ng mga supply chain sa Hilagang Amerika ang piso na sensitibo sa mga rate ng U.S. at balita sa patakaran."
+                   },
+                   {
+                       "pair":  "Brazilian real BRL",
+                       "value":  "5.6487",
+                       "note":  "Reais kada U.S. dollar. Madalas na pinapanood bilang isang sukatan ng mga umuusbong na daloy ng merkado."
+                   }
+               ],
+    "cbankTag":  "IBA PANG SENTRAL NA BANGKO",
+    "cbankTitle":  "Ang ibang mga sentral na bangko ay nasa kanilang sariling mga landas",
+    "cbankDesc":  "Itinatakda ng Fed ang mga rate ng U.S. Hindi ito nagtatakda ng iba. Ang pag-linya ng ilang sentral na bangko ay isang paraan upang makita ang mga gaps sa rate, hindi isang pagraranggo kung sino ang tama. Magkaiba ang mga utos, kasangkapan, at petsa ng pagpupulong.",
+    "cbankAltA":  "Ang River Thames at Tower Bridge sa London",
+    "cbankAltB":  "Isang eksena sa kalye sa gabi sa Tokyo",
+    "cbankNote":  "Nagmumula ang mga rate sa bawat sentral na bangko o sa awtorisadong publisher nito. Ang hanay ng Fed ay mula sa 9 Dis 2026 na desisyon. Ang talahanayan ay para sa paghahambing, hindi isang pagtataya ng susunod na hakbang.",
+    "cbankRows":  [
+                      {
+                          "name":  "Federal Reserve · target ng pondo",
+                          "rate":  "4.00–4.25%",
+                          "note":  "Tumaas ng 25 bp noong 9 Dis 2026. Ang susunod na pagpupulong ay 26–27 Ene 2027."
+                      },
+                      {
+                          "name":  "ECB · rate ng pasilidad ng deposito",
+                          "rate":  "2.75%",
+                          "note":  "Tumaas ng 25 bp noong Disyembre 17, 2026, epektibo noong Disyembre 23. Ang pangunahing rate ng refinancing ay 2.90%."
+                      },
+                      {
+                          "name":  "Bank of Japan · magdamag na gabay sa rate ng tawag",
+                          "rate":  "Mga 1.50%",
+                          "note":  "Itinaas noong Disyembre 18, 2026 sa pamamagitan ng boto na 7–2, epektibo noong Disyembre 21. Ang susunod na pulong ay sa Ene 21–22, 2027."
+                      },
+                      {
+                          "name":  "Bank of England · Rate ng Bangko",
+                          "rate":  "4.00%",
+                          "note":  "Hindi nabago noong Disyembre 17, 2026 sa pamamagitan ng 5–4 na boto. Apat na miyembro ang nais ng 4.25%. Ang susunod na desisyon ay 4 Peb 2027."
+                      },
+                      {
+                          "name":  "PBOC · 1 taong LPR",
+                          "rate":  "3.00%",
+                          "note":  "Na-publish noong Dis 21, 2026. Ang higit sa 5 taong LPR ay 3.50%. Ang LPR ay isang sanggunian sa pagpepresyo ng pautang, hindi ang parehong bagay bilang isang magdamag na rate ng patakaran."
+                      },
+                      {
+                          "name":  "Bank Negara Malaysia · magdamag na rate ng patakaran",
+                          "rate":  "2.75%",
+                          "note":  "Hindi binago noong Nob 5, 2026. Ang susunod na petsa ng desisyon ay sa Ene 21, 2027."
+                      }
+                  ],
+    "commodTag":  "LANGIS, PAGKAIN, GINTO",
+    "commodTitle":  "Paano muling isinulat ng langis, pagkain, at ginto ang isang bayarin sa pag-import",
+    "commodDesc":  "Karamihan sa mga kalakal ay sinipi sa dolyar. Ang isang nag-aangkat na bansa ay kailangang panoorin ang dalawang presyo: ang presyo ng dolyar ng produkto, at kung gaano karaming mga dolyar ang mabibili ng lokal na pera. Ang ginto ay hawak din bilang isang reserba at kanlungan na asset, at ito ay gumagalaw sa mga rate at dolyar. Ang mga numero sa ibaba ay mga pampublikong istatistika, hindi nakikitungo sa mga panipi.",
+    "commodAltA":  "Isang refinery at tanker sa tabi ng isang daungan, para sa pag-import ng enerhiya",
+    "commodAltB":  "Isang tumpok ng butil ng trigo, para sa mga presyo ng pagkain",
+    "commodAltC":  "Close-up ng mga gold bar, para sa mga reserba at kanlungan na pangangailangan",
+    "commodNote":  "Ang Brent ay ang presyo ng FRED Europe Brent spot, pinakabagong obserbasyon noong Dis 22, 2026. Ang trigo ay ang buwanang presyo ng FRED ng trigo sa buong mundo para sa Nobyembre 2026. Ang isang live na presyo ng onsa ng ginto ay hindi magagamit dahil ang isang kasalukuyang opisyal na pang-araw-araw na serye ay hindi available upang direktang banggitin.",
+    "commodCards":  [
+                        {
+                            "kicker":  "Brent na krudo",
+                            "value":  "USD 93.05 / bariles",
+                            "note":  "FRED, 22 Dis 2026. Ang enerhiya pa rin ang pinakamalaking linya sa mga singil sa pag-import ng maraming bansa."
+                        },
+                        {
+                            "kicker":  "Pandaigdigang trigo",
+                            "value":  "USD 196.35 / tonelada",
+                            "note":  "Buwanang presyo ng FRED, Nobyembre 2026. Ang mas mababang presyo ng butil ay nagpapagaan ng presyon sa pag-import ng pagkain, ngunit ang mas mahinang currency ay maaaring magtaas muli sa lokal na gastos."
+                        },
+                        {
+                            "kicker":  "ginto",
+                            "value":  "Panoorin ang dolyar at tunay na mga rate",
+                            "note":  "Ang ginto ay madalas na gumagalaw sa tapat ng dolyar at mga tunay na ani ng U.S.. Hawak din ito ng mga sentral na bangko, ngunit hindi ito bahagi ng IMF currency shares ng foreign-exchange reserves."
+                        }
+                    ],
+    "importCards":  [
+                        {
+                            "kicker":  "Paano binuo ang panukalang batas",
+                            "title":  "Presyo ng dolyar na beses sa halaga ng palitan",
+                            "body":  "Kung ang isang bariles ay nagkakahalaga pa rin ng 93 dolyar at ang lokal na pera ay bumaba ng 10 porsiyento laban sa dolyar, ang lokal na halaga ng pera ay tumaas ng humigit-kumulang 10 porsiyento bago ang kargamento at buwis. Ang isang mas malakas na dolyar ay maaaring higpitan ang pananalapi ng isang importer sa kanyang sarili."
+                        },
+                        {
+                            "kicker":  "Sino ang unang nakakaramdam nito",
+                            "title":  "Mga importer ng enerhiya at pagkain",
+                            "body":  "Ang Japan, India, Korea, at maraming umuusbong na merkado ay nag-aangkat ng krudo. Ang mga presyo ng trigo ay nagpapakain ng harina, feed, at inflation ng pagkain. Maaaring kumita ng mas malaki ang mga exporter mula sa mas mataas na presyo, ngunit ang isang mas malakas na pera sa bahay ay maaaring magbigay ng ilan sa pabalik na iyon."
+                        },
+                        {
+                            "kicker":  "Ang link ng Fed",
+                            "title":  "Maaaring maabot ng isang paglalakad sa U.S. ang istante ng tindahan",
+                            "body":  "Ang mas mataas na mga rate ng U.S. ay kadalasang naglalakbay nang may mas malakas na dolyar. Maaaring harapin ng ibang mga bansa ang mas mataas na gastos sa pag-import kahit na hindi sila tumaas. Iyon ang dahilan kung bakit pinapanood ng mga pandaigdigang mambabasa ang Fed at ang pera ng bahay."
+                        }
+                    ],
+    "flowsTag":  "DALOY AT RESERVE",
+    "flowsTitle":  "Umuusbong na-market na pera, at kung saan nakaupo ang mga opisyal na reserba",
+    "flowsDesc":  "Kapag lumakas ang dolyar, ang mga umuusbong na merkado na may utang sa dolyar ay nangangailangan ng higit pang lokal na pera upang bayaran, at ang ilang mamumuhunan ay nagbabalik ng pera sa mga asset ng U.S. Sinusubaybayan ng Fed H.10 emerging-market dollar index ang dolyar laban sa isang basket ng mga emerging-market na mga pera.",
+    "flowsAlt":  "Isang container terminal, na ginagamit para sa pandaigdigang kalakalan at mga daloy ng cross-border",
+    "flowsNote":  "Ang mga dollar index ay mula sa Fed H.10 noong Disyembre 24, 2026. Ang mga reserbang bahagi ay mula sa IMF COFER na inilabas noong Disyembre 2026, na sumasaklaw sa ikatlong quarter ng 2026. Kasama sa mga pagbabago sa share ang pagpapahalaga sa exchange-rate at hindi ito isang parehong araw na bilang ng pagbili o pagbebenta ng central-bank.",
+    "flowsCards":  [
+                       {
+                           "kicker":  "EME dollar index",
+                           "title":  "133.79",
+                           "body":  "Fed H.10, 24 Dis 2026, Enero 2006 = 100. Ang mas mataas na index ay nangangahulugan na ang dolyar ay mas malakas laban sa mga emerging-market na currency bilang isang grupo."
+                       },
+                       {
+                           "kicker":  "Malawak na indeks ng dolyar",
+                           "title":  "125.37",
+                           "body":  "Ang malawak na index ng dolyar sa parehong araw. Sinasaklaw nito ang isang mas malawak na hanay ng mga kasosyo sa kalakalan at kapaki-pakinabang sa tabi ng index ng umuusbong na merkado."
+                       },
+                       {
+                           "kicker":  "Presyon sa utang",
+                           "title":  "Lalong bumibigat ang utang sa dolyar",
+                           "body":  "Kung ang kita ay nasa lokal na pera at ang utang ay nasa dolyar, ang mas mahinang pera sa bahay ay nagpapataas ng pasanin sa pagbabayad. Iyon ay iba sa isang mortgage ng sambahayan sa U.S."
+                       },
+                       {
+                           "kicker":  "dumadaloy",
+                           "title":  "Ang mga gaps sa rate ay nakakaakit ng pagtitipid",
+                           "body":  "Kapag mas mataas ang mga maiikling rate ng U.S., ang ilang mga matitipid ay nananatili sa mga asset ng dolyar. Ang mga umuusbong na merkado na nais ng isang matatag na pera ay kadalasang nahaharap sa isang mas mahirap na pagpipilian sa pagitan ng paglago at mga rate."
+                       }
+                   ],
+    "reserveTag":  "RESERVE SHARES",
+    "reserveTitle":  "Mga bahagi ng pera ng mga inilalaang reserba, ikatlong quarter ng 2026",
+    "reserveDesc":  "Sinusubaybayan ng IMF kung aling mga pera ang hawak ng mga sentral na bangko sa mga reserbang foreign-exchange. Ang dolyar ay pa rin ang pinakamalaking bahagi, ngunit ito ay mas mababa kaysa sa isang dekada na ang nakalipas. Ang isang mas mababang bahagi ay maaaring magmula sa valuation o mula sa isang pagbabago sa reserbang halo, at ang dalawang kuwentong iyon ay dapat basahin nang hiwalay.",
+    "reserveRows":  [
+                        {
+                            "label":  "dolyar ng U.S",
+                            "value":  "56.33%",
+                            "share":  56.33
+                        },
+                        {
+                            "label":  "Euro",
+                            "value":  "20.60%",
+                            "share":  20.60
+                        },
+                        {
+                            "label":  "Japanese yen",
+                            "value":  "5.50%",
+                            "share":  5.50
+                        },
+                        {
+                            "label":  "Pound sterling",
+                            "value":  "4.67%",
+                            "share":  4.67
+                        },
+                        {
+                            "label":  "Renminbi",
+                            "value":  "2.06%",
+                            "share":  2.06
+                        }
+                    ],
+    "datesTag":  "ENERO 2027",
+    "datesTitle":  "Mga petsang dapat panatilihin sa pagbubukas ng 2027",
+    "datesDesc":  "Ang mga merkado sa mundo ay hindi lamang naghihintay para sa Fed. Ang Enero ay nagdudulot ng loan-prime fixing, mga desisyon sa sentral na bangko sa Asia, at ang pulong ng patakaran ng U.S. Ang mga petsa ay sumusunod sa na-publish na kalendaryo ng bawat institusyon at maaari pa ring lumipat.",
+    "datesRows":  [
+                      [
+                          "Sa bandang 20 Ene 2027",
+                          "Ini-publish ng China ang LPR ng buwang iyon. Kung ang karaniwang ika-20 araw na paglabas ay nababagay, ang opisyal na paunawa ang namamahala."
+                      ],
+                      [
+                          "21 Ene 2027",
+                          "Inanunsyo ng Bank Negara Malaysia ang magdamag nitong desisyon sa rate ng patakaran."
+                      ],
+                      [
+                          "21–22 Ene 2027",
+                          "Pagpupulong ng patakaran sa pananalapi ng Bank of Japan."
+                      ],
+                      [
+                          "26–27 Ene 2027",
+                          "FOMC meeting, na may press conference."
+                      ],
+                      [
+                          "4 Peb 2027",
+                          "Ang desisyon ng Bank of England Bank Rate."
+                      ],
+                      [
+                          "Nakabinbin pa rin ang opisyal na text",
+                          "Ang mga minuto ng 8–9 Dec 2026 meeting ay naka-iskedyul para sa 2:00 p.m. Eastern Time noong Disyembre 30. Hanggang sa mai-post ng federalreserve.gov ang teksto, ang isang paraphrase ay hindi kapalit ng mga minuto."
+                      ]
+                  ],
+    "sources":  "Ang mga numero ng dashboard ay nagre-refresh araw-araw mula sa New York Fed, FRED, BEA, BLS, Fed H.4.1, U.S. Treasury yield curve, at isang pampublikong dollar-index quote. Ang mga seksyon ng world-watch ay gumagamit din ng Fed H.10 exchange rates, FRED commodity prices, na-publish na mga desisyon sa central-bank, at IMF COFER reserve shares. Ang mga malalim na pagbabasa ay nagpapanatili sa backdrop ng araw na isinulat ang mga ito."
 };

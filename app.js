@@ -194,6 +194,91 @@
     )).join("");
   }
 
+  function renderCatalog() {
+    const grid = $("catalogGrid");
+    if (!grid || !t().catalogCards) return;
+    grid.innerHTML = t().catalogCards.map((card) => (
+      '<button class="catalog-card" type="button" data-target="' + card.id + '">' +
+        '<img src="' + card.img + '" alt="' + card.alt + '" />' +
+        '<div class="catalog-copy">' +
+          '<span class="catalog-kicker">' + card.kicker + "</span>" +
+          '<strong class="catalog-title">' + card.title + "</strong>" +
+          '<p class="catalog-body">' + card.body + "</p>" +
+        "</div>" +
+      "</button>"
+    )).join("");
+  }
+
+  function renderWatch(id, cards) {
+    const grid = $(id);
+    if (!grid || !cards) return;
+    grid.innerHTML = cards.map((card) => (
+      '<article class="watch-card">' +
+        '<span class="watch-kicker">' + card.kicker + "</span>" +
+        '<strong class="watch-title">' + card.title + "</strong>" +
+        '<p class="watch-body">' + card.body + "</p>" +
+      "</article>"
+    )).join("");
+  }
+
+  function renderFx() {
+    const list = $("fxList");
+    if (!list || !t().fxRows) return;
+    list.innerHTML = t().fxRows.map((row) => (
+      '<article class="fx-row">' +
+        '<span class="fx-pair">' + row.pair + "</span>" +
+        '<strong class="fx-value">' + row.value + "</strong>" +
+        '<p class="fx-note">' + row.note + "</p>" +
+      "</article>"
+    )).join("");
+  }
+
+  function renderCbanks() {
+    const list = $("cbankList");
+    if (!list || !t().cbankRows) return;
+    list.innerHTML = t().cbankRows.map((row) => (
+      '<article class="bank-card">' +
+        '<span class="bank-name">' + row.name + "</span>" +
+        '<strong class="bank-rate">' + row.rate + "</strong>" +
+        '<p class="bank-note">' + row.note + "</p>" +
+      "</article>"
+    )).join("");
+  }
+
+  function renderCommod() {
+    const grid = $("commodGrid");
+    const imports = $("importList");
+    if (grid && t().commodCards) {
+      grid.innerHTML = t().commodCards.map((card) => (
+        '<article class="commod-card">' +
+          '<span class="watch-kicker">' + card.kicker + "</span>" +
+          '<strong class="commod-value">' + card.value + "</strong>" +
+          '<p class="commod-note">' + card.note + "</p>" +
+        "</article>"
+      )).join("");
+    }
+    if (imports && t().importCards) {
+      imports.innerHTML = t().importCards.map((card) => (
+        '<article class="import-card">' +
+          '<span class="watch-kicker">' + card.kicker + "</span>" +
+          '<strong class="watch-title">' + card.title + "</strong>" +
+          '<p class="import-body">' + card.body + "</p>" +
+        "</article>"
+      )).join("");
+    }
+  }
+
+  function renderReserves() {
+    const list = $("reserveList");
+    if (!list || !t().reserveRows) return;
+    list.innerHTML = t().reserveRows.map((row) => (
+      '<div class="holding-row reserve-row">' +
+        '<div class="holding-top"><span>' + row.label + "</span><strong>" + row.value + "</strong></div>" +
+        '<div class="bar-track"><div class="bar-fill gold" style="width:' + row.share + '%"></div></div>' +
+      "</div>"
+    )).join("");
+  }
+
   function renderGlossary() {
     $("glossaryList").innerHTML = t().glossary.map((item) => (
       '<button class="glossary-item" type="button" data-term="' + item.id + '">' +
@@ -449,6 +534,42 @@
     $("sepTag").textContent = copy.sepTag;
     $("sepTitle").textContent = copy.sepTitle;
     $("sepDesc").textContent = copy.sepDesc;
+    $("catalogTag").textContent = copy.catalogTag;
+    $("catalogTitle").textContent = copy.catalogTitle;
+    $("catalogDesc").textContent = copy.catalogDesc;
+    $("worldTag").textContent = copy.worldTag;
+    $("worldTitle").textContent = copy.worldTitle;
+    $("worldDesc").textContent = copy.worldDesc;
+    $("worldImg").alt = copy.worldAlt;
+    $("fxTag").textContent = copy.fxTag;
+    $("fxTitle").textContent = copy.fxTitle;
+    $("fxDesc").textContent = copy.fxDesc;
+    $("fxNote").textContent = copy.fxNote;
+    $("fxImg").alt = copy.fxAlt;
+    $("cbankTag").textContent = copy.cbankTag;
+    $("cbankTitle").textContent = copy.cbankTitle;
+    $("cbankDesc").textContent = copy.cbankDesc;
+    $("cbankNote").textContent = copy.cbankNote;
+    $("cbankImgA").alt = copy.cbankAltA;
+    $("cbankImgB").alt = copy.cbankAltB;
+    $("commodTag").textContent = copy.commodTag;
+    $("commodTitle").textContent = copy.commodTitle;
+    $("commodDesc").textContent = copy.commodDesc;
+    $("commodNote").textContent = copy.commodNote;
+    $("commodImgA").alt = copy.commodAltA;
+    $("commodImgB").alt = copy.commodAltB;
+    $("commodImgC").alt = copy.commodAltC;
+    $("flowsTag").textContent = copy.flowsTag;
+    $("flowsTitle").textContent = copy.flowsTitle;
+    $("flowsDesc").textContent = copy.flowsDesc;
+    $("flowsNote").textContent = copy.flowsNote;
+    $("flowsImg").alt = copy.flowsAlt;
+    $("reserveTag").textContent = copy.reserveTag;
+    $("reserveTitle").textContent = copy.reserveTitle;
+    $("reserveDesc").textContent = copy.reserveDesc;
+    $("datesTag").textContent = copy.datesTag;
+    $("datesTitle").textContent = copy.datesTitle;
+    $("datesDesc").textContent = copy.datesDesc;
     $("articlesTag").textContent = copy.articlesTag;
     $("articlesTitle").textContent = copy.articlesTitle;
     $("articlesDesc").textContent = copy.articlesDesc;
@@ -480,10 +601,18 @@
     fillTable($("toolsTable"), copy.toolsRows);
     fillTable($("calendarTable"), copy.calendarRows);
     fillTable($("sepTable"), copy.sepRows);
+    if (copy.datesRows) fillTable($("datesTable"), copy.datesRows);
     renderTicker();
     renderMacros();
     renderPills();
     renderDock();
+    renderCatalog();
+    renderWatch("worldCards", copy.worldCards);
+    renderFx();
+    renderCbanks();
+    renderCommod();
+    renderWatch("flowsCards", copy.flowsCards);
+    renderReserves();
     renderMandate();
     renderPresets();
     renderCorridor();
@@ -693,6 +822,13 @@
 
     $("chapterPills").addEventListener("click", (event) => {
       const btn = event.target.closest(".pill-btn");
+      if (!btn) return;
+      setActivePill(btn.dataset.target);
+      scrollToId(btn.dataset.target);
+    });
+
+    $("catalogGrid").addEventListener("click", (event) => {
+      const btn = event.target.closest("[data-target]");
       if (!btn) return;
       setActivePill(btn.dataset.target);
       scrollToId(btn.dataset.target);

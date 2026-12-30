@@ -48,48 +48,6 @@ window.FED_LOCALES["cs"] = {
                        "tone":  "muted"
                    }
                ],
-    "pills":  [
-                  {
-                      "id":  "overview",
-                      "label":  "Přehled"
-                  },
-                  {
-                      "id":  "mandate",
-                      "label":  "Mandát"
-                  },
-                  {
-                      "id":  "simulator",
-                      "label":  "Laboratoř"
-                  },
-                  {
-                      "id":  "tools",
-                      "label":  "Nástroje"
-                  },
-                  {
-                      "id":  "path",
-                      "label":  "Cesta"
-                  },
-                  {
-                      "id":  "timeline",
-                      "label":  "ČASOVÁ OSA"
-                  },
-                  {
-                      "id":  "articles",
-                      "label":  "Číst"
-                  },
-                  {
-                      "id":  "quiz",
-                      "label":  "Kvíz"
-                  },
-                  {
-                      "id":  "chairs",
-                      "label":  "ŽIDLE"
-                  },
-                  {
-                      "id":  "glossary",
-                      "label":  "Podmínky"
-                  }
-              ],
     "ticker":  [
                    "Fed fondy 4,00–4,25 %",
                    "IORB 4,15 %",
@@ -342,24 +300,6 @@ window.FED_LOCALES["cs"] = {
                               "explain":  "Všechny tři síly mohou zvednout dolar. Význam politiky se liší: americké sazby, útočiště nebo vlastní problém jiné ekonomiky."
                           }
                       ],
-    "dock":  [
-                 {
-                     "id":  "overview",
-                     "label":  "Domov"
-                 },
-                 {
-                     "id":  "simulator",
-                     "label":  "Laboratoř"
-                 },
-                 {
-                     "id":  "articles",
-                     "label":  "Číst"
-                 },
-                 {
-                     "id":  "quiz",
-                     "label":  "Kvíz"
-                 }
-             ],
     "chairTap":  "Klepněte na kartu pro to, co po sobě toto funkční období zanechalo",
     "chairsTapHint":  "Otevřete kartu a uvidíte klíčové možnosti tohoto funkčního období.",
     "simTag":  "POLITICKÁ LABORATOŘ",
@@ -508,7 +448,6 @@ window.FED_LOCALES["cs"] = {
     "sheetClose":  "Blízko",
     "footer":  "Tato stránka shromažďuje veřejné zdroje, které vysvětlují mandát Fedu, nástroje sazeb a roli dolaru. Čísla se změní, když oficiální aktualizace vydá. Nic zde není investiční, obchodní nebo právní poradenství.",
     "sourcesLabel":  "Hlavní zdroje",
-    "sources":  "Údaje na řídicím panelu se denně aktualizují z newyorského Fedu, FRED, BEA, BLS, Fed H.4.1, výnosové křivky amerického ministerstva financí a kotace veřejného dolarového indexu.",
     "articles":  [
                      {
                          "id":  "ch-fed",
@@ -890,5 +829,365 @@ window.FED_LOCALES["cs"] = {
                  "toolsBalLabel":  "Rozvaha ({date})",
                  "toolsBalValue":  "{value} bilionů $",
                  "sources":  "Údaje na řídicím panelu se denně aktualizují z newyorského Fedu, FRED, BEA, BLS, Fed H.4.1, výnosové křivky amerického ministerstva financí a kotace veřejného dolarového indexu. Hluboké čtení udržuje pozadí dne, kdy bylo napsáno."
-             }
+             },
+    "pills":  [
+                  {
+                      "id":  "overview",
+                      "label":  "Přehled"
+                  },
+                  {
+                      "id":  "catalog",
+                      "label":  "Obsah"
+                  },
+                  {
+                      "id":  "mandate",
+                      "label":  "Politika USA"
+                  },
+                  {
+                      "id":  "fx",
+                      "label":  "Měny"
+                  },
+                  {
+                      "id":  "cbanks",
+                      "label":  "Centrální banky"
+                  },
+                  {
+                      "id":  "commod",
+                      "label":  "Komodity"
+                  },
+                  {
+                      "id":  "flows",
+                      "label":  "Rezervy"
+                  },
+                  {
+                      "id":  "articles",
+                      "label":  "Číst"
+                  },
+                  {
+                      "id":  "quiz",
+                      "label":  "Kvíz"
+                  }
+              ],
+    "dock":  [
+                 {
+                     "id":  "overview",
+                     "label":  "Přehled"
+                 },
+                 {
+                     "id":  "catalog",
+                     "label":  "Obsah"
+                 },
+                 {
+                     "id":  "flows",
+                     "label":  "Svět"
+                 },
+                 {
+                     "id":  "articles",
+                     "label":  "Číst"
+                 }
+             ],
+    "catalogTag":  "KATALOG",
+    "catalogTitle":  "Nejprve si přečtěte katalog a poté otevřete podrobnosti",
+    "catalogDesc":  "Stránka je rozdělena do pěti skupin. První je, jak se rozhodne Fed. Druhým je, jak dolar cestuje. Třetí zahrnuje ostatní měny, centrální banky a komodity. Čtvrtá obsahuje dlouhé čtení a portréty židlí. Pátá je pro kontrolu toho, co jste se naučili. Klepnutím na kartu tam přeskočíte.",
+    "catalogCards":  [
+                         {
+                             "id":  "mandate",
+                             "img":  "images/boardroom.jpg",
+                             "alt":  "Zasedací místnost rady Federálního rezervního systému",
+                             "kicker":  "Skupina 1 · Politika USA",
+                             "title":  "Mandát, nástroje, kalendář a tečky",
+                             "body":  "Tato skupina zůstává uvnitř politiky USA: cíle inflace a zaměstnanosti, koridor sazeb, rozvaha, kalendář zasedání a projekce sazeb úředníků na rok 2027."
+                         },
+                         {
+                             "id":  "path",
+                             "img":  "images/hero-eccles.jpg",
+                             "alt":  "Eccles Building ve Washingtonu",
+                             "kicker":  "Skupina 2 · Cesta dolaru",
+                             "title":  "Jak změna kurzu zasáhne měny a účty",
+                             "body":  "Začněte od sazby federálních fondů a sledujte náklady na financování, dolar, dovozní ceny a peněžní tok domácností. Časová osa dává tyto kroky do pořádku."
+                         },
+                         {
+                             "id":  "world",
+                             "img":  "images/world-map.jpg",
+                             "alt":  "Mapa světa na dřevěných deskách",
+                             "kicker":  "Skupina 3 · Světový přehled",
+                             "title":  "Směnné kurzy, ostatní centrální banky, ropa, potraviny a rezervy",
+                             "body":  "Čtenáři mimo Spojené státy obvykle sledují svou vlastní měnu, dovozní účet a podmínky financování. Tato skupina odděluje FX, úrokové sazby, ceny komodit a rezervní akcie."
+                         },
+                         {
+                             "id":  "articles",
+                             "img":  "images/fomc-2026.jpg",
+                             "alt":  "Jednání Federálního výboru pro volný trh",
+                             "kicker":  "Skupina 4 · Čtení a archivace",
+                             "title":  "Dlouhé zprávy o čtení a bývalé židle",
+                             "body":  "Dlouhé čtení rozbalí novinky týdne. Karty židlí porovnávají, jak různé pojmy komunikovaly a zvládaly krize."
+                         },
+                         {
+                             "id":  "quiz",
+                             "img":  "images/eccles-eagle.jpg",
+                             "alt":  "Reliéf orla na Eccles Building",
+                             "kicker":  "Skupina 5 · Zkontrolujte sami sebe",
+                             "title":  "Kontrolní seznam, kvíz a glosář",
+                             "body":  "Po přečtení použijte kontrolní seznam a poté kvíz. Slovníček zlatých termínů otevírá poznámku v jednoduchém jazyce."
+                         }
+                     ],
+    "worldTag":  "SVĚTOVÝ PŘEHLED",
+    "worldTitle":  "Když se Fed pohne, změní se i účetní knihy po celém světě",
+    "worldDesc":  "Dolar je běžnou měnou pro dovoz, půjčky a rezervy v mnoha zemích. Změna kurzů v USA může pohnout směnnými kurzy, volbami jiných centrálních bank a dolarovými cenami ropy, potravin a zlata. Níže uvedené sekce tato témata oddělují. Obrázky jsou datovány a určeny k učení.",
+    "worldAlt":  "Mapa světa na dřevěných deskách, použitá pro katalog světových hodinek",
+    "worldCards":  [
+                       {
+                           "kicker":  "FX",
+                           "title":  "Kolik dolarů nakoupí jedna jednotka místní měny",
+                           "body":  "Mnoho smluv o energii a potravinách je oceněno v dolarech. Pokud místní měna oslabí, stojí stejný náklad doma více."
+                       },
+                       {
+                           "kicker":  "Centrální banky",
+                           "title":  "Ostatní sazby se nemusejí řídit Fedem",
+                           "body":  "Evropa, Japonsko, Británie, Čína a Malajsie každý čelí své vlastní inflaci a růstu. Změny mezer v sazbách ovlivňují, kde peníze zůstávají."
+                       },
+                       {
+                           "kicker":  "Komodity",
+                           "title":  "Ropa a potraviny nejprve přepíšou dovozní účet",
+                           "body":  "Surová, pšenice a zlato jsou kotovány v dolarech. Když dolar roste, dovážející země může pocítit tlak, i když se samotná cena komodity nezmění."
+                       },
+                       {
+                           "kicker":  "Toky",
+                           "title":  "Rozvíjející se trhy cítí dolar ostřeji",
+                           "body":  "Pokud je dluh v dolarech, silnější dolar zvyšuje místní náklady na splácení. Rezervní akcie ukazují, kolik oficiálních úspor stále leží v dolarech."
+                       }
+                   ],
+    "fxTag":  "MĚNY",
+    "fxTitle":  "Hlavní měny vůči dolaru s použitím oficiálních referenčních sazeb",
+    "fxDesc":  "Tabulka používá verzi Fed H.10 z 28. prosince 2026. Posledním kótovaným obchodním dnem je 24. prosinec. Euro, libra a australský dolar jsou uvedeny jako americké dolary na zahraniční jednotku. Ostatní jsou cizí měny na americký dolar. Jedná se o polední nákupní kurzy v New Yorku, ne aktuální obchodní ceny.",
+    "fxAlt":  "Hromada bankovek z několika zemí",
+    "fxNote":  "Zdroj: Federální rezervní systém H.10, zveřejněno 28. prosince 2026, kotace na 24. prosince 2026. Prázdninová likvidita je nízká, takže úrovně jsou pouze pro studium.",
+    "fxRows":  [
+                   {
+                       "pair":  "Euro EUR",
+                       "value":  "1,0711 USD",
+                       "note":  "americké dolary za euro. Když dolarový index roste, euro je obvykle první křížovou kontrolou."
+                   },
+                   {
+                       "pair":  "libra GBP",
+                       "value":  "1,2801 USD",
+                       "note":  "amerických dolarů za libru. I když Bank of England drží, libra se stále pohybuje s globálním dolarem."
+                   },
+                   {
+                       "pair":  "Australský dolar AUD",
+                       "value":  "0,6525 USD",
+                       "note":  "Americké dolary za australský dolar. Měna vývozce komodit, často používaná jako míra rizika."
+                   },
+                   {
+                       "pair":  "Jen JPY",
+                       "value":  "161.83",
+                       "note":  "Jen za americký dolar. Japonské sazby zůstávají pod sazbami v USA, takže mezera je součástí pozadí jenu."
+                   },
+                   {
+                       "pair":  "Renminbi CNY",
+                       "value":  "6.6785",
+                       "note":  "Yuan za americký dolar. Společný kříž pro čínský obchod a asijské dodavatelské řetězce."
+                   },
+                   {
+                       "pair":  "Ringgit MYR",
+                       "value":  "4.1563",
+                       "note":  "Ringgit za americký dolar. Tato cena pokrývá místní náklady, když Malajsie dováží energii a elektroniku."
+                   },
+                   {
+                       "pair":  "indická rupie INR",
+                       "value":  "92.84",
+                       "note":  "Rupie za americký dolar. Indie dováží velký podíl své ropy, takže dolar a ropa přicházejí společně."
+                   },
+                   {
+                       "pair":  "Korejský vyhrál KRW",
+                       "value":  "1,333.06",
+                       "note":  "Vyhrané za americký dolar. Exportní ekonomika, která je citlivá na dolarové financování a světovou poptávku."
+                   },
+                   {
+                       "pair":  "Singapurský dolar SGD",
+                       "value":  "1.2983",
+                       "note":  "Singapurské dolary za americký dolar. Regionální obchodní a finanční kříž."
+                   },
+                   {
+                       "pair":  "Thajský baht THB",
+                       "value":  "33.91",
+                       "note":  "bahtů za americký dolar. Cestovní ruch a příjmy z exportu se stále vrací k místní kupní síle."
+                   },
+                   {
+                       "pair":  "Mexické peso MXN",
+                       "value":  "19.849",
+                       "note":  "Pesos za americký dolar. Severoamerické dodavatelské řetězce činí peso citlivým na americké sazby a politické zprávy."
+                   },
+                   {
+                       "pair":  "Brazilský skutečný BRL",
+                       "value":  "5.6487",
+                       "note":  "Real za americký dolar. Často sledován jako měřítko toků na rozvíjejících se trzích."
+                   }
+               ],
+    "cbankTag":  "OSTATNÍ CENTRÁLNÍ BANKY",
+    "cbankTitle":  "Ostatní centrální banky jsou stále na svých kolejích",
+    "cbankDesc":  "Fed stanovuje sazby v USA. Nenastavuje nikoho jiného. Seřazení několika centrálních bank je způsob, jak vidět rozdíly v sazbách, nikoli hodnocení toho, kdo má pravdu. Mandáty, nástroje a data schůzek se liší.",
+    "cbankAltA":  "Řeka Temže a Tower Bridge v Londýně",
+    "cbankAltB":  "Noční pouliční scéna v Tokiu",
+    "cbankNote":  "Sazby pocházejí od každé centrální banky nebo jejího autorizovaného vydavatele. Rozsah Fedu je z rozhodnutí z 9. prosince 2026. Tabulka je pro srovnání, ne pro předpověď dalšího pohybu.",
+    "cbankRows":  [
+                      {
+                          "name":  "Federální rezervní fond · cíl fondů",
+                          "rate":  "4.00–4.25%",
+                          "note":  "Zvýšeno o 25 bp dne 9. prosince 2026. Příští setkání se koná 26.–27. ledna 2027."
+                      },
+                      {
+                          "name":  "ECB · sazba vkladové facility",
+                          "rate":  "2.75%",
+                          "note":  "Zvýšena o 25 bazických bodů dne 17. prosince 2026 s účinností od 23. prosince. Hlavní refinanční sazba je 2,90 %."
+                      },
+                      {
+                          "name":  "Bank of Japan · směrnice o sazbách za jednodenní volání",
+                          "rate":  "asi 1,50 %",
+                          "note":  "Vyhlášeno 18. prosince 2026 hlasováním 7–2 s účinností od 21. prosince. Příští schůze se koná 21.–22. ledna 2027."
+                      },
+                      {
+                          "name":  "Bank of England · Bankovní sazba",
+                          "rate":  "4.00%",
+                          "note":  "Ponecháno beze změny dne 17. prosince 2026 poměrem hlasů 5–4. Čtyři členové chtěli 4,25 %. Další rozhodnutí je 4. února 2027."
+                      },
+                      {
+                          "name":  "PBOC · 1letý LPR",
+                          "rate":  "3.00%",
+                          "note":  "Zveřejněno 21. prosince 2026. LPR nad 5 let je 3,50 %. LPR je referenční cena úvěru, není stejným předmětem jako jednodenní základní úroková sazba."
+                      },
+                      {
+                          "name":  "Bank Negara Malajsie · jednodenní základní sazba",
+                          "rate":  "2.75%",
+                          "note":  "Ponecháno beze změny dne 5. listopadu 2026. Datum příštího rozhodnutí je 21. ledna 2027."
+                      }
+                  ],
+    "commodTag":  "OLEJ, JÍDLO, ZLATO",
+    "commodTitle":  "Jak ropa, jídlo a zlato přepisují dovozní účet",
+    "commodDesc":  "Většina komodit je kotována v dolarech. Dovážející země musí hlídat dvě ceny: dolarovou cenu zboží a kolik dolarů si může místní měna koupit. Zlato je také drženo jako rezerva a útočiště a pohybuje se s kurzem a dolarem. Níže uvedená čísla jsou veřejné statistiky, nejedná se o nabídky.",
+    "commodAltA":  "Rafinérie a tanker vedle přístavu pro dovoz energie",
+    "commodAltB":  "Hromada pšeničných zrn za ceny potravin",
+    "commodAltC":  "Detailní záběr na zlaté pruty, pro rezervy a poptávku",
+    "commodNote":  "Brent je spotová cena Brent v Evropě FRED, poslední pozorování z 22. prosince 2026. Pšenice je celosvětová měsíční cena pšenice FRED za listopad 2026. Cena živé unce zlata je vynechána, protože nebylo možné přímo citovat aktuální oficiální denní sérii.",
+    "commodCards":  [
+                        {
+                            "kicker":  "ropa Brent",
+                            "value":  "93,05 USD/barel",
+                            "note":  "FRED, 22. prosince 2026. Energie je stále největší položkou na dovozních účtech mnoha zemí."
+                        },
+                        {
+                            "kicker":  "Globální pšenice",
+                            "value":  "196,35 USD / tunu",
+                            "note":  "Měsíční cena FRED, listopad 2026. Nižší cena obilí zmírňuje tlak na dovoz potravin, ale slabší měna může opět zvednout místní náklady."
+                        },
+                        {
+                            "kicker":  "Zlato",
+                            "value":  "Sledujte dolar a reálné sazby",
+                            "note":  "Zlato se často pohybuje proti dolaru a reálným výnosům v USA. Centrální banky jej také drží, ale není součástí devizových rezerv v měně MMF."
+                        }
+                    ],
+    "importCards":  [
+                        {
+                            "kicker":  "Jak je účet postaven",
+                            "title":  "Cena v dolaru krát směnný kurz",
+                            "body":  "Pokud barel stále stojí 93 dolarů a místní měna klesne o 10 procent vůči dolaru, náklady v místní měně vzrostou asi o 10 procent bez dopravy a zdanění. Silnější dolar může sám o sobě utáhnout finance importéra."
+                        },
+                        {
+                            "kicker":  "Kdo to první cítí",
+                            "title":  "Dovozci energií a potravin",
+                            "body":  "Japonsko, Indie, Korea a mnoho rozvíjejících se trhů dováží ropu. Ceny pšenice podporují inflaci mouky, krmiva a potravin. Vývozci mohou vydělat více na vyšších cenách, ale silnější domácí měna jim může část z toho vrátit."
+                        },
+                        {
+                            "kicker":  "Odkaz na Fed",
+                            "title":  "Cesta do USA může dosáhnout regálu obchodu",
+                            "body":  "Vyšší americké sazby často cestují se silnějším dolarem. Jiné země mohou čelit vyšším dovozním nákladům, i když se nezvýší. Globální čtenáři proto sledují jak Fed, tak domácí měnu."
+                        }
+                    ],
+    "flowsTag":  "PRŮTOKY A REZERVY",
+    "flowsTitle":  "Peníze z rozvíjejících se trhů a kde jsou oficiální rezervy",
+    "flowsDesc":  "Když dolar posiluje, rozvíjející se trhy s dolarovým dluhem potřebují ke splacení více místní měny a někteří investoři přivádějí peníze zpět do amerických aktiv. Dolarový index Fed H.10 pro rozvíjející se trhy sleduje dolar vůči koši měn rozvíjejících se trhů.",
+    "flowsAlt":  "Kontejnerový terminál používaný pro světový obchod a přeshraniční toky",
+    "flowsNote":  "Dolarové indexy jsou od Fedu H.10 ze dne 24. prosince 2026. Rezervní akcie pocházejí z vydání MMF COFER z prosince 2026, které pokrývá třetí čtvrtletí roku 2026. Změny akcií zahrnují valuaci směnných kurzů a nejsou počítány ve stejný den, kdy centrální banka nakupuje nebo prodává.",
+    "flowsCards":  [
+                       {
+                           "kicker":  "EME dolarový index",
+                           "title":  "133.79",
+                           "body":  "Fed H.10, 24. prosince 2026, leden 2006 = 100. Vyšší index znamená, že dolar je silnější vůči měnám rozvíjejících se trhů jako skupina."
+                       },
+                       {
+                           "kicker":  "Široký dolarový index",
+                           "title":  "125.37",
+                           "body":  "Široký dolarový index ve stejný den. Pokrývá širší soubor obchodních partnerů a je užitečný vedle indexu rozvíjejících se trhů."
+                       },
+                       {
+                           "kicker":  "Dluhový tlak",
+                           "title":  "Dolarový dluh je stále těžší",
+                           "body":  "Pokud je příjem v místní měně a dluh je v dolarech, slabší domácí měna zvyšuje břemeno splácení. To se liší od americké hypotéky na domácnost."
+                       },
+                       {
+                           "kicker":  "Toky",
+                           "title":  "Rozdíly v sazbách přitahují úspory",
+                           "body":  "Když jsou krátké úrokové sazby v USA vyšší, některé úspory zůstávají v dolarových aktivech. Rozvíjející se trhy, které chtějí stabilnější měnu, často čelí těžší volbě mezi růstem a sazbami."
+                       }
+                   ],
+    "reserveTag":  "REZERVOVANÉ PODÍLY",
+    "reserveTitle":  "Měnové podíly přidělených rezerv, třetí čtvrtletí roku 2026",
+    "reserveDesc":  "MMF sleduje, které měny centrální banky drží v devizových rezervách. Dolar je stále největším podílem, ale je nižší než před deseti lety. Nižší podíl může pocházet z ocenění nebo ze změny složení rezerv a tyto dva příběhy je třeba číst samostatně.",
+    "reserveRows":  [
+                        {
+                            "label":  "Americký dolar",
+                            "value":  "56.33%",
+                            "share":  56.33
+                        },
+                        {
+                            "label":  "Euro",
+                            "value":  "20.60%",
+                            "share":  20.60
+                        },
+                        {
+                            "label":  "japonský jen",
+                            "value":  "5.50%",
+                            "share":  5.50
+                        },
+                        {
+                            "label":  "Libra šterlinků",
+                            "value":  "4.67%",
+                            "share":  4.67
+                        },
+                        {
+                            "label":  "Renminbi",
+                            "value":  "2.06%",
+                            "share":  2.06
+                        }
+                    ],
+    "datesTag":  "LEDEN 2027",
+    "datesTitle":  "Termíny, které je třeba zachovat, protože se otevře rok 2027",
+    "datesDesc":  "Světové trhy nečekají jen na Fed. Leden přináší fixaci primárních úvěrů, rozhodnutí asijských centrálních bank a zasedání americké politiky. Data se řídí zveřejněným kalendářem každé instituce a mohou se stále pohybovat.",
+    "datesRows":  [
+                      [
+                          "Kolem 20. ledna 2027",
+                          "Čína zveřejňuje LPR za ten měsíc. Pokud se upraví obvyklé vydání 20. dne, platí oficiální oznámení."
+                      ],
+                      [
+                          "21. ledna 2027",
+                          "Bank Negara Malaysia oznámila své jednodenní rozhodnutí o úrokové sazbě."
+                      ],
+                      [
+                          "21.–22. ledna 2027",
+                          "Zasedání Bank of Japan o měnové politice."
+                      ],
+                      [
+                          "26.–27. ledna 2027",
+                          "Zasedání FOMC s tiskovou konferencí."
+                      ],
+                      [
+                          "4. února 2027",
+                          "Rozhodnutí o bankovní sazbě Bank of England."
+                      ],
+                      [
+                          "Oficiální text stále čeká",
+                          "Zápis z jednání 8.–9. prosince 2026 byl naplánován na 14:00. Východního času 30. prosince. Dokud federalreserve.gov nezveřejní text, parafráze nenahrazuje zápis."
+                      ]
+                  ],
+    "sources":  "Údaje na řídicím panelu se denně aktualizují z newyorského Fedu, FRED, BEA, BLS, Fed H.4.1, výnosové křivky amerického ministerstva financí a kotace veřejného dolarového indexu. Sekce světového sledování také používají směnné kurzy Fed H.10, ceny komodit FRED, zveřejněná rozhodnutí centrální banky a rezervní akcie MMF COFER. Hluboké čtení udržuje pozadí dne, kdy bylo napsáno."
 };
