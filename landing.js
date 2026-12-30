@@ -54,12 +54,40 @@
     $("sheetBackdrop").classList.remove("is-open");
   }
 
+  function paintProgress(barId, percentId, value) {
+    const safe = Math.max(0, Math.min(100, Math.round(value)));
+    $(barId).style.width = safe + "%";
+    $(percentId).textContent = safe + "%";
+  }
+
+  function startBootProgress() {
+    let value = 0;
+    paintProgress("bootBar", "bootPercent", 0);
+    const timer = window.setInterval(() => {
+      if (value >= 90) return;
+      value += Math.max(1, Math.round((90 - value) * 0.12));
+      paintProgress("bootBar", "bootPercent", value);
+    }, 160);
+    return function finishBootProgress() {
+      window.clearInterval(timer);
+      paintProgress("bootBar", "bootPercent", 100);
+    };
+  }
+
   function enterHome() {
     if (state.busy) return;
     state.busy = true;
     $("enterGate").classList.add("is-open");
     sessionStorage.setItem("fedPassLang", state.lang);
+    const started = Date.now();
+    paintProgress("enterBar", "enterPercent", 0);
+    const timer = window.setInterval(() => {
+      const value = Math.min(100, ((Date.now() - started) / 10000) * 100);
+      paintProgress("enterBar", "enterPercent", value);
+    }, 80);
     window.setTimeout(() => {
+      window.clearInterval(timer);
+      paintProgress("enterBar", "enterPercent", 100);
       location.href = "home.html";
     }, 10000);
   }
@@ -83,10 +111,13 @@
   }
 
   bind();
+  const finishBootProgress = startBootProgress();
   window.FED_I18N.ready({}).then((code) => useLang(code)).then(() => {
+    finishBootProgress();
     document.documentElement.classList.remove("i18n-pending");
   }).catch(() => {
     useLang("en").finally(() => {
+      finishBootProgress();
       document.documentElement.classList.remove("i18n-pending");
     });
   });

@@ -95,20 +95,38 @@ img {
 
 .brand-box {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.brand-logo {
+  width: 44px;
+  height: 44px;
+  flex: 0 0 auto;
+  border-radius: 12px;
+  display: block;
+}
+
+.brand-copy {
+  min-width: 0;
 }
 
 .brand-badge {
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 1.4px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
   color: var(--gold);
+  line-height: 1.2;
 }
 
 .brand-title {
-  font-size: 14px;
-  font-weight: 700;
+  margin-top: 3px;
+  font-size: 18px;
+  font-weight: 800;
   color: var(--text-primary);
+  line-height: 1.2;
 }
 
 .lang-btn {
@@ -1124,9 +1142,10 @@ img {
 }
 
 html.i18n-pending .app-shell,
-html.i18n-pending .landing,
 html.i18n-pending .bottom-dock,
-html.i18n-pending .reading-progress-track {
+html.i18n-pending .reading-progress-track,
+html.i18n-pending .landing-top,
+html.i18n-pending .landing-main {
   visibility: hidden;
 }
 
@@ -1138,6 +1157,52 @@ html.i18n-pending .reading-progress-track {
   place-items: center;
   background: #06080d;
   z-index: 3000;
+  overflow: hidden;
+}
+
+.gate-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gate-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(6, 8, 13, 0.38) 0%, rgba(6, 8, 13, 0.62) 100%);
+}
+
+.gate-panel {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  width: min(240px, 72vw);
+}
+
+.gate-track {
+  width: 100%;
+  height: 7px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.16);
+  overflow: hidden;
+}
+
+.gate-bar {
+  width: 0%;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #f59e0b, #fbbf24);
+}
+
+.gate-percent {
+  color: #fde68a;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
 }
 
 html.i18n-pending .boot-gate,
@@ -1198,7 +1263,29 @@ html.i18n-pending .boot-gate,
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 18px 18px 0;
+  padding: 20px 18px 0;
+}
+
+.landing-top .brand-logo {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+}
+
+.landing-top .brand-badge {
+  font-size: 14px;
+  letter-spacing: 1.3px;
+}
+
+.landing-top .brand-title {
+  margin-top: 4px;
+  font-size: 22px;
+}
+
+.landing-top .lang-btn {
+  font-size: 14px;
+  padding: 8px 14px;
+  max-width: 156px;
 }
 
 .landing-main {
@@ -1346,7 +1433,7 @@ html.i18n-pending .boot-gate,
   color: var(--gold);
 }
 
-html.is-rtl .brand-box,
+html.is-rtl .brand-copy,
 html.is-rtl .landing-main,
 html.is-rtl .article-body,
 html.is-rtl .panel-box,

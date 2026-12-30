@@ -789,6 +789,28 @@
     }, { passive: true });
   }
 
+  function paintBootProgress(value) {
+    const safe = Math.max(0, Math.min(100, Math.round(value)));
+    $("bootBar").style.width = safe + "%";
+    $("bootPercent").textContent = safe + "%";
+  }
+
+  function startBootProgress() {
+    let value = 0;
+    paintBootProgress(0);
+    const timer = window.setInterval(() => {
+      if (value >= 90) return;
+      value += Math.max(1, Math.round((90 - value) * 0.12));
+      paintBootProgress(value);
+    }, 160);
+    return function finishBootProgress() {
+      window.clearInterval(timer);
+      paintBootProgress(100);
+    };
+  }
+
+  const finishBootProgress = startBootProgress();
+
   async function boot() {
     const code = await window.FED_I18N.ready({ allowPass: true, allowQuery: true });
     await useLang(code);
@@ -796,6 +818,7 @@
     bindEvents();
     loadLive();
     updateProgress();
+    finishBootProgress();
     document.documentElement.classList.remove("i18n-pending");
   }
 
@@ -805,6 +828,7 @@
       bindEvents();
       loadLive();
       updateProgress();
+      finishBootProgress();
       document.documentElement.classList.remove("i18n-pending");
     });
   });
