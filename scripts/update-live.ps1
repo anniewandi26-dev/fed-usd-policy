@@ -14,7 +14,7 @@ function Get-RemoteText([string]$url) {
   for ($attempt = 1; $attempt -le 2; $attempt++) {
     $tmp = Join-Path $script:tempDir ("fed-live-" + [guid]::NewGuid().ToString() + ".txt")
     try {
-      & $script:curlBin -fsSL -A "Mozilla/5.0" --max-time 18 $url -o $tmp
+      & $script:curlBin --http1.1 -fsSL -A "Mozilla/5.0" --max-time 25 $url -o $tmp
       if ($LASTEXITCODE -eq 0 -and (Test-Path $tmp) -and (Get-Item $tmp).Length -gt 0) {
         return [IO.File]::ReadAllText($tmp)
       }
