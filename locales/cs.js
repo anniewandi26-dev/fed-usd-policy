@@ -781,19 +781,19 @@ window.FED_LOCALES["cs"] = {
                      },
                      {
                          "id":  "real",
-                         "term":  "",
+                         "term":  "Reálná úroková sazba",
                          "short":  "Nominální sazba mínus inflace",
                          "body":  "The true cost of money. Vysoká nominální sazba může stále zanechat nízkou reálnou sazbu, pokud je inflace vyšší. Zlato a dlouhodobá aktiva jsou obzvláště citlivá na reálné sazby."
                      },
                      {
                          "id":  "ample",
-                         "term":  "",
+                         "term":  "Dostatečné rezervy",
                          "short":  "Provozní režim s dostatečnými rezervami",
                          "body":  "Banky drží dostatečné rezervy, takže sazby jsou určovány především spravovanými nástroji, nikoli každodenním nedostatkem rezerv. Toto je pokrizový operační rámec Fedu."
                      },
                      {
                          "id":  "discount",
-                         "term":  "",
+                         "term":  "Diskontní okno",
                          "short":  "Výpůjční facilita bank u Fedu",
                          "body":  "Depozitáři si mohou půjčit od své rezervní banky proti způsobilému zajištění. Primární úvěrová sazba se obvykle nachází v horní části cílového rozpětí a je záložním zdrojem likvidity."
                      },

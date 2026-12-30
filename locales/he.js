@@ -525,8 +525,8 @@ window.FED_LOCALES["he"] = {
                      {
                          "id":  "ch-rate",
                          "num":  "02",
-                         "kicker":  "",
-                         "readTime":  "",
+                         "kicker":  "ריבית",
+                         "readTime":  "7 דק׳",
                          "img":  "images/fomc-2026.jpg",
                          "alt":  "פגישת FOMC ביוני 2026",
                          "title":  "כיצד טווח יעד הופך למחיר המימון של המשק",
@@ -538,7 +538,7 @@ window.FED_LOCALES["he"] = {
                          "id":  "ch-tools",
                          "num":  "03",
                          "kicker":  "אַרְגַז כֵּלִים",
-                         "readTime":  "",
+                         "readTime":  "7 דק׳",
                          "img":  "images/boardroom.jpg",
                          "alt":  "חדר ישיבות בתוך בניין אקלס",
                          "title":  "ערכת הכלים: תעריפים, בתוספת המאזן",
@@ -550,7 +550,7 @@ window.FED_LOCALES["he"] = {
                          "id":  "ch-dollar",
                          "num":  "04",
                          "kicker":  "דוֹלָר",
-                         "readTime":  "",
+                         "readTime":  "7 דק׳",
                          "img":  "images/eccles-front.jpg",
                          "alt":  "חזית קדמית של בניין אקלס עם דגל ארה\"ב",
                          "title":  "מדוע הדולר מופיע בכל סיפור שער",
@@ -574,7 +574,7 @@ window.FED_LOCALES["he"] = {
                          "id":  "ch-read",
                          "num":  "06",
                          "kicker":  "איך לקרוא",
-                         "readTime":  "",
+                         "readTime":  "7 דק׳",
                          "img":  "images/warsh-press.jpg",
                          "alt":  "יו\"ר ורש במסיבת העיתונאים של FOMC ב-9 בדצמבר 2026",
                          "title":  "כיצד לקרוא פגישת FOMC",
@@ -598,7 +598,7 @@ window.FED_LOCALES["he"] = {
                          "id":  "ch-inflation",
                          "num":  "08",
                          "kicker":  "נְתוּנִים",
-                         "readTime":  "",
+                         "readTime":  "7 דק׳",
                          "img":  "images/eccles-fountain.jpg",
                          "alt":  "מזרקת חצר בבניין אקלס",
                          "title":  "אינפלציה בנובמבר: מדד המחירים לצרכן ירד בחודש, הליבה PCE הגיע לשיא של שלוש שנים",
@@ -753,13 +753,13 @@ window.FED_LOCALES["he"] = {
                          "id":  "qe",
                          "term":  "הקלה כמותית",
                          "short":  "רכישות נכסים בקנה מידה גדול",
-                         "body":  ""
+                         "body":  "כאשר הריבית קרובה לרצפה, הבנק המרכזי קונה אג\"ח או ניירות מגובי משכנתא של סוכנויות כדי להוריד תשואות לטווח ארוך ולהוסיף רזרבות. הכיוון ההפוך, צמצום האחזקות, הוא צמצום המאזן."
                      },
                      {
                          "id":  "pce",
                          "term":  "PCE",
                          "short":  "מדד המחירים לצריכה אישית",
-                         "body":  ""
+                         "body":  "מדד האינפלציה המועדף על הפד, שמפרסם BEA. הסל והמשקלים שלו שונים ממדד המחירים לצרכן, ולכן שני הקריאות לעיתים נפרדות."
                      },
                      {
                          "id":  "sep",
@@ -771,12 +771,12 @@ window.FED_LOCALES["he"] = {
                          "id":  "dxy",
                          "term":  "מדד דולר",
                          "short":  "DXY",
-                         "body":  ""
+                         "body":  "מדד משוקלל של הדולר מול האירו, הין, הסטרלינג, הדולר הקנדי, הקרונה השוודית והפרנק השוויצרי. עלייה פירושה שהדולר חזק יותר מול הסל הזה."
                      },
                      {
                          "id":  "reserve",
                          "term":  "מטבע מילואים",
-                         "short":  "",
+                         "short":  "מטבע הליבה המוחזק על ידי משתמשים רשמיים ופרטיים ברחבי העולם",
                          "body":  "לדולר יש את הנתח הגדול ביותר של יתרות המט\"ח העולמיות, חשבוניות סחר ומימון חוצה גבולות. זו הסיבה ששינוי בתעריפים בארה\"ב עובר במהירות לכלכלות אחרות."
                      },
                      {
@@ -867,14 +867,14 @@ window.FED_LOCALES["he"] = {
                  "tickerFunds":  "קרנות פד {low}–{high}%",
                  "tickerIorb":  "IORB {iorb}%",
                  "tickerPce":  "PCE {pce}%",
-                 "tickerCore":  "",
-                 "tickerJob":  "",
-                 "tickerDxy":  "",
-                 "tickerUst":  "",
-                 "tickerBal":  "",
-                 "tickerFomc":  "",
+                 "tickerCore":  "ליבת PCE {core}%",
+                 "tickerJob":  "אבטלה {job}%",
+                 "tickerDxy":  "DXY {dxy}",
+                 "tickerUst":  "10 שנים {ust}%",
+                 "tickerBal":  "מאזן ${bal}T",
+                 "tickerFomc":  "FOMC הבא {range}",
                  "dateShort":  "{month} {day}",
-                 "rangeShort":  "",
+                 "rangeShort":  "{month} {start}–{end}",
                  "pceBar":  "PCE y/y",
                  "coreBar":  "Core PCE",
                  "jobBar":  "אַבטָלָה",

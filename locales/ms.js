@@ -298,7 +298,7 @@ window.FED_LOCALES["ms"] = {
     "quizScore":  "Betul",
     "quizQuestions":  [
                           {
-                              "q":  "",
+                              "q":  "Apakah teras mandat dwi undang-undang Fed?",
                               "options":  [
                                               "Harga dolar dan emas yang stabil",
                                               "Pekerjaan maksimum dan harga yang stabil",
@@ -306,10 +306,10 @@ window.FED_LOCALES["ms"] = {
                                               "Tahun pasaran saham yang positif"
                                           ],
                               "answer":  1,
-                              "explain":  ""
+                              "explain":  "Kongres memberikan pekerjaan maksimum Fed dan harga stabil. Suara kadar pertukaran rasmi dolar duduk dengan Perbendaharaan, bukan dalam sasaran undang-undang Fed."
                           },
                           {
-                              "q":  "",
+                              "q":  "Apakah yang menyebabkan dana suapan berada dalam julat sasaran hari ini?",
                               "options":  [
                                               "Mengeringkan rizab setiap hari",
                                               "Koridor kadar yang ditadbir",
@@ -612,7 +612,7 @@ window.FED_LOCALES["ms"] = {
                          "kicker":  "DATA",
                          "readTime":  "6 min",
                          "img":  "images/powell-press.jpg",
-                         "alt":  "",
+                         "alt":  "Tetapan sidang akhbar Federal Reserve",
                          "title":  "Pengangguran pada 4.0%, senarai gaji hampir tidak berubah: cara membaca pasaran buruh",
                          "summary":  "Kadar pengangguran yang stabil tidak bermakna pengambilan pekerja adalah kukuh. Laporan pekerjaan November meletakkan kadar pengangguran yang baik dan cetakan gaji hampir sifar pada halaman yang sama.",
                          "fact":  "Pada 4 Disember 2026 BLS melaporkan bahawa senarai gaji November jatuh sebanyak 6,000 dan pengangguran ialah 4.0%. Setahun sebelumnya pengangguran ialah 4.5%. Purata pendapatan setiap jam meningkat 3.0% sepanjang tahun.",

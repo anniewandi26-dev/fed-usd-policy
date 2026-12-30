@@ -597,7 +597,7 @@ window.FED_LOCALES["fi"] = {
                      {
                          "id":  "ch-inflation",
                          "num":  "08",
-                         "kicker":  "",
+                         "kicker":  "TIEDOT",
                          "readTime":  "7 min",
                          "img":  "images/eccles-fountain.jpg",
                          "alt":  "Eccles-rakennuksen sisäpihan suihkulähde",
@@ -609,7 +609,7 @@ window.FED_LOCALES["fi"] = {
                      {
                          "id":  "ch-jobs",
                          "num":  "09",
-                         "kicker":  "",
+                         "kicker":  "TIEDOT",
                          "readTime":  "6 min",
                          "img":  "images/powell-press.jpg",
                          "alt":  "Federal Reserven lehdistötilaisuus",

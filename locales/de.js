@@ -255,7 +255,7 @@ window.FED_LOCALES["de"] = {
                          "role":  "Niedrigere Fed-Funds-Grenze"
                      },
                      {
-                         "label":  "",
+                         "label":  "Overnight-Reverse-Repo",
                          "value":  4.00,
                          "role":  "Untergrenze für Nichtbanken"
                      }
@@ -739,7 +739,7 @@ window.FED_LOCALES["de"] = {
                      },
                      {
                          "id":  "iorb",
-                         "term":  "",
+                         "term":  "IORB",
                          "short":  "Zinsen auf Reserveguthaben",
                          "body":  "Die Zinsen, die die Banken an den bei der Fed verbliebenen Reserven verdienen. Dabei handelt es sich um ein wichtiges Basisinstrument: Banken vergeben im Allgemeinen keine Kredite, die deutlich unter dem Zinssatz liegen, den sie risikofrei bei der Zentralbank verdienen können."
                      },
