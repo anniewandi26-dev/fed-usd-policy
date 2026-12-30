@@ -8,7 +8,8 @@
     checks: new Set(),
     quizPicks: {},
     quizRevealed: false,
-    preset: "now"
+    preset: "now",
+    simTouched: false
   };
 
   const $ = (id) => document.getElementById(id);
@@ -233,6 +234,138 @@
       : copy.quizQuestions.length + (state.lang === "en" ? " Qs" : " 题");
   }
 
+  function monthLabel(ym, lang) {
+    const month = Number(String(ym).slice(5, 7));
+    const en = ["", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    return lang === "en" ? en[month] : month + "月";
+  }
+
+  function rateText(value) {
+    return Number(value).toFixed(2);
+  }
+
+  function fundsAction(live, lang) {
+    const month = Number(String(live.fundsChangeDate).slice(5, 7));
+    const day = Number(String(live.fundsChangeDate).slice(8, 10));
+    if (live.fundsChange === "up") return lang === "en" ? ("Raised on " + monthLabel(live.fundsChangeDate, "en") + " " + day) : (month + "月" + day + "日上调");
+    if (live.fundsChange === "down") return lang === "en" ? ("Lowered on " + monthLabel(live.fundsChangeDate, "en") + " " + day) : (month + "月" + day + "日下调");
+    return lang === "en" ? "Target range unchanged" : "目标区间维持不变";
+  }
+
+  function nearDollarHigh(live) {
+    return Number(live.dxy) >= Number(live.dxyHigh21m) * 0.995;
+  }
+
+  function refreshLiveCopy(live) {
+    const snap = data.snapshot;
+    const mid = (Number(live.fundsLow) + Number(live.fundsHigh)) / 2;
+    const balance = Math.round(Number(live.balanceSheetT) * 100) / 100;
+    const other = Math.max(0, Number(live.balanceSheetT) - Number(live.treasuriesT) - Number(live.mbsT));
+    const tsyShare = Number(live.balanceSheetT) ? (Number(live.treasuriesT) / Number(live.balanceSheetT)) * 100 : 0;
+    const mbsShare = Number(live.balanceSheetT) ? (Number(live.mbsT) / Number(live.balanceSheetT)) * 100 : 0;
+    const otherShare = Math.max(0, 100 - tsyShare - mbsShare);
+    const gap = (Number(live.pce) - 2).toFixed(1);
+    const nextStart = live.nextFomcStart;
+    const nextEnd = live.nextFomcEnd;
+    const nextZh = Number(nextStart.slice(5, 7)) + "月" + Number(nextStart.slice(8, 10)) + "–" + Number(nextEnd.slice(8, 10)) + "日";
+    const nextEn = monthLabel(nextStart, "en") + " " + Number(nextStart.slice(8, 10)) + "–" + Number(nextEnd.slice(8, 10));
+    const dollarZh = nearDollarHigh(live) ? "接近21个月高位" : ("最新报价 · " + live.dxyDate);
+    const dollarEn = nearDollarHigh(live) ? "Near a 21-month high" : ("Latest quote · " + live.dxyDate);
+
+    snap.asOf = live.asOf;
+    snap.fundsLow = Number(live.fundsLow);
+    snap.fundsHigh = Number(live.fundsHigh);
+    snap.iorb = Number(live.iorb);
+    snap.onRrp = Number(live.onRrp);
+    snap.srf = Number(live.srf);
+    snap.primaryCredit = Number(live.primaryCredit);
+    snap.pce = Number(live.pce);
+    snap.corePce = Number(live.corePce);
+    snap.unemployment = Number(live.unemployment);
+    snap.dxy = Number(live.dxy);
+    snap.ust10y = Number(live.ust10y);
+    snap.balanceSheetT = Number(live.balanceSheetT);
+
+    ["zh", "en"].forEach((lang) => {
+      const copy = data[lang];
+      const zh = lang === "zh";
+      copy.heroKicker = zh ? ("政策数据 · " + live.asOf) : ("POLICY DATA · " + live.asOf);
+      copy.heroHeading = zh
+        ? ("利率区间 " + rateText(live.fundsLow) + "–" + rateText(live.fundsHigh) + "%，美元指数 " + Number(live.dxy).toFixed(2))
+        : ("Funds range " + rateText(live.fundsLow) + "–" + rateText(live.fundsHigh) + "%, dollar index " + Number(live.dxy).toFixed(2));
+      copy.snapshotNote = zh
+        ? ("首页指标每日自动更新。利率截至 " + live.fundsDate + "；PCE 为 " + monthLabel(live.pceMonth, "zh") + "同比；失业率为 " + monthLabel(live.unemploymentMonth, "zh") + "；美元指数为 " + live.dxyDate + " 报价；10年期美债为 " + live.ust10yDate + " 收盘；资产负债表为 " + live.balanceDate + " H.4.1。深读文章仍按写作当日的新闻背景展开。本页用于学习，不构成投资建议。")
+        : ("Dashboard figures refresh every day. Rates as of " + live.fundsDate + "; PCE is " + monthLabel(live.pceMonth, "en") + " year-over-year; unemployment is " + monthLabel(live.unemploymentMonth, "en") + "; the dollar index is the " + live.dxyDate + " quote; the 10-year yield is the " + live.ust10yDate + " close; the balance sheet is the " + live.balanceDate + " H.4.1. Deep reads stay tied to the news backdrop of the day they were written. This page is for learning, not investment advice.");
+      copy.macros = [
+        { label: zh ? "联邦基金利率" : "Fed funds target", value: rateText(live.fundsLow) + "–" + rateText(live.fundsHigh) + "%", sub: fundsAction(live, lang), tone: "gold" },
+        { label: zh ? "PCE 通胀" : "PCE inflation", value: Number(live.pce).toFixed(1) + "%", sub: zh ? (monthLabel(live.pceMonth, "zh") + "同比 · 核心 " + Number(live.corePce).toFixed(1) + "%") : (monthLabel(live.pceMonth, "en") + " y/y · core " + Number(live.corePce).toFixed(1) + "%"), tone: "red" },
+        { label: zh ? "失业率" : "Unemployment", value: Number(live.unemployment).toFixed(1) + "%", sub: zh ? (monthLabel(live.unemploymentMonth, "zh") + " · 最新公布") : (monthLabel(live.unemploymentMonth, "en") + " · latest release"), tone: "green" },
+        { label: zh ? "美元指数 DXY" : "Dollar index DXY", value: Number(live.dxy).toFixed(2), sub: zh ? dollarZh : dollarEn, tone: "gold" },
+        { label: zh ? "10年期美债" : "10-year Treasury", value: Number(live.ust10y).toFixed(2) + "%", sub: zh ? (live.ust10yDate + " 收盘") : (live.ust10yDate + " close"), tone: "gold" },
+        { label: zh ? "资产负债表" : "Balance sheet", value: (zh ? "" : "$") + Number(live.balanceSheetT).toFixed(3) + "T", sub: zh ? (live.balanceDate + " H.4.1") : ("H.4.1 on " + live.balanceDate), tone: "muted" }
+      ];
+      copy.ticker = zh
+        ? ["联邦基金 " + rateText(live.fundsLow) + "–" + rateText(live.fundsHigh) + "%", "IORB " + rateText(live.iorb) + "%", "PCE " + Number(live.pce).toFixed(1) + "%", "核心 PCE " + Number(live.corePce).toFixed(1) + "%", "失业率 " + Number(live.unemployment).toFixed(1) + "%", "DXY " + Number(live.dxy).toFixed(2), "10年期 " + Number(live.ust10y).toFixed(2) + "%", "资产负债表 " + Number(live.balanceSheetT).toFixed(3) + "万亿", "下次 FOMC " + nextZh]
+        : ["Fed funds " + rateText(live.fundsLow) + "–" + rateText(live.fundsHigh) + "%", "IORB " + rateText(live.iorb) + "%", "PCE " + Number(live.pce).toFixed(1) + "%", "Core PCE " + Number(live.corePce).toFixed(1) + "%", "Unemployment " + Number(live.unemployment).toFixed(1) + "%", "DXY " + Number(live.dxy).toFixed(2), "10-year " + Number(live.ust10y).toFixed(2) + "%", "Balance sheet $" + Number(live.balanceSheetT).toFixed(3) + "T", "Next FOMC " + nextEn];
+      copy.mandateBars = [
+        { label: zh ? "PCE 同比" : "PCE y/y", value: Number(live.pce), max: Math.max(5, Math.ceil(Number(live.pce) + 0.5)), target: 2, tone: "red", note: zh ? ("高于 2% 目标 " + gap + " 个百分点") : (gap + " points above the 2% goal") },
+        { label: zh ? "核心 PCE" : "Core PCE", value: Number(live.corePce), max: Math.max(5, Math.ceil(Number(live.corePce) + 0.5)), target: 2, tone: "gold", note: zh ? "仍明显高于目标" : "Still well above target" },
+        { label: zh ? "失业率" : "Unemployment", value: Number(live.unemployment), max: 8, target: null, tone: "green", note: zh ? "没有单一法定目标，只作对照" : "No legal numeric goal; shown only as a contrast" }
+      ];
+      if (Number(live.pce) <= 2) copy.mandateBars[0].note = zh ? "已回到 2% 目标附近或下方" : "At or below the 2% goal";
+      if (Number(live.corePce) <= 2.2) copy.mandateBars[1].note = zh ? "已接近 2% 目标" : "Close to the 2% goal";
+      copy.simPresets = copy.simPresets.map((preset) => {
+        if (preset.id === "now") return { id: "now", label: preset.label, rate: mid, inflation: Number(live.pce), balance: balance };
+        if (preset.id === "hike") return { id: "hike", label: preset.label, rate: mid + 0.25, inflation: Number(live.pce), balance: balance };
+        if (preset.id === "cool") return { id: "cool", label: preset.label, rate: mid, inflation: 2.4, balance: balance };
+        if (preset.id === "ease") return { id: "ease", label: preset.label, rate: Math.max(0.125, mid - 1), inflation: Number(live.pce), balance: 8.2 };
+        return preset;
+      });
+      copy.corridor = [
+        { label: copy.corridor[0].label, value: Number(live.srf), role: copy.corridor[0].role },
+        { label: copy.corridor[1].label, value: Number(live.fundsHigh), role: copy.corridor[1].role },
+        { label: copy.corridor[2].label, value: Number(live.iorb), role: copy.corridor[2].role },
+        { label: copy.corridor[3].label, value: Number(live.fundsLow), role: copy.corridor[3].role },
+        { label: copy.corridor[4].label, value: Number(live.onRrp), role: copy.corridor[4].role }
+      ];
+      copy.holdingsTitle = zh ? (Number(live.balanceSheetT).toFixed(3) + " 万亿主要装了什么") : ("What sits inside $" + Number(live.balanceSheetT).toFixed(3) + " trillion");
+      copy.holdingsDesc = zh ? (live.balanceDate + " H.4.1：国债和机构按揭支持证券仍是资产负债表的主体。") : ("The " + live.balanceDate + " H.4.1 still shows Treasuries and agency mortgage-backed securities as the bulk of the portfolio.");
+      copy.holdings = [
+        { label: copy.holdings[0].label, value: zh ? (Number(live.treasuriesT).toFixed(2) + " 万亿") : ("$" + Number(live.treasuriesT).toFixed(2) + " trillion"), share: Number(tsyShare.toFixed(1)) },
+        { label: copy.holdings[1].label, value: zh ? (Number(live.mbsT).toFixed(2) + " 万亿") : ("$" + Number(live.mbsT).toFixed(2) + " trillion"), share: Number(mbsShare.toFixed(1)) },
+        { label: copy.holdings[2].label, value: zh ? ("约 " + other.toFixed(2) + " 万亿") : ("About $" + other.toFixed(2) + " trillion"), share: Number(otherShare.toFixed(1)) }
+      ];
+      copy.toolsRows = [
+        [copy.toolsRows[0][0], rateText(live.fundsLow) + "% – " + rateText(live.fundsHigh) + "%"],
+        [copy.toolsRows[1][0], rateText(live.iorb) + "%"],
+        [copy.toolsRows[2][0], rateText(live.onRrp) + "%"],
+        [copy.toolsRows[3][0], rateText(live.srf) + "%"],
+        [copy.toolsRows[4][0], rateText(live.primaryCredit) + "%"],
+        [zh ? ("资产负债表（" + live.balanceDate + "）") : ("Balance sheet (" + live.balanceDate + ")"), zh ? (Number(live.balanceSheetT).toFixed(3) + " 万亿美元") : ("$" + Number(live.balanceSheetT).toFixed(3) + " trillion")]
+      ];
+      copy.sources = zh
+        ? "首页数字每日自动更新，来源包括纽约联储、FRED、BEA、BLS、美联储 H.4.1、美国财政部收益率曲线，以及美元指数公开报价。深读文章保留写作当日的背景。"
+        : "Dashboard figures refresh daily from the New York Fed, FRED, BEA, BLS, the Fed H.4.1, the U.S. Treasury yield curve, and a public dollar-index quote. Deep reads keep the backdrop of the day they were written.";
+    });
+  }
+
+  function applyLive(live) {
+    if (!live || live.fundsLow == null || live.pce == null || live.dxy == null || live.ust10y == null || live.balanceSheetT == null) return;
+    refreshLiveCopy(live);
+    applyCopy();
+    if (!state.simTouched) applyPreset("now");
+  }
+
+  function loadLive() {
+    fetch("live.json?ts=" + Date.now(), { cache: "no-store" })
+      .then((response) => {
+        if (!response.ok) throw new Error("live.json");
+        return response.json();
+      })
+      .then(applyLive)
+      .catch(() => {});
+  }
+
   function applyCopy() {
     const copy = t();
     document.documentElement.lang = state.lang === "en" ? "en" : "zh-CN";
@@ -367,7 +500,11 @@
     $("tankState").textContent = tightness >= 48 ? copy.tankTight : copy.tankLoose;
     $("simReadout").textContent = copy.realRateLabel + " " + real.toFixed(2) + "% · " + copy.tankLabel + " " + tightness.toFixed(0);
 
-    const baseline = { rate: 4.125, inflation: 3.8, balance: 6.76 };
+    const baseline = {
+      rate: (Number(data.snapshot.fundsLow) + Number(data.snapshot.fundsHigh)) / 2,
+      inflation: Number(data.snapshot.pce),
+      balance: Math.round(Number(data.snapshot.balanceSheetT) * 100) / 100
+    };
     const dRate = rate - baseline.rate;
     const dInf = inflation - baseline.inflation;
     const dBal = balance - baseline.balance;
@@ -467,6 +604,7 @@
 
     ["sliderRate", "sliderInflation", "sliderBalance"].forEach((id) => {
       $(id).addEventListener("input", () => {
+        state.simTouched = true;
         markCustomPreset();
         updateSimulator();
       });
@@ -474,7 +612,10 @@
 
     $("simPresets").addEventListener("click", (event) => {
       const btn = event.target.closest("[data-preset]");
-      if (btn) applyPreset(btn.dataset.preset);
+      if (btn) {
+        state.simTouched = true;
+        applyPreset(btn.dataset.preset);
+      }
     });
 
     $("chapterPills").addEventListener("click", (event) => {
@@ -572,5 +713,6 @@
   bindImageFallback($("heroImg"), $("heroFallback"));
   bindEvents();
   applyCopy();
+  loadLive();
   updateProgress();
 })();

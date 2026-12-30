@@ -233,7 +233,7 @@ window.FED_DATA = {
     sheetClose: "关闭",
     footer: "本页整理公开资料，用于理解美联储制度、利率工具与美元角色。数字会随官方发布更新。内容不构成投资、交易或法律建议。",
     sourcesLabel: "主要来源",
-    sources: "Federal Reserve FOMC 声明与实施说明、H.4.1、BLS、BEA、美国财政部收益率曲线。",
+    sources: "首页数字每日自动更新，来源包括纽约联储、FRED、BEA、BLS、美联储 H.4.1、美国财政部收益率曲线，以及美元指数公开报价。",
     articles: [
       {
         id: "ch-fed",
@@ -785,7 +785,7 @@ window.FED_DATA = {
     sheetClose: "Close",
     footer: "This page compiles public sources to explain the Fed’s mandate, rate tools, and the dollar’s role. Figures change when official releases update. Nothing here is investment, trading, or legal advice.",
     sourcesLabel: "Main sources",
-    sources: "FOMC statement and implementation note, H.4.1, BLS, BEA, and the U.S. Treasury yield curve.",
+    sources: "Dashboard figures refresh daily from the New York Fed, FRED, BEA, BLS, the Fed H.4.1, the U.S. Treasury yield curve, and a public dollar-index quote.",
     articles: [
       {
         id: "ch-fed",
