@@ -750,3 +750,344 @@ img {
 .hidden {
   display: none !important;
 }
+
+.app-shell {
+  padding-bottom: 88px;
+}
+
+.ticker-wrap {
+  overflow: hidden;
+  border-bottom: 1px solid var(--border-subtle);
+  background: rgba(245, 158, 11, 0.06);
+}
+
+.ticker-track {
+  display: flex;
+  gap: 18px;
+  width: max-content;
+  padding: 8px 0;
+  animation: ticker-move 28s linear infinite;
+}
+
+.ticker-item {
+  flex-shrink: 0;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  color: var(--gold);
+  white-space: nowrap;
+}
+
+.ticker-item::after {
+  content: "·";
+  margin-left: 18px;
+  color: var(--text-muted);
+}
+
+@keyframes ticker-move {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.macro-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.mandate-bars,
+.holdings-list,
+.corridor-list,
+.path-list,
+.timeline-list,
+.check-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mandate-row,
+.holding-row,
+.corridor-row {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+}
+
+.mandate-top,
+.holding-top,
+.corridor-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12.5px;
+  margin-bottom: 6px;
+}
+
+.mandate-note,
+.holding-note,
+.corridor-role {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 6px;
+}
+
+.bar-track {
+  position: relative;
+  height: 8px;
+  background: #1e293b;
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 99px;
+}
+
+.bar-fill.red { background: linear-gradient(90deg, #f97316, var(--red)); }
+.bar-fill.gold { background: linear-gradient(90deg, #fbbf24, var(--gold)); }
+.bar-fill.green { background: linear-gradient(90deg, #34d399, var(--green)); }
+.bar-fill.muted { background: linear-gradient(90deg, #64748b, #94a3b8); }
+
+.bar-target {
+  position: absolute;
+  top: -3px;
+  width: 2px;
+  height: 14px;
+  background: var(--text-primary);
+  opacity: 0.7;
+}
+
+.preset-label {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.preset-row {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  margin-bottom: 14px;
+}
+
+.preset-row::-webkit-scrollbar {
+  display: none;
+}
+
+.preset-btn {
+  flex-shrink: 0;
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.preset-btn.active {
+  background: var(--gold-soft);
+  color: var(--gold);
+  border-color: var(--border-gold);
+}
+
+.subhead {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.subhead-title {
+  font-size: 15px;
+  font-weight: 800;
+  margin: 2px 0 6px;
+}
+
+.path-step,
+.timeline-item,
+.check-item,
+.quiz-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 12px;
+}
+
+.path-step {
+  width: 100%;
+  text-align: left;
+  color: inherit;
+  cursor: pointer;
+}
+
+.path-kicker,
+.timeline-year {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  color: var(--gold);
+}
+
+.path-title,
+.timeline-title,
+.quiz-q {
+  font-size: 14px;
+  font-weight: 800;
+  margin: 2px 0 6px;
+}
+
+.path-body,
+.timeline-body,
+.quiz-explain {
+  display: none;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.path-step.is-open .path-body,
+.timeline-item.is-open .timeline-body,
+.quiz-card.is-revealed .quiz-explain {
+  display: block;
+}
+
+.timeline-item {
+  width: 100%;
+  text-align: left;
+  color: inherit;
+  cursor: pointer;
+  border-left: 3px solid var(--border-gold);
+}
+
+.check-item {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  cursor: pointer;
+  color: inherit;
+  width: 100%;
+  text-align: left;
+}
+
+.check-box {
+  flex: 0 0 18px;
+  height: 18px;
+  margin-top: 3px;
+  border-radius: 5px;
+  border: 1px solid var(--border-gold);
+  background: transparent;
+}
+
+.check-item.is-done .check-box {
+  background: var(--gold);
+}
+
+.check-item.is-done span:last-child {
+  color: var(--text-muted);
+  text-decoration: line-through;
+}
+
+.quiz-card {
+  margin-bottom: 10px;
+}
+
+.quiz-options {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.quiz-option {
+  width: 100%;
+  text-align: left;
+  background: rgba(0, 0, 0, 0.22);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 12.5px;
+  cursor: pointer;
+}
+
+.quiz-option.is-picked {
+  border-color: var(--border-gold);
+  background: var(--gold-soft);
+  color: var(--gold);
+}
+
+.quiz-option.is-right {
+  border-color: rgba(16, 185, 129, 0.45);
+  background: var(--green-soft);
+  color: #a7f3d0;
+}
+
+.quiz-option.is-wrong {
+  border-color: rgba(239, 68, 68, 0.45);
+  background: var(--red-soft);
+  color: #fecaca;
+}
+
+.quiz-reset {
+  margin-top: 8px;
+}
+
+.chair-card {
+  cursor: pointer;
+  text-align: left;
+  color: inherit;
+}
+
+.chair-tap-hint {
+  font-size: 12px;
+  color: var(--gold);
+  margin: -6px 0 10px;
+}
+
+.bottom-dock {
+  position: fixed;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: min(480px, 100%);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  padding: 8px 12px calc(8px + env(safe-area-inset-bottom));
+  background: rgba(9, 12, 18, 0.94);
+  border-top: 1px solid var(--border-subtle);
+  backdrop-filter: blur(14px);
+  z-index: 950;
+}
+
+.dock-btn {
+  background: transparent;
+  color: var(--text-secondary);
+  border: 0;
+  border-radius: 10px;
+  padding: 8px 4px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.dock-btn.active {
+  background: var(--gold-soft);
+  color: var(--gold);
+}
+
+#mandate,
+#simulator,
+#tools,
+#path,
+#timeline,
+#checklist,
+#quiz,
+#chairs,
+#glossary,
+#articles,
+.article-card {
+  scroll-margin-top: 118px;
+}

@@ -32,16 +32,139 @@ window.FED_DATA = {
       { label: "联邦基金利率", value: "4.00–4.25%", sub: "12月9日加息25个基点", tone: "gold" },
       { label: "PCE 通胀", value: "3.8%", sub: "11月同比 · 核心 3.4%", tone: "red" },
       { label: "失业率", value: "4.0%", sub: "11月 · 劳动力市场仍稳", tone: "green" },
-      { label: "美元指数 DXY", value: "106.8", sub: "接近21个月高位", tone: "gold" }
+      { label: "美元指数 DXY", value: "106.8", sub: "接近21个月高位", tone: "gold" },
+      { label: "10年期美债", value: "5.07%", sub: "12月30日盘中附近", tone: "gold" },
+      { label: "资产负债表", value: "6.758T", sub: "12月23日 H.4.1", tone: "muted" }
     ],
     pills: [
       { id: "overview", label: "总览" },
+      { id: "mandate", label: "使命" },
       { id: "simulator", label: "模拟" },
       { id: "tools", label: "工具" },
+      { id: "path", label: "传导" },
+      { id: "timeline", label: "年表" },
       { id: "articles", label: "深读" },
+      { id: "quiz", label: "测验" },
       { id: "chairs", label: "主席" },
       { id: "glossary", label: "术语" }
     ],
+    ticker: [
+      "联邦基金 4.00–4.25%",
+      "IORB 4.15%",
+      "PCE 3.8%",
+      "核心 PCE 3.4%",
+      "失业率 4.0%",
+      "DXY 106.8",
+      "10年期 5.07%",
+      "资产负债表 6.758万亿",
+      "下次 FOMC 1月26–27日"
+    ],
+    mandateTag: "DUAL MANDATE",
+    mandateTitle: "通胀离目标还有多远",
+    mandateDesc: "双重使命里，物价稳定有明确数字：PCE 长期目标是 2%。就业没有单一目标值，所以这里用通胀缺口做主视觉，失业率只作对照。",
+    mandateBars: [
+      { label: "PCE 同比", value: 3.8, max: 5, target: 2, tone: "red", note: "高于 2% 目标 1.8 个百分点" },
+      { label: "核心 PCE", value: 3.4, max: 5, target: 2, tone: "gold", note: "仍明显高于目标" },
+      { label: "失业率", value: 4.0, max: 8, target: null, tone: "green", note: "劳动力市场仍稳，没有单一法定目标" }
+    ],
+    pathTag: "TRANSMISSION",
+    pathTitle: "一次加息，会沿着哪几条管道走",
+    pathDesc: "点开每一步，看利率如何传到美元、美债和生活成本。传导有先后，也有泄漏。",
+    pathSteps: [
+      { title: "FOMC 给出目标区间", body: "委员会先决定联邦基金利率停在哪一段。12月9日的结果是 4.00%–4.25%。" },
+      { title: "纽约联储把利率留在走廊里", body: "IORB、隔夜逆回购和常备回购把隔夜资金价格托住或封顶，银行间利率通常不会自己跑出区间。" },
+      { title: "短端国债和融资成本重定价", body: "国库券、回购、商业票据最先反应。信用卡和浮动利率贷款随后跟上。" },
+      { title: "长端美债、按揭和估值", body: "10年期还要消化增长、通胀预期和国债供给。按揭和长久期资产因此不会和短端一比一移动。" },
+      { title: "美元与跨境资金", body: "利差变化会改写持有美元资产的相对回报。DXY、新兴市场货币和大宗商品报价都会跟着交易预期。" },
+      { title: "通胀、就业与下一轮决策", body: "政策有时滞。今天的加息，往往要几个季度后才充分进入物价和就业，再反馈到下一次议息。" }
+    ],
+    timelineTag: "TIMELINE",
+    timelineTitle: "美联储与美元的几段关键转折",
+    timelineDesc: "制度、抗通胀信誉和危机工具，是今天读新闻的背景板。",
+    timeline: [
+      { year: "1913", title: "联邦储备法", body: "美国建立联邦储备体系，把货币发行、清算和最后贷款人职能放进同一套央行框架。" },
+      { year: "1951", title: "财政部–联储协议", body: "美联储重新获得独立设定利率的空间。马丁后来用“宴会正热闹时拿走酒杯”概括逆周期约束。" },
+      { year: "1971", title: "美元与黄金脱钩", body: "布雷顿森林体系结束，主要货币转向浮动汇率。美元的储备角色还在，汇率波动从此更直接进入政策讨论。" },
+      { year: "1979", title: "沃尔克冲击", body: "美联储用极高利率打碎大通胀。短期衰退代价很大，却重建了央行抗通胀信誉。" },
+      { year: "2008", title: "零利率与量化宽松", body: "政策利率贴近下限后，大规模资产购买成为压低长期利率、补充准备金的主工具。" },
+      { year: "2022", title: "快速加息周期", body: "疫情后通胀高企，委员会从接近零的利率快速上调，美元和全球融资条件同步收紧。" },
+      { year: "2026", title: "加息重新启动", body: "沃什于5月22日就任主席。9月启动本轮加息，12月9日再加25个基点至4.00%–4.25%。" }
+    ],
+    simPresetsLabel: "一键情景",
+    simPresets: [
+      { id: "now", label: "当前快照", rate: 4.125, inflation: 3.8, balance: 6.76 },
+      { id: "hike", label: "再加一次息", rate: 4.375, inflation: 3.8, balance: 6.76 },
+      { id: "cool", label: "通胀回落到2.4%", rate: 4.125, inflation: 2.4, balance: 6.76 },
+      { id: "ease", label: "扩表宽松", rate: 3.125, inflation: 3.8, balance: 8.2 }
+    ],
+    corridorTag: "RATE CORRIDOR",
+    corridorTitle: "走廊里每一档利率站在哪",
+    corridorDesc: "从下往上看：地板、准备金利率、目标区间，再到天花板。数字来自12月9日决议后的实施框架。",
+    corridor: [
+      { label: "常备回购 / 一级信贷", value: 4.25, role: "天花板附近" },
+      { label: "目标区间上限", value: 4.25, role: "联邦基金上沿" },
+      { label: "准备金余额利率 IORB", value: 4.15, role: "银行存放准备金的回报" },
+      { label: "目标区间下限", value: 4.00, role: "联邦基金下沿" },
+      { label: "隔夜逆回购", value: 4.00, role: "非银机构的利率地板" }
+    ],
+    holdingsTag: "BALANCE SHEET",
+    holdingsTitle: "6.758 万亿主要装了什么",
+    holdingsDesc: "12月23日 H.4.1：国债和机构按揭支持证券仍是资产负债表的主体。",
+    holdings: [
+      { label: "美国国债", value: "4.61 万亿", share: 68.2 },
+      { label: "机构 MBS", value: "1.87 万亿", share: 27.7 },
+      { label: "其他资产", value: "约 0.28 万亿", share: 4.1 }
+    ],
+    checkTag: "HOW TO READ",
+    checkTitle: "读一次议息，按这五步打勾",
+    checkDesc: "下次会议是 2027年1月26–27日。先把阅读顺序固定下来，新闻标题就不容易带跑。",
+    checks: [
+      "决议是加息、降息还是按兵不动，票数是否一致",
+      "声明相对上一份，删了或加了哪几句",
+      "点阵图中位数和离散程度有没有变",
+      "发布会更担心通胀，还是更担心就业",
+      "三周后的纪要，把这次行动写成一次性还是一轮周期"
+    ],
+    quizTag: "QUICK CHECK",
+    quizTitle: "四道题，看看有没有读进去",
+    quizDesc: "答完会给出对错和一句解释。这是阅读练习，不是考试。",
+    quizSubmit: "查看得分",
+    quizReset: "再做一次",
+    quizScore: "答对",
+    quizQuestions: [
+      {
+        q: "美联储法定双重使命的核心是什么？",
+        options: ["稳定美元汇率与黄金价格", "最大就业与物价稳定", "财政部发债成本最低", "股市每年正收益"],
+        answer: 1,
+        explain: "国会交给美联储的核心目标是最大就业和物价稳定。美元汇率主要由财政部对外表述，不是美联储的法定目标。"
+      },
+      {
+        q: "今天把联邦基金利率留在目标区间里，主要靠什么？",
+        options: ["每天精确抽干准备金", "管理利率构成的走廊", "财政部直接规定存贷款利率", "美元指数自动调节"],
+        answer: 1,
+        explain: "充裕准备金框架下，IORB 和隔夜逆回购托住底部，贴现窗和常备回购提供顶部附近的天花板。"
+      },
+      {
+        q: "点阵图上的每一个点代表什么？",
+        options: ["一次加息25个基点", "一位与会者的利率判断", "市场对下次会议的定价", "财政部的汇率立场"],
+        answer: 1,
+        explain: "点阵图记录每位与会者认为合适的政策利率，不是委员会投票结果，也不是承诺路径。"
+      },
+      {
+        q: "分析“美元大涨”时，哪一组问题最有用？",
+        options: ["只看当天 DXY 收盘", "利率预期、避险需求、或其他经济体自身出事", "只看黄金有没有上涨", "只看美联储主席当天有没有讲话"],
+        answer: 1,
+        explain: "三种力量都能推高美元，政策含义不同：美国利率、避险资金，或其他经济体自己的问题。"
+      }
+    ],
+    dock: [
+      { id: "overview", label: "总览" },
+      { id: "simulator", label: "模拟" },
+      { id: "articles", label: "深读" },
+      { id: "quiz", label: "测验" }
+    ],
+    chairTap: "点卡片看这一任期留下了什么",
+    chairsTapHint: "点开卡片，看任期里的关键选择。",
     simTag: "POLICY LAB",
     simTitle: "利率、通胀与美元传导模拟器",
     simDesc: "拖动政策利率、通胀和资产负债表，看金融条件“水位”以及美元、美债、黄金、股市的示意反应。这是教学模型，不是预测。",
@@ -217,13 +340,13 @@ window.FED_DATA = {
       }
     ],
     chairs: [
-      { img: "images/chair-warsh.jpg", name: "凯文·沃什", years: "2026年至今", note: "第17任主席。2026年5月22日就职，任内面对通胀回升，委员会于9月和12月再度加息。" },
-      { img: "images/chair-powell.jpg", name: "杰罗姆·鲍威尔", years: "2018–2026", note: "应对疫情冲击与随后的高通胀。先把利率降至接近零并扩表，再于2022年起快速加息。" },
-      { img: "images/chair-yellen.jpg", name: "珍妮特·耶伦", years: "2014–2018", note: "首位女性主席。在危机后缓慢正常化利率，强调劳动力市场修复和前瞻指引。" },
-      { img: "images/chair-bernanke.jpg", name: "本·伯南克", years: "2006–2014", note: "金融危机期间把利率降至零，并开创大规模资产购买。学术背景是大萧条研究。" },
-      { img: "images/chair-greenspan.jpg", name: "艾伦·格林斯潘", years: "1987–2006", note: "长任期横跨多轮扩张。以风险管理和较低通胀著称，也留下资产泡沫争论。" },
-      { img: "images/chair-volcker.jpg", name: "保罗·沃尔克", years: "1979–1987", note: "以极高利率打碎1970年代大通胀。短期衰退代价很大，却重建了央行抗通胀信誉。" },
-      { img: "images/chair-martin.jpg", name: "威廉·麦克切斯尼·马丁", years: "1951–1970", note: "任期最长的主席之一。名言是在宴会正热闹时把酒杯拿走，强调逆周期约束。" }
+      { img: "images/chair-warsh.jpg", name: "凯文·沃什", years: "2026年至今", note: "第17任主席。2026年5月22日就职，任内面对通胀回升，委员会于9月和12月再度加息。", detail: "沃什于2026年5月22日就任第17任主席。通胀重新抬头后，委员会在9月启动本轮加息，12月9日再以12比0上调25个基点。读他的任期，重点是通胀是否回到2%路径，以及委员会是否继续把“进一步收紧”留在桌面上。" },
+      { img: "images/chair-powell.jpg", name: "杰罗姆·鲍威尔", years: "2018–2026", note: "应对疫情冲击与随后的高通胀。先把利率降至接近零并扩表，再于2022年起快速加息。", detail: "鲍威尔任期横跨疫情冲击和随后的高通胀。2020年利率降至接近零并大幅扩表；2022年起快速加息，把抗通胀重新放到政策中心。市场记住的是危机工具和事后纠偏可以发生在同一任期。" },
+      { img: "images/chair-yellen.jpg", name: "珍妮特·耶伦", years: "2014–2018", note: "首位女性主席。在危机后缓慢正常化利率，强调劳动力市场修复和前瞻指引。", detail: "耶伦是首位女性主席。她在危机后缓慢抬升利率，沟通上强调劳动力市场修复、前瞻指引，以及不要过早收紧。正常化被设计成可预期的台阶，而不是突然转向。" },
+      { img: "images/chair-bernanke.jpg", name: "本·伯南克", years: "2006–2014", note: "金融危机期间把利率降至零，并开创大规模资产购买。学术背景是大萧条研究。", detail: "伯南克在金融危机中把利率降至零，并推动大规模资产购买。非常规工具从紧急安排变成后危机时代的政策工具箱。他的研究背景是大萧条，这也影响了危机中“不能让金融体系停摆”的判断。" },
+      { img: "images/chair-greenspan.jpg", name: "艾伦·格林斯潘", years: "1987–2006", note: "长任期横跨多轮扩张。以风险管理和较低通胀著称，也留下资产泡沫争论。", detail: "格林斯潘任期很长，横跨多轮扩张。市场一度把他的风险管理视为低通胀、低波动的一部分。后来的争论集中在：对资产泡沫是否过于容忍，以及“格林斯潘对策”是否制造了新的道德风险。" },
+      { img: "images/chair-volcker.jpg", name: "保罗·沃尔克", years: "1979–1987", note: "以极高利率打碎1970年代大通胀。短期衰退代价很大，却重建了央行抗通胀信誉。", detail: "沃尔克接任时，美国仍困在高通胀里。他把政策利率推到极高水平，短期衰退代价很大，但通胀预期被重新锚定。后来的央行独立性讨论，经常回到这一段：抗通胀信誉需要看得见的代价来重建。" },
+      { img: "images/chair-martin.jpg", name: "威廉·麦克切斯尼·马丁", years: "1951–1970", note: "任期最长的主席之一。名言是在宴会正热闹时把酒杯拿走，强调逆周期约束。", detail: "马丁任期从财政部–联储协议之后开始，是任期最长的主席之一。他强调央行要在经济过热时提前收手。那句“宴会正热闹时把酒杯拿走”，后来成了逆周期政策最常被引用的比喻。" }
     ],
     glossary: [
       { id: "fomc", term: "FOMC", short: "联邦公开市场委员会", body: "美国货币政策的决策机构。成员包括理事会全体理事、纽约联储主席，以及其余地区联储主席中每年轮换的投票委员。每年通常召开八次例会。" },
@@ -258,16 +381,139 @@ window.FED_DATA = {
       { label: "Fed funds target", value: "4.00–4.25%", sub: "Raised 25 bp on 9 Dec", tone: "gold" },
       { label: "PCE inflation", value: "3.8%", sub: "Nov y/y · core 3.4%", tone: "red" },
       { label: "Unemployment", value: "4.0%", sub: "November · job gains near labor-force growth", tone: "green" },
-      { label: "Dollar index DXY", value: "106.8", sub: "Near a 21-month high", tone: "gold" }
+      { label: "Dollar index DXY", value: "106.8", sub: "Near a 21-month high", tone: "gold" },
+      { label: "10-year Treasury", value: "5.07%", sub: "Around 30 Dec intraday", tone: "gold" },
+      { label: "Balance sheet", value: "$6.758T", sub: "H.4.1 on 23 Dec", tone: "muted" }
     ],
     pills: [
       { id: "overview", label: "Overview" },
+      { id: "mandate", label: "Mandate" },
       { id: "simulator", label: "Lab" },
       { id: "tools", label: "Tools" },
+      { id: "path", label: "Path" },
+      { id: "timeline", label: "Timeline" },
       { id: "articles", label: "Read" },
+      { id: "quiz", label: "Quiz" },
       { id: "chairs", label: "Chairs" },
       { id: "glossary", label: "Terms" }
     ],
+    ticker: [
+      "Fed funds 4.00–4.25%",
+      "IORB 4.15%",
+      "PCE 3.8%",
+      "Core PCE 3.4%",
+      "Unemployment 4.0%",
+      "DXY 106.8",
+      "10-year 5.07%",
+      "Balance sheet $6.758T",
+      "Next FOMC 26–27 Jan"
+    ],
+    mandateTag: "DUAL MANDATE",
+    mandateTitle: "How far is inflation from the goal",
+    mandateDesc: "Stable prices has a number: 2 percent PCE over the longer run. Employment has no single target, so this panel leads with the inflation gap and uses unemployment only as a contrast.",
+    mandateBars: [
+      { label: "PCE y/y", value: 3.8, max: 5, target: 2, tone: "red", note: "1.8 points above the 2% goal" },
+      { label: "Core PCE", value: 3.4, max: 5, target: 2, tone: "gold", note: "Still well above target" },
+      { label: "Unemployment", value: 4.0, max: 8, target: null, tone: "green", note: "Labor market still steady; no legal numeric goal" }
+    ],
+    pathTag: "TRANSMISSION",
+    pathTitle: "Where a hike actually travels",
+    pathDesc: "Open each step to see how a rate decision reaches the dollar, Treasuries, and household costs. Transmission is sequenced, and it leaks.",
+    pathSteps: [
+      { title: "The FOMC sets a target range", body: "The Committee first decides which band fed funds should occupy. On 9 December that band became 4.00%–4.25%." },
+      { title: "The New York Fed keeps trades inside the corridor", body: "IORB, overnight reverse repo, and standing repo pin or cap overnight funding, so the funds rate usually does not wander out of the range on its own." },
+      { title: "Front-end yields and funding costs reprice", body: "Bills, repo, and commercial paper move first. Credit cards and floating-rate loans follow." },
+      { title: "Long Treasuries, mortgages, and valuations", body: "The 10-year yield also digests growth, inflation expectations, and Treasury supply. Mortgages and long-duration assets therefore do not move one-for-one with the front end." },
+      { title: "The dollar and cross-border capital", body: "A change in rate gaps rewrites the relative return on dollar assets. DXY, emerging-market currencies, and commodity quotes then trade the new expectation." },
+      { title: "Inflation, jobs, and the next decision", body: "Policy works with lags. A hike decided today often needs several quarters to show up fully in prices and employment, then feeds the next meeting." }
+    ],
+    timelineTag: "TIMELINE",
+    timelineTitle: "Turns that still shape Fed and dollar stories",
+    timelineDesc: "Institutions, anti-inflation credibility, and crisis tools are the backdrop for today’s headlines.",
+    timeline: [
+      { year: "1913", title: "Federal Reserve Act", body: "The United States created the Federal Reserve System, putting note issue, clearing, and lender-of-last-resort functions inside one central-bank framework." },
+      { year: "1951", title: "Treasury–Fed Accord", body: "The Fed regained room to set rates independently. Martin later described the job as taking away the punch bowl just as the party gets going." },
+      { year: "1971", title: "The dollar leaves gold", body: "Bretton Woods ended and major currencies moved toward floating rates. The dollar kept its reserve role, but the exchange rate entered policy debate more directly." },
+      { year: "1979", title: "The Volcker shock", body: "The Fed used extremely high rates to break the Great Inflation. The recession cost was severe; the gain was restored anti-inflation credibility." },
+      { year: "2008", title: "Zero rates and QE", body: "Once the policy rate sat near its floor, large-scale asset purchases became the main tool for lowering longer-term yields and adding reserves." },
+      { year: "2022", title: "A rapid hiking cycle", body: "After pandemic-era inflation ran hot, the Committee lifted rates quickly from near zero. The dollar and global funding conditions tightened together." },
+      { year: "2026", title: "Hikes restart", body: "Warsh became chair on 22 May. The Committee restarted hikes in September, then raised the range another 25 basis points to 4.00%–4.25% on 9 December." }
+    ],
+    simPresetsLabel: "One-tap scenarios",
+    simPresets: [
+      { id: "now", label: "Current snapshot", rate: 4.125, inflation: 3.8, balance: 6.76 },
+      { id: "hike", label: "One more hike", rate: 4.375, inflation: 3.8, balance: 6.76 },
+      { id: "cool", label: "Inflation cools to 2.4%", rate: 4.125, inflation: 2.4, balance: 6.76 },
+      { id: "ease", label: "Balance-sheet ease", rate: 3.125, inflation: 3.8, balance: 8.2 }
+    ],
+    corridorTag: "RATE CORRIDOR",
+    corridorTitle: "Where each administered rate sits",
+    corridorDesc: "Read from the floor up: reverse repo, interest on reserves, the target range, then the ceiling. Figures follow the 9 December implementation framework.",
+    corridor: [
+      { label: "Standing repo / primary credit", value: 4.25, role: "Near the ceiling" },
+      { label: "Top of the target range", value: 4.25, role: "Upper fed-funds bound" },
+      { label: "Interest on reserve balances", value: 4.15, role: "What banks earn on reserves" },
+      { label: "Bottom of the target range", value: 4.00, role: "Lower fed-funds bound" },
+      { label: "Overnight reverse repo", value: 4.00, role: "Floor for non-banks" }
+    ],
+    holdingsTag: "BALANCE SHEET",
+    holdingsTitle: "What sits inside $6.758 trillion",
+    holdingsDesc: "The 23 December H.4.1 still shows Treasuries and agency mortgage-backed securities as the bulk of the portfolio.",
+    holdings: [
+      { label: "U.S. Treasuries", value: "$4.61 trillion", share: 68.2 },
+      { label: "Agency MBS", value: "$1.87 trillion", share: 27.7 },
+      { label: "Other assets", value: "About $0.28 trillion", share: 4.1 }
+    ],
+    checkTag: "HOW TO READ",
+    checkTitle: "Five checks for the next FOMC",
+    checkDesc: "The next meeting is 26–27 January 2027. Fix the reading order first, and headlines are less likely to pull you off course.",
+    checks: [
+      "Was it a hike, a cut, or a hold, and was the vote unanimous?",
+      "Which sentences were added or deleted versus the last statement?",
+      "Did the dot-plot median or the spread change?",
+      "Did the press conference sound more worried about inflation or jobs?",
+      "Three weeks later, do the minutes treat the move as a one-off or a cycle?"
+    ],
+    quizTag: "QUICK CHECK",
+    quizTitle: "Four questions to test the read",
+    quizDesc: "After you answer, the page shows right or wrong and one sentence of explanation. This is a reading drill, not an exam.",
+    quizSubmit: "See the score",
+    quizReset: "Try again",
+    quizScore: "Correct",
+    quizQuestions: [
+      {
+        q: "What is the core of the Fed’s legal dual mandate?",
+        options: ["A stable dollar and gold price", "Maximum employment and stable prices", "The lowest possible Treasury funding cost", "A positive stock-market year"],
+        answer: 1,
+        explain: "Congress assigned the Fed maximum employment and stable prices. The dollar’s official exchange-rate voice sits with Treasury, not in the Fed’s legal target."
+      },
+      {
+        q: "What mainly keeps fed funds inside the target range today?",
+        options: ["Draining reserves every day", "A corridor of administered rates", "Treasury setting deposit and loan rates", "The dollar index adjusting automatically"],
+        answer: 1,
+        explain: "In an ample-reserves regime, IORB and overnight reverse repo support the floor, while the discount window and standing repo help cap the top."
+      },
+      {
+        q: "What does each dot on the dot plot represent?",
+        options: ["One 25-basis-point hike", "One participant’s rate view", "Market pricing for the next meeting", "Treasury’s FX stance"],
+        answer: 1,
+        explain: "Each dot is one participant’s view of the appropriate funds rate. It is not a Committee vote and not a promised path."
+      },
+      {
+        q: "When the dollar jumps, which questions help most?",
+        options: ["Only today’s DXY close", "Rate expectations, haven demand, or trouble in another economy", "Only whether gold rose", "Only whether the chair spoke that day"],
+        answer: 1,
+        explain: "All three forces can lift the dollar. The policy meaning differs: U.S. rates, haven flows, or another economy’s own problem."
+      }
+    ],
+    dock: [
+      { id: "overview", label: "Home" },
+      { id: "simulator", label: "Lab" },
+      { id: "articles", label: "Read" },
+      { id: "quiz", label: "Quiz" }
+    ],
+    chairTap: "Tap a card for what that tenure left behind",
+    chairsTapHint: "Open a card to see the key choices of that tenure.",
     simTag: "POLICY LAB",
     simTitle: "Rates, inflation, and dollar transmission",
     simDesc: "Move the policy rate, inflation, and the balance sheet to see a teaching gauge of financial conditions and the illustrative response of the dollar, Treasuries, gold, and stocks. This is a classroom model, not a forecast.",
@@ -443,13 +689,13 @@ window.FED_DATA = {
       }
     ],
     chairs: [
-      { img: "images/chair-warsh.jpg", name: "Kevin Warsh", years: "2026–present", note: "17th chair, sworn in on 22 May 2026. Inflation reaccelerated on his watch, and the Committee hiked again in September and December." },
-      { img: "images/chair-powell.jpg", name: "Jerome Powell", years: "2018–2026", note: "Led the pandemic response and the later inflation fight: rates to near zero and a larger balance sheet, then rapid hikes from 2022." },
-      { img: "images/chair-yellen.jpg", name: "Janet Yellen", years: "2014–2018", note: "First woman to chair the Board. Oversaw a slow post-crisis normalization and put heavy weight on labor-market repair and forward guidance." },
-      { img: "images/chair-bernanke.jpg", name: "Ben Bernanke", years: "2006–2014", note: "Took rates to zero in the financial crisis and launched large-scale asset purchases. His scholarship centered on the Great Depression." },
-      { img: "images/chair-greenspan.jpg", name: "Alan Greenspan", years: "1987–2006", note: "A long tenure across several expansions, associated with risk management and low inflation, and still debated for asset-boom years." },
-      { img: "images/chair-volcker.jpg", name: "Paul Volcker", years: "1979–1987", note: "Broke the Great Inflation with extremely high rates. The recession cost was severe; the gain was restored anti-inflation credibility." },
-      { img: "images/chair-martin.jpg", name: "William McChesney Martin", years: "1951–1970", note: "One of the longest-serving chairs. Famous for taking away the punch bowl just as the party gets going." }
+      { img: "images/chair-warsh.jpg", name: "Kevin Warsh", years: "2026–present", note: "17th chair, sworn in on 22 May 2026. Inflation reaccelerated on his watch, and the Committee hiked again in September and December.", detail: "Warsh became the 17th chair on 22 May 2026. After inflation reaccelerated, the Committee restarted hikes in September and voted 12–0 on 9 December to raise the range another 25 basis points. The open question for his tenure is whether inflation returns to a 2 percent path, and whether further tightening stays on the table." },
+      { img: "images/chair-powell.jpg", name: "Jerome Powell", years: "2018–2026", note: "Led the pandemic response and the later inflation fight: rates to near zero and a larger balance sheet, then rapid hikes from 2022.", detail: "Powell’s tenure covered both the pandemic shock and the later inflation fight. In 2020 rates went to near zero and the balance sheet expanded sharply. From 2022 the Committee hiked quickly and put disinflation back at the center. Markets remember that crisis tools and later correction can sit in the same chairmanship." },
+      { img: "images/chair-yellen.jpg", name: "Janet Yellen", years: "2014–2018", note: "First woman to chair the Board. Oversaw a slow post-crisis normalization and put heavy weight on labor-market repair and forward guidance.", detail: "Yellen was the first woman to chair the Board. She lifted rates slowly after the crisis and put communication weight on labor-market repair, forward guidance, and the risk of tightening too soon. Normalization was designed as a readable staircase, not a sudden turn." },
+      { img: "images/chair-bernanke.jpg", name: "Ben Bernanke", years: "2006–2014", note: "Took rates to zero in the financial crisis and launched large-scale asset purchases. His scholarship centered on the Great Depression.", detail: "Bernanke took rates to zero in the financial crisis and launched large-scale asset purchases. Unconventional tools moved from emergency arrangements into the post-crisis toolkit. His Depression research also shaped the judgment that the financial system could not be allowed to seize up." },
+      { img: "images/chair-greenspan.jpg", name: "Alan Greenspan", years: "1987–2006", note: "A long tenure across several expansions, associated with risk management and low inflation, and still debated for asset-boom years.", detail: "Greenspan served across several expansions. Markets once treated his risk-management style as part of low inflation and low volatility. Later debate focused on whether asset booms were tolerated too readily, and whether a perceived Greenspan put created new moral hazard." },
+      { img: "images/chair-volcker.jpg", name: "Paul Volcker", years: "1979–1987", note: "Broke the Great Inflation with extremely high rates. The recession cost was severe; the gain was restored anti-inflation credibility.", detail: "Volcker arrived while the United States was still stuck in high inflation. He pushed policy rates to extreme levels. The near-term recession cost was severe, but inflation expectations were re-anchored. Later arguments about central-bank independence often return to this episode: credibility can require a visible cost." },
+      { img: "images/chair-martin.jpg", name: "William McChesney Martin", years: "1951–1970", note: "One of the longest-serving chairs. Famous for taking away the punch bowl just as the party gets going.", detail: "Martin’s tenure began after the Treasury–Fed Accord and ranks among the longest. He argued that the central bank should lean against overheating before the boom runs away. The punch-bowl line remains the most quoted image of countercyclical restraint." }
     ],
     glossary: [
       { id: "fomc", term: "FOMC", short: "Federal Open Market Committee", body: "The Fed’s monetary-policy body. It includes all governors, the New York Fed president, and four rotating votes from the other Reserve Bank presidents. It usually meets eight times a year." },
