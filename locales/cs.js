@@ -1189,5 +1189,79 @@ window.FED_LOCALES["cs"] = {
                           "Zápis z jednání 8.–9. prosince 2026 byl naplánován na 14:00. Východního času 30. prosince. Dokud federalreserve.gov nezveřejní text, parafráze nenahrazuje zápis."
                       ]
                   ],
-    "sources":  "Údaje na řídicím panelu se denně aktualizují z newyorského Fedu, FRED, BEA, BLS, Fed H.4.1, výnosové křivky amerického ministerstva financí a kotace veřejného dolarového indexu. Sekce světového sledování také používají směnné kurzy Fed H.10, ceny komodit FRED, zveřejněná rozhodnutí centrální banky a rezervní akcie MMF COFER. Hluboké čtení udržuje pozadí dne, kdy bylo napsáno."
+    "sources":  "Údaje na řídicím panelu se denně aktualizují z newyorského Fedu, FRED, BEA, BLS, Fed H.4.1, výnosové křivky amerického ministerstva financí a kotace veřejného dolarového indexu. Sekce světového sledování také používají směnné kurzy Fed H.10, ceny komodit FRED, zveřejněná rozhodnutí centrální banky a rezervní akcie MMF COFER. Hluboké čtení udržuje pozadí dne, kdy bylo napsáno.",
+    "energyTag":  "ENERGETICKÁ MŘÍŽKA",
+    "energyTitle":  "Energetické uzly, stav sítě a ovládací panel",
+    "energyDesc":  "Tento panel mění běh stránky na energetické uzly, na které lze klepnout. Načítání, zpoždění spojení a síla pulzu se mění s vašimi akcemi, takže můžete vidět, zda interakce zůstává plynulá. Tyto obrázky popisují pouze tuto stránku. Nejsou to tržní kotace.",
+    "energyNetLabel":  "Stav sítě",
+    "energyNetOnline":  "Odkazy online",
+    "energyNetSync":  "Synchronizace uzlů",
+    "energyPulseLabel":  "Síla pulsu",
+    "energyNodeHint":  "Klepnutím na uzel zobrazíte stav jeho načtení a návratu.",
+    "energyNodes":  [
+                        {
+                            "id":  "core",
+                            "name":  "Jádrový uzel",
+                            "load":  "42%",
+                            "state":  "Stálý přísun",
+                            "detail":  "Spustí smyčku stránek a průběh čtení. Proudové zatížení je stálé."
+                        },
+                        {
+                            "id":  "lang",
+                            "name":  "Jazykový uzel",
+                            "load":  "36%",
+                            "state":  "Odpovídající umístění",
+                            "detail":  "Přizpůsobí jazykový balíček IP adrese návštěvníka a po přepnutí jazyka se znovu rozsvítí."
+                        },
+                        {
+                            "id":  "feed",
+                            "name":  "Datový uzel",
+                            "load":  "51%",
+                            "state":  "Snímek přiložen",
+                            "detail":  "Přečte snímek veřejné politiky a odešle čísla na karty přehledu."
+                        },
+                        {
+                            "id":  "view",
+                            "name":  "Vizuální uzel",
+                            "load":  "28%",
+                            "state":  "Puls mřížky",
+                            "detail":  "Zachová mřížku na pozadí a světelné efekty. Nepočítá úrokové sazby."
+                        },
+                        {
+                            "id":  "gate",
+                            "name":  "Vstupní uzel",
+                            "load":  "19%",
+                            "state":  "Kontrola prohlížeče",
+                            "detail":  "Zkontroluje, zda je stránka v iPhone Safari, a rozhodne, zda se má průvodce zobrazit."
+                        },
+                        {
+                            "id":  "panel",
+                            "name":  "Řídicí uzel",
+                            "load":  "33%",
+                            "state":  "Čekání na klepnutí",
+                            "detail":  "Přijímá klepnutí na uzly a změny pulzu, poté zapíše výsledek zpět do stavového řádku."
+                        }
+                    ],
+    "energyStats":  [
+                        {
+                            "label":  "Online uzly",
+                            "value":  "6 / 6"
+                        },
+                        {
+                            "label":  "Průměrné zpoždění",
+                            "value":  "18 ms"
+                        },
+                        {
+                            "label":  "Návrat úspěch",
+                            "value":  "99.2%"
+                        },
+                        {
+                            "label":  "Pulzní cyklus",
+                            "value":  "4,8 s"
+                        }
+                    ],
+    "safariLead":  "Otevřete tuto stránku v Safari, abyste získali hladší a efektivnější interakci a bohatší a živější barvy.",
+    "safariNote":  "Po otevření této stránky v Safari může web normálně běžet a tato zpráva zůstane skrytá.",
+    "safariBtn":  "Otevřete tuto stránku v Safari",
+    "safariCopied":  "Odkaz zkopírován. Otevřete jej vložením do Safari."
 };

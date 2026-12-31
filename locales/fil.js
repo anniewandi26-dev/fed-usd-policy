@@ -1189,5 +1189,79 @@ window.FED_LOCALES["fil"] = {
                           "Ang mga minuto ng 8–9 Dec 2026 meeting ay naka-iskedyul para sa 2:00 p.m. Eastern Time noong Disyembre 30. Hanggang sa mai-post ng federalreserve.gov ang teksto, ang isang paraphrase ay hindi kapalit ng mga minuto."
                       ]
                   ],
-    "sources":  "Ang mga numero ng dashboard ay nagre-refresh araw-araw mula sa New York Fed, FRED, BEA, BLS, Fed H.4.1, U.S. Treasury yield curve, at isang pampublikong dollar-index quote. Ang mga seksyon ng world-watch ay gumagamit din ng Fed H.10 exchange rates, FRED commodity prices, na-publish na mga desisyon sa central-bank, at IMF COFER reserve shares. Ang mga malalim na pagbabasa ay nagpapanatili sa backdrop ng araw na isinulat ang mga ito."
+    "sources":  "Ang mga numero ng dashboard ay nagre-refresh araw-araw mula sa New York Fed, FRED, BEA, BLS, Fed H.4.1, U.S. Treasury yield curve, at isang pampublikong dollar-index quote. Ang mga seksyon ng world-watch ay gumagamit din ng Fed H.10 exchange rates, FRED commodity prices, na-publish na mga desisyon sa central-bank, at IMF COFER reserve shares. Ang mga malalim na pagbabasa ay nagpapanatili sa backdrop ng araw na isinulat ang mga ito.",
+    "energyTag":  "ENERGY GRID",
+    "energyTitle":  "Mga node ng enerhiya, katayuan ng network, at ang control panel",
+    "energyDesc":  "Ginagawa ng panel na ito ang runtime ng page sa mga tappable energy node. Ang pag-load, pagkaantala ng link, at lakas ng pulso ay nagbabago sa iyong mga pagkilos para makita mo kung mananatiling maayos ang pakikipag-ugnayan. Inilalarawan ng mga figure na ito ang pahinang ito lamang. Hindi sila market quotes.",
+    "energyNetLabel":  "Katayuan ng network",
+    "energyNetOnline":  "Mga link online",
+    "energyNetSync":  "Nagsi-sync ang mga node",
+    "energyPulseLabel":  "Lakas ng pulso",
+    "energyNodeHint":  "Mag-tap ng node para makita ang status ng pag-load at pagbabalik nito.",
+    "energyNodes":  [
+                        {
+                            "id":  "core",
+                            "name":  "Core node",
+                            "load":  "42%",
+                            "state":  "Panay supply",
+                            "detail":  "Pinapatakbo ang page loop at pag-usad ng pagbabasa. Ang kasalukuyang pagkarga ay steady."
+                        },
+                        {
+                            "id":  "lang",
+                            "name":  "node ng wika",
+                            "load":  "36%",
+                            "state":  "Itinugma sa lokasyon",
+                            "detail":  "Itinutugma ang language pack sa IP ng bisita at muling iilaw pagkatapos ng switch ng wika."
+                        },
+                        {
+                            "id":  "feed",
+                            "name":  "Data node",
+                            "load":  "51%",
+                            "state":  "Naka-attach ang snapshot",
+                            "detail":  "Binabasa ang snapshot ng pampublikong patakaran at ipinapadala ang mga numero sa mga card ng pangkalahatang-ideya."
+                        },
+                        {
+                            "id":  "view",
+                            "name":  "Visual node",
+                            "load":  "28%",
+                            "state":  "Grid pulse",
+                            "detail":  "Pinapanatili ang grid ng background at mga light effect. Hindi nito kinakalkula ang mga rate ng interes."
+                        },
+                        {
+                            "id":  "gate",
+                            "name":  "Entry node",
+                            "load":  "19%",
+                            "state":  "Suriin ang browser",
+                            "detail":  "Sinusuri kung ang page ay nasa iPhone Safari at nagpapasya kung ipapakita ang gabay."
+                        },
+                        {
+                            "id":  "panel",
+                            "name":  "Kontrolin ang node",
+                            "load":  "33%",
+                            "state":  "Naghihintay ng gripo",
+                            "detail":  "Tumatanggap ng mga node tap at mga pagbabago sa pulso, pagkatapos ay isusulat ang resulta pabalik sa status bar."
+                        }
+                    ],
+    "energyStats":  [
+                        {
+                            "label":  "Mga online na node",
+                            "value":  "6 / 6"
+                        },
+                        {
+                            "label":  "Average na pagkaantala",
+                            "value":  "18 ms"
+                        },
+                        {
+                            "label":  "Ibalik ang tagumpay",
+                            "value":  "99.2%"
+                        },
+                        {
+                            "label":  "Ikot ng pulso",
+                            "value":  "4.8 s"
+                        }
+                    ],
+    "safariLead":  "Buksan ang page na ito sa Safari upang makakuha ng mas maayos, mas mahusay na pakikipag-ugnayan at mas mayaman, mas matingkad na karanasan sa kulay.",
+    "safariNote":  "Pagkatapos mabuksan ang page na ito sa Safari, maaaring tumakbo nang normal ang site, at mananatiling nakatago ang mensaheng ito.",
+    "safariBtn":  "Buksan ang pahinang ito sa Safari",
+    "safariCopied":  "Nakopya ang link. I-paste ito sa Safari para buksan."
 };

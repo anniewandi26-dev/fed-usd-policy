@@ -1189,5 +1189,79 @@ window.FED_LOCALES["sv"] = {
                           "Protokoll från mötet 8–9 december 2026 var planerade till kl. 14.00. Eastern Time den 30 december. Tills federalreserve.gov publicerar texten är en omskrivning inte en ersättning för protokollet."
                       ]
                   ],
-    "sources":  "Dashboardsiffror uppdateras dagligen från New York Fed, FRED, BEA, BLS, Fed H.4.1, US Treasury yield-kurvan och en offentlig dollarindexkurs. World Watch-sektionerna använder också Fed H.10-växelkurser, FRED-råvarupriser, publicerade centralbanksbeslut och IMF COFER-reservandelar. Djupa läsningar behåller bakgrunden till den dag de skrevs."
+    "sources":  "Dashboardsiffror uppdateras dagligen från New York Fed, FRED, BEA, BLS, Fed H.4.1, US Treasury yield-kurvan och en offentlig dollarindexkurs. World Watch-sektionerna använder också Fed H.10-växelkurser, FRED-råvarupriser, publicerade centralbanksbeslut och IMF COFER-reservandelar. Djupa läsningar behåller bakgrunden till den dag de skrevs.",
+    "energyTag":  "ENERGIGRID",
+    "energyTitle":  "Energinoder, nätverksstatus och kontrollpanelen",
+    "energyDesc":  "Den här panelen förvandlar sidkörning till klickbara energinoder. Belastning, länkfördröjning och pulsstyrka ändras med dina handlingar så att du kan se om interaktionen förblir jämn. Dessa siffror beskriver endast denna sida. De är inte marknadsnoteringar.",
+    "energyNetLabel":  "Nätverksstatus",
+    "energyNetOnline":  "Länkar online",
+    "energyNetSync":  "Noder synkroniseras",
+    "energyPulseLabel":  "Pulsstyrka",
+    "energyNodeHint":  "Tryck på en nod för att se dess laddnings- och returstatus.",
+    "energyNodes":  [
+                        {
+                            "id":  "core",
+                            "name":  "Kärnnod",
+                            "load":  "42%",
+                            "state":  "Stadig tillgång",
+                            "detail":  "Kör sidslingan och läsförloppet. Aktuell belastning är konstant."
+                        },
+                        {
+                            "id":  "lang",
+                            "name":  "Språknod",
+                            "load":  "36%",
+                            "state":  "Matchat till platsen",
+                            "detail":  "Matchar språkpaketet med besökarens IP och tänds igen efter ett språkbyte."
+                        },
+                        {
+                            "id":  "feed",
+                            "name":  "Datanod",
+                            "load":  "51%",
+                            "state":  "Ögonblicksbild bifogas",
+                            "detail":  "Läser den allmänna policyöversikten och skickar siffrorna till översiktskorten."
+                        },
+                        {
+                            "id":  "view",
+                            "name":  "Visuell nod",
+                            "load":  "28%",
+                            "state":  "Gridpuls",
+                            "detail":  "Behåller bakgrundsrutnätet och ljuseffekterna. Den beräknar inte räntor."
+                        },
+                        {
+                            "id":  "gate",
+                            "name":  "Ingångsnod",
+                            "load":  "19%",
+                            "state":  "Webbläsarkontroll",
+                            "detail":  "Kontrollerar om sidan finns i iPhone Safari och bestämmer om guiden ska visas."
+                        },
+                        {
+                            "id":  "panel",
+                            "name":  "Kontrollnod",
+                            "load":  "33%",
+                            "state":  "Väntar på en kran",
+                            "detail":  "Tar emot nodtryck och pulsändringar och skriver sedan tillbaka resultatet till statusfältet."
+                        }
+                    ],
+    "energyStats":  [
+                        {
+                            "label":  "Online noder",
+                            "value":  "6 / 6"
+                        },
+                        {
+                            "label":  "Genomsnittlig fördröjning",
+                            "value":  "18 ms"
+                        },
+                        {
+                            "label":  "Återgå framgång",
+                            "value":  "99.2%"
+                        },
+                        {
+                            "label":  "Pulscykel",
+                            "value":  "4,8 s"
+                        }
+                    ],
+    "safariLead":  "Öppna den här sidan i Safari för att få jämnare, effektivare interaktion och en rikare, mer levande färgupplevelse.",
+    "safariNote":  "Efter att den här sidan har öppnats i Safari kan webbplatsen köras normalt, och det här meddelandet förblir dolt.",
+    "safariBtn":  "Öppna den här sidan i Safari",
+    "safariCopied":  "Länken har kopierats. Klistra in den i Safari för att öppna."
 };

@@ -1189,5 +1189,79 @@ window.FED_LOCALES["fr"] = {
                           "Le procès-verbal de la réunion des 8 et 9 décembre 2026 était prévu à 14h00. Le 30 décembre, heure de l’Est. Jusqu’à ce que Federalreserve.gov publie le texte, une paraphrase ne remplace pas le procès-verbal."
                       ]
                   ],
-    "sources":  "Les chiffres du tableau de bord sont actualisés quotidiennement à partir de la Fed de New York, du FRED, du BEA, du BLS, de la Fed H.4.1, de la courbe des rendements du Trésor américain et d\u0027une cotation publique de l\u0027indice du dollar. Les sections de surveillance mondiale utilisent également les taux de change de la Fed H.10, les prix des matières premières FRED, les décisions publiées des banques centrales et les actions de réserve COFER du FMI. Les lectures approfondies gardent la toile de fond du jour où elles ont été écrites."
+    "sources":  "Les chiffres du tableau de bord sont actualisés quotidiennement à partir de la Fed de New York, du FRED, du BEA, du BLS, de la Fed H.4.1, de la courbe des rendements du Trésor américain et d\u0027une cotation publique de l\u0027indice du dollar. Les sections de surveillance mondiale utilisent également les taux de change de la Fed H.10, les prix des matières premières FRED, les décisions publiées des banques centrales et les actions de réserve COFER du FMI. Les lectures approfondies gardent la toile de fond du jour où elles ont été écrites.",
+    "energyTag":  "RÉSEAU ÉNERGÉTIQUE",
+    "energyTitle":  "Nœuds d\u0027énergie, état du réseau et panneau de commande",
+    "energyDesc":  "Ce panneau transforme le temps d\u0027exécution de la page en nœuds d\u0027énergie exploitables. La charge, le délai de liaison et la force d\u0027impulsion changent avec vos actions afin que vous puissiez voir si l\u0027interaction reste fluide. Ces figures décrivent uniquement cette page. Ce ne sont pas des cotations de marché.",
+    "energyNetLabel":  "État du réseau",
+    "energyNetOnline":  "Liens en ligne",
+    "energyNetSync":  "Synchronisation des nœuds",
+    "energyPulseLabel":  "Force du pouls",
+    "energyNodeHint":  "Appuyez sur un nœud pour voir son état de chargement et de retour.",
+    "energyNodes":  [
+                        {
+                            "id":  "core",
+                            "name":  "Nœud principal",
+                            "load":  "42%",
+                            "state":  "Approvisionnement régulier",
+                            "detail":  "Exécute la boucle de page et la progression de la lecture. La charge actuelle est stable."
+                        },
+                        {
+                            "id":  "lang",
+                            "name":  "Nœud de langue",
+                            "load":  "36%",
+                            "state":  "Adapté à l\u0027emplacement",
+                            "detail":  "Fait correspondre le pack de langue à l\u0027adresse IP du visiteur et s\u0027allume à nouveau après un changement de langue."
+                        },
+                        {
+                            "id":  "feed",
+                            "name":  "Nœud de données",
+                            "load":  "51%",
+                            "state":  "Instantané ci-joint",
+                            "detail":  "Lit l’instantané de la politique publique et envoie les chiffres aux cartes de synthèse."
+                        },
+                        {
+                            "id":  "view",
+                            "name":  "Nœud visuel",
+                            "load":  "28%",
+                            "state":  "Impulsion de grille",
+                            "detail":  "Conserve la grille d’arrière-plan et les effets de lumière. Il ne calcule pas les taux d’intérêt."
+                        },
+                        {
+                            "id":  "gate",
+                            "name":  "Nœud d\u0027entrée",
+                            "load":  "19%",
+                            "state":  "Vérification du navigateur",
+                            "detail":  "Vérifie si la page est dans iPhone Safari et décide d\u0027afficher ou non le guide."
+                        },
+                        {
+                            "id":  "panel",
+                            "name":  "Nœud de contrôle",
+                            "load":  "33%",
+                            "state":  "En attendant un robinet",
+                            "detail":  "Reçoit les taps de nœuds et les changements d\u0027impulsions, puis écrit le résultat dans la barre d\u0027état."
+                        }
+                    ],
+    "energyStats":  [
+                        {
+                            "label":  "Nœuds en ligne",
+                            "value":  "6 / 6"
+                        },
+                        {
+                            "label":  "Délai moyen",
+                            "value":  "18 ms"
+                        },
+                        {
+                            "label":  "Retour réussi",
+                            "value":  "99.2%"
+                        },
+                        {
+                            "label":  "Cycle d\u0027impulsion",
+                            "value":  "4,8 s"
+                        }
+                    ],
+    "safariLead":  "Ouvrez cette page dans Safari pour obtenir une interaction plus fluide et plus efficace et une expérience de couleurs plus riche et plus vive.",
+    "safariNote":  "Une fois cette page ouverte dans Safari, le site peut fonctionner normalement et ce message restera masqué.",
+    "safariBtn":  "Ouvrez cette page dans Safari",
+    "safariCopied":  "Lien copié. Collez-le dans Safari pour l\u0027ouvrir."
 };

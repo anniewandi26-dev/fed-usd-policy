@@ -30,6 +30,7 @@
     $("landingPoint3").textContent = text.landingPoint3;
     $("landingCta").textContent = text.landingCta;
     $("landingNote").textContent = text.landingNote;
+    if (window.FED_SAFARI) window.FED_SAFARI.fill(text);
     $("langSheetTitle").textContent = text.langLabel;
     $("followIpBtn").textContent = text.followIp;
     $("langSheetClose").textContent = text.sheetClose;

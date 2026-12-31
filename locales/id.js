@@ -1189,5 +1189,79 @@ window.FED_LOCALES["id"] = {
                           "Risalah rapat tanggal 8–9 Desember 2026 dijadwalkan pada pukul 14.00. Waktu Bagian Timur pada tanggal 30 Desember. Hingga federalreserve.gov memposting teks tersebut, parafrase bukanlah pengganti notulensi."
                       ]
                   ],
-    "sources":  "Angka-angka dasbor diperbarui setiap hari dari Fed New York, FRED, BEA, BLS, Fed H.4.1, kurva imbal hasil Treasury AS, dan kutipan indeks dolar publik. Bagian pengawasan dunia juga menggunakan nilai tukar Fed H.10, harga komoditas FRED, keputusan bank sentral yang dipublikasikan, dan saham cadangan IMF COFER. Pembacaan yang mendalam menjaga latar belakang hari penulisannya."
+    "sources":  "Angka-angka dasbor diperbarui setiap hari dari Fed New York, FRED, BEA, BLS, Fed H.4.1, kurva imbal hasil Treasury AS, dan kutipan indeks dolar publik. Bagian pengawasan dunia juga menggunakan nilai tukar Fed H.10, harga komoditas FRED, keputusan bank sentral yang dipublikasikan, dan saham cadangan IMF COFER. Pembacaan yang mendalam menjaga latar belakang hari penulisannya.",
+    "energyTag":  "JARINGAN ENERGI",
+    "energyTitle":  "Node energi, status jaringan, dan panel kontrol",
+    "energyDesc":  "Panel ini mengubah waktu proses halaman menjadi node energi yang dapat disadap. Muat, penundaan tautan, dan kekuatan pulsa berubah sesuai tindakan Anda sehingga Anda dapat melihat apakah interaksi tetap lancar. Angka-angka ini hanya menjelaskan halaman ini. Itu bukan kutipan pasar.",
+    "energyNetLabel":  "Status jaringan",
+    "energyNetOnline":  "Tautan daring",
+    "energyNetSync":  "Sinkronisasi node",
+    "energyPulseLabel":  "Kekuatan denyut nadi",
+    "energyNodeHint":  "Ketuk sebuah node untuk melihat status pemuatan dan pengembaliannya.",
+    "energyNodes":  [
+                        {
+                            "id":  "core",
+                            "name":  "simpul inti",
+                            "load":  "42%",
+                            "state":  "Pasokan stabil",
+                            "detail":  "Menjalankan perulangan halaman dan kemajuan membaca. Beban saat ini stabil."
+                        },
+                        {
+                            "id":  "lang",
+                            "name":  "simpul bahasa",
+                            "load":  "36%",
+                            "state":  "Cocok dengan lokasi",
+                            "detail":  "Cocokkan paket bahasa dengan IP pengunjung dan menyala kembali setelah peralihan bahasa."
+                        },
+                        {
+                            "id":  "feed",
+                            "name":  "simpul data",
+                            "load":  "51%",
+                            "state":  "Cuplikan terlampir",
+                            "detail":  "Membaca cuplikan kebijakan publik dan mengirimkan angkanya ke kartu ikhtisar."
+                        },
+                        {
+                            "id":  "view",
+                            "name":  "simpul visual",
+                            "load":  "28%",
+                            "state":  "Pulsa jaringan",
+                            "detail":  "Menjaga grid latar belakang dan efek cahaya. Itu tidak menghitung suku bunga."
+                        },
+                        {
+                            "id":  "gate",
+                            "name":  "simpul masuk",
+                            "load":  "19%",
+                            "state":  "Pemeriksaan peramban",
+                            "detail":  "Memeriksa apakah halaman tersebut ada di iPhone Safari dan memutuskan apakah akan menampilkan panduan."
+                        },
+                        {
+                            "id":  "panel",
+                            "name":  "simpul kontrol",
+                            "load":  "33%",
+                            "state":  "Menunggu ketukan",
+                            "detail":  "Menerima ketukan node dan perubahan pulsa, lalu menulis hasilnya kembali ke bilah status."
+                        }
+                    ],
+    "energyStats":  [
+                        {
+                            "label":  "Node online",
+                            "value":  "6 / 6"
+                        },
+                        {
+                            "label":  "Penundaan rata-rata",
+                            "value":  "18 ms"
+                        },
+                        {
+                            "label":  "Kembalikan kesuksesan",
+                            "value":  "99.2%"
+                        },
+                        {
+                            "label":  "Siklus pulsa",
+                            "value":  "4,8 detik"
+                        }
+                    ],
+    "safariLead":  "Buka halaman ini di Safari untuk mendapatkan interaksi yang lebih lancar, efisien, dan pengalaman warna yang lebih kaya dan jelas.",
+    "safariNote":  "Setelah halaman ini dibuka di Safari, situs dapat berjalan normal, dan pesan ini akan tetap tersembunyi.",
+    "safariBtn":  "Buka halaman ini di Safari",
+    "safariCopied":  "Tautan disalin. Tempelkan ke Safari untuk membukanya."
 };

@@ -72,7 +72,7 @@ img {
   max-width: 480px;
   margin: 0 auto;
   min-height: 100vh;
-  background-color: var(--bg-shell);
+  background-color: rgba(9, 12, 18, 0.58);
   border-left: 1px solid var(--border-subtle);
   border-right: 1px solid var(--border-subtle);
   padding-bottom: 48px;
@@ -1392,13 +1392,15 @@ html.i18n-pending .boot-gate,
   width: 100%;
   height: 100%;
   object-fit: cover;
+  opacity: 0.38;
+  filter: saturate(0.85) brightness(0.72);
 }
 
 .landing-shade {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(180deg, rgba(6, 8, 13, 0.42) 0%, rgba(6, 8, 13, 0.72) 42%, rgba(6, 8, 13, 0.94) 100%);
+    linear-gradient(180deg, rgba(4, 8, 16, 0.28) 0%, rgba(4, 8, 16, 0.52) 42%, rgba(4, 8, 16, 0.78) 100%);
 }
 
 .landing-top,
@@ -1602,5 +1604,237 @@ html.is-rtl .landing-points li::before {
 html.is-rtl .lang-follow,
 html.is-rtl .lang-choice,
 html.is-rtl .chair-card {
+  text-align: right;
+}
+
+.energy-body {
+  background: #04070d;
+}
+
+.energy-stage {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(34, 211, 238, 0.28), transparent 46%),
+    radial-gradient(circle at 80% 80%, rgba(245, 158, 11, 0.2), transparent 40%),
+    #04070d;
+}
+
+.energy-grid,
+.energy-pulse,
+.energy-scan {
+  position: absolute;
+  inset: 0;
+}
+
+.energy-grid {
+  background-image:
+    linear-gradient(rgba(56, 189, 248, 0.46) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 189, 248, 0.46) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: radial-gradient(circle at 50% 38%, #000 42%, transparent 94%);
+  animation: energyDrift 16s linear infinite;
+}
+
+.energy-pulse {
+  background: radial-gradient(circle at 50% 42%, rgba(34, 211, 238, calc(0.28 + var(--energy-pulse, 0.64) * 0.28)), transparent 52%);
+  animation: energyPulse 4.8s ease-in-out infinite;
+}
+
+.energy-scan {
+  background: linear-gradient(180deg, transparent, rgba(125, 211, 252, 0.22), transparent);
+  animation: energyScan 5.6s linear infinite;
+}
+
+@keyframes energyDrift {
+  from { background-position: 0 0, 0 0; }
+  to { background-position: 28px 28px, 28px 28px; }
+}
+
+@keyframes energyPulse {
+  0%, 100% { opacity: 0.45; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.06); }
+}
+
+@keyframes energyScan {
+  from { transform: translateY(-40%); }
+  to { transform: translateY(40%); }
+}
+
+.landing,
+.app-shell,
+.bottom-dock,
+.reading-progress-track {
+  position: relative;
+  z-index: 1;
+}
+
+.safari-gate {
+  position: fixed;
+  inset: 0;
+  z-index: 5000;
+  display: none;
+  place-items: center;
+  padding: 24px;
+  background: rgba(4, 8, 16, 0.16);
+  backdrop-filter: blur(10px) saturate(160%);
+  -webkit-backdrop-filter: blur(10px) saturate(160%);
+}
+
+.safari-gate.is-open {
+  display: grid;
+}
+
+.safari-card {
+  width: min(420px, 100%);
+  padding: 22px 20px 18px;
+  border-radius: 18px;
+  border: 1px solid rgba(56, 189, 248, 0.55);
+  background: rgba(8, 16, 28, 0.48);
+  box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.18), 0 18px 50px rgba(0, 0, 0, 0.35), inset 0 0 24px rgba(34, 211, 238, 0.08);
+  color: #e0f2fe;
+}
+
+.safari-lead {
+  font-size: 18px;
+  line-height: 1.55;
+  font-weight: 700;
+  color: #f0f9ff;
+}
+
+.safari-note {
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #7dd3fc;
+}
+
+.safari-btn {
+  width: 100%;
+  margin-top: 18px;
+  border: 1px solid rgba(125, 211, 252, 0.7);
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: linear-gradient(90deg, rgba(14, 165, 233, 0.92), rgba(245, 158, 11, 0.88));
+  color: #041018;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.safari-copied {
+  min-height: 1.2em;
+  margin-top: 10px;
+  font-size: 12px;
+  color: #fbbf24;
+  text-align: center;
+}
+
+html.safari-locked,
+html.safari-locked body {
+  overflow: hidden;
+}
+
+.energy-panel {
+  border-color: rgba(56, 189, 248, 0.28);
+  background:
+    linear-gradient(180deg, rgba(8, 18, 32, 0.92), rgba(12, 18, 28, 0.96));
+}
+
+.energy-status,
+.energy-stat-grid,
+.energy-node-grid {
+  display: grid;
+  gap: 8px;
+}
+
+.energy-status {
+  margin-top: 12px;
+}
+
+.energy-kicker {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #7dd3fc;
+}
+
+.energy-stat-grid {
+  grid-template-columns: 1fr 1fr;
+  margin-top: 8px;
+}
+
+.energy-stat,
+.energy-node,
+.energy-detail {
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  border-radius: 12px;
+  background: rgba(4, 10, 18, 0.72);
+}
+
+.energy-stat {
+  padding: 10px;
+}
+
+.energy-stat span,
+.energy-node em {
+  display: block;
+  color: #94a3b8;
+  font-size: 12px;
+  font-style: normal;
+}
+
+.energy-stat strong,
+.energy-node strong {
+  display: block;
+  margin-top: 4px;
+  color: #f0f9ff;
+}
+
+.energy-hint,
+.energy-detail {
+  margin-top: 10px;
+  color: #bae6fd;
+  font-size: 13px;
+}
+
+.energy-node-grid {
+  grid-template-columns: 1fr 1fr;
+  margin-top: 10px;
+}
+
+.energy-node {
+  padding: 10px;
+  text-align: left;
+  color: inherit;
+  cursor: pointer;
+}
+
+.energy-node.is-active {
+  border-color: rgba(251, 191, 36, 0.7);
+  box-shadow: 0 0 16px rgba(34, 211, 238, 0.18);
+}
+
+.energy-detail {
+  padding: 12px;
+}
+
+.energy-pulse-row {
+  display: grid;
+  gap: 6px;
+  margin-top: 12px;
+  color: #e0f2fe;
+}
+
+.energy-pulse-row input {
+  width: 100%;
+}
+
+html.is-rtl .safari-card,
+html.is-rtl .energy-node {
   text-align: right;
 }

@@ -1189,5 +1189,79 @@ window.FED_LOCALES["en"] = {
                           "Minutes of the 8–9 Dec 2026 meeting were scheduled for 2:00 p.m. Eastern Time on 30 Dec. Until federalreserve.gov posts the text, a paraphrase is not a substitute for the minutes."
                       ]
                   ],
-    "sources":  "Dashboard figures refresh daily from the New York Fed, FRED, BEA, BLS, the Fed H.4.1, the U.S. Treasury yield curve, and a public dollar-index quote. The world-watch sections also use Fed H.10 exchange rates, FRED commodity prices, published central-bank decisions, and IMF COFER reserve shares. Deep reads keep the backdrop of the day they were written."
+    "sources":  "Dashboard figures refresh daily from the New York Fed, FRED, BEA, BLS, the Fed H.4.1, the U.S. Treasury yield curve, and a public dollar-index quote. The world-watch sections also use Fed H.10 exchange rates, FRED commodity prices, published central-bank decisions, and IMF COFER reserve shares. Deep reads keep the backdrop of the day they were written.",
+    "safariLead":  "Open this page in Safari to get smoother, more efficient interaction and a richer, more vivid color experience.",
+    "safariNote":  "After this page is opened in Safari, the site can run normally, and this message will stay hidden.",
+    "safariBtn":  "Open this page in Safari",
+    "safariCopied":  "Link copied. Paste it into Safari to open.",
+    "energyTag":  "ENERGY GRID",
+    "energyTitle":  "Energy nodes, network status, and the control panel",
+    "energyDesc":  "This panel turns page runtime into tappable energy nodes. Load, link delay, and pulse strength change with your actions so you can see whether interaction stays smooth. These figures describe this page only. They are not market quotes.",
+    "energyNetLabel":  "Network status",
+    "energyNetOnline":  "Links online",
+    "energyNetSync":  "Nodes syncing",
+    "energyPulseLabel":  "Pulse strength",
+    "energyNodeHint":  "Tap a node to see its load and return status.",
+    "energyNodes":  [
+                        {
+                            "id":  "core",
+                            "name":  "Core node",
+                            "load":  "42%",
+                            "state":  "Steady supply",
+                            "detail":  "Runs the page loop and reading progress. Current load is steady."
+                        },
+                        {
+                            "id":  "lang",
+                            "name":  "Language node",
+                            "load":  "36%",
+                            "state":  "Matched to location",
+                            "detail":  "Matches the language pack to the visitor IP and lights up again after a language switch."
+                        },
+                        {
+                            "id":  "feed",
+                            "name":  "Data node",
+                            "load":  "51%",
+                            "state":  "Snapshot attached",
+                            "detail":  "Reads the public policy snapshot and sends the figures to the overview cards."
+                        },
+                        {
+                            "id":  "view",
+                            "name":  "Visual node",
+                            "load":  "28%",
+                            "state":  "Grid pulse",
+                            "detail":  "Keeps the background grid and light effects. It does not calculate interest rates."
+                        },
+                        {
+                            "id":  "gate",
+                            "name":  "Entry node",
+                            "load":  "19%",
+                            "state":  "Browser check",
+                            "detail":  "Checks whether the page is in iPhone Safari and decides whether to show the guide."
+                        },
+                        {
+                            "id":  "panel",
+                            "name":  "Control node",
+                            "load":  "33%",
+                            "state":  "Waiting for a tap",
+                            "detail":  "Receives node taps and pulse changes, then writes the result back to the status bar."
+                        }
+                    ],
+    "energyStats":  [
+                        {
+                            "label":  "Online nodes",
+                            "value":  "6 / 6"
+                        },
+                        {
+                            "label":  "Average delay",
+                            "value":  "18 ms"
+                        },
+                        {
+                            "label":  "Return success",
+                            "value":  "99.2%"
+                        },
+                        {
+                            "label":  "Pulse cycle",
+                            "value":  "4.8 s"
+                        }
+                    ]
 };

@@ -1189,5 +1189,79 @@ window.FED_LOCALES["tr"] = {
                           "8-9 Aralık 2026 tarihli toplantının tutanakları öğleden sonra 14.00\u0027te planlandı. Doğu Saati 30 Aralık. Federalreserve.gov metni yayınlayana kadar, bir açıklama tutanakların yerine geçmez."
                       ]
                   ],
-    "sources":  "Gösterge tablosu rakamları New York Fed, FRED, BEA, BLS, Fed H.4.1, ABD Hazine tahvil getiri eğrisi ve halka açık dolar endeksi kotasyonundan günlük olarak yenileniyor. Dünyayı gözlemleyen bölümlerde aynı zamanda Fed H.10 döviz kurları, FRED emtia fiyatları, yayınlanan merkez bankası kararları ve IMF COFER rezerv hisseleri de kullanılıyor. Derin okumalar, yazıldıkları günün arka planını korur."
+    "sources":  "Gösterge tablosu rakamları New York Fed, FRED, BEA, BLS, Fed H.4.1, ABD Hazine tahvil getiri eğrisi ve halka açık dolar endeksi kotasyonundan günlük olarak yenileniyor. Dünyayı gözlemleyen bölümlerde aynı zamanda Fed H.10 döviz kurları, FRED emtia fiyatları, yayınlanan merkez bankası kararları ve IMF COFER rezerv hisseleri de kullanılıyor. Derin okumalar, yazıldıkları günün arka planını korur.",
+    "energyTag":  "ENERJİ ŞEBEKESİ",
+    "energyTitle":  "Enerji düğümleri, ağ durumu ve kontrol paneli",
+    "energyDesc":  "Bu panel, sayfa çalışma süresini dokunulabilir enerji düğümlerine dönüştürür. Yükleme, bağlantı gecikmesi ve nabız gücü eylemlerinize göre değişir; böylece etkileşimin düzgün kalıp kalmadığını görebilirsiniz. Bu şekiller yalnızca bu sayfayı açıklamaktadır. Bunlar piyasa fiyatları değil.",
+    "energyNetLabel":  "Ağ durumu",
+    "energyNetOnline":  "Çevrimiçi bağlantılar",
+    "energyNetSync":  "Düğümler senkronize ediliyor",
+    "energyPulseLabel":  "Darbe gücü",
+    "energyNodeHint":  "Yükleme ve dönüş durumunu görmek için bir düğüme dokunun.",
+    "energyNodes":  [
+                        {
+                            "id":  "core",
+                            "name":  "Çekirdek düğüm",
+                            "load":  "42%",
+                            "state":  "Sabit tedarik",
+                            "detail":  "Sayfa döngüsünü ve okuma ilerlemesini çalıştırır. Mevcut yük sabittir."
+                        },
+                        {
+                            "id":  "lang",
+                            "name":  "Dil düğümü",
+                            "load":  "36%",
+                            "state":  "Konumla eşleşti",
+                            "detail":  "Dil paketini ziyaretçi IP\u0027siyle eşleştirir ve dil değişiminden sonra tekrar yanar."
+                        },
+                        {
+                            "id":  "feed",
+                            "name":  "Veri düğümü",
+                            "load":  "51%",
+                            "state":  "Anlık görüntü eklendi",
+                            "detail":  "Kamu politikası anlık görüntüsünü okur ve rakamları genel bakış kartlarına gönderir."
+                        },
+                        {
+                            "id":  "view",
+                            "name":  "Görsel düğüm",
+                            "load":  "28%",
+                            "state":  "Izgara darbesi",
+                            "detail":  "Arka plan ızgarasını ve ışık efektlerini korur. Faiz oranlarını hesaplamaz."
+                        },
+                        {
+                            "id":  "gate",
+                            "name":  "Giriş düğümü",
+                            "load":  "19%",
+                            "state":  "Tarayıcı kontrolü",
+                            "detail":  "Sayfanın iPhone Safari\u0027de olup olmadığını kontrol eder ve kılavuzun gösterilip gösterilmeyeceğine karar verir."
+                        },
+                        {
+                            "id":  "panel",
+                            "name":  "Kontrol düğümü",
+                            "load":  "33%",
+                            "state":  "Bir dokunuş bekliyorum",
+                            "detail":  "Düğüm dokunuşlarını ve darbe değişikliklerini alır ve ardından sonucu durum çubuğuna geri yazar."
+                        }
+                    ],
+    "energyStats":  [
+                        {
+                            "label":  "Çevrimiçi düğümler",
+                            "value":  "6 / 6"
+                        },
+                        {
+                            "label":  "Ortalama gecikme",
+                            "value":  "18 ms"
+                        },
+                        {
+                            "label":  "Başarıyı döndür",
+                            "value":  "99.2%"
+                        },
+                        {
+                            "label":  "Darbe döngüsü",
+                            "value":  "4,8 sn"
+                        }
+                    ],
+    "safariLead":  "Daha akıcı, daha verimli etkileşim ve daha zengin, daha canlı renk deneyimi elde etmek için bu sayfayı Safari\u0027de açın.",
+    "safariNote":  "Bu sayfa Safari\u0027de açıldıktan sonra site normal şekilde çalışabilir ve bu mesaj gizli kalacaktır.",
+    "safariBtn":  "Bu sayfayı Safari\u0027de aç",
+    "safariCopied":  "Bağlantı kopyalandı. Açmak için Safari\u0027ye yapıştırın."
 };

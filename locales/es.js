@@ -1189,5 +1189,79 @@ window.FED_LOCALES["es"] = {
                           "Las actas de la reunión del 8 y 9 de diciembre de 2026 estaban programadas para las 2:00 p.m. Hora del Este el 30 de diciembre. Hasta que federalreserve.gov publique el texto, una paráfrasis no sustituye a las actas."
                       ]
                   ],
-    "sources":  "Las cifras del panel se actualizan diariamente a partir de la Reserva Federal de Nueva York, FRED, BEA, BLS, el H.4.1 de la Reserva Federal, la curva de rendimiento del Tesoro de EE. UU. y una cotización pública del índice del dólar. Las secciones de observación mundial también utilizan los tipos de cambio H.10 de la Reserva Federal, los precios de las materias primas FRED, las decisiones publicadas de los bancos centrales y las acciones de reserva de COFER del FMI. Las lecturas profundas mantienen el telón de fondo del día en que fueron escritas."
+    "sources":  "Las cifras del panel se actualizan diariamente a partir de la Reserva Federal de Nueva York, FRED, BEA, BLS, el H.4.1 de la Reserva Federal, la curva de rendimiento del Tesoro de EE. UU. y una cotización pública del índice del dólar. Las secciones de observación mundial también utilizan los tipos de cambio H.10 de la Reserva Federal, los precios de las materias primas FRED, las decisiones publicadas de los bancos centrales y las acciones de reserva de COFER del FMI. Las lecturas profundas mantienen el telón de fondo del día en que fueron escritas.",
+    "energyTag":  "RED ENERGÉTICA",
+    "energyTitle":  "Nodos de energía, estado de la red y panel de control.",
+    "energyDesc":  "Este panel convierte el tiempo de ejecución de la página en nodos de energía aprovechables. La carga, el retraso del enlace y la fuerza del pulso cambian con tus acciones para que puedas ver si la interacción se mantiene fluida. Estas figuras describen esta página únicamente. No son cotizaciones de mercado.",
+    "energyNetLabel":  "Estado de la red",
+    "energyNetOnline":  "Enlaces en línea",
+    "energyNetSync":  "Sincronización de nodos",
+    "energyPulseLabel":  "Fuerza del pulso",
+    "energyNodeHint":  "Toque un nodo para ver su estado de carga y retorno.",
+    "energyNodes":  [
+                        {
+                            "id":  "core",
+                            "name":  "Nodo central",
+                            "load":  "42%",
+                            "state":  "Suministro constante",
+                            "detail":  "Ejecuta el bucle de la página y el progreso de la lectura. La carga actual es estable."
+                        },
+                        {
+                            "id":  "lang",
+                            "name":  "Nodo de idioma",
+                            "load":  "36%",
+                            "state":  "Emparejado con la ubicación",
+                            "detail":  "Hace coincidir el paquete de idioma con la IP del visitante y se ilumina nuevamente después de un cambio de idioma."
+                        },
+                        {
+                            "id":  "feed",
+                            "name":  "Nodo de datos",
+                            "load":  "51%",
+                            "state":  "Instantánea adjunta",
+                            "detail":  "Lee el panorama de la política pública y envía las cifras a las tarjetas de resumen."
+                        },
+                        {
+                            "id":  "view",
+                            "name":  "nodo visual",
+                            "load":  "28%",
+                            "state":  "Pulso de red",
+                            "detail":  "Mantiene la cuadrícula de fondo y los efectos de luz. No calcula tasas de interés."
+                        },
+                        {
+                            "id":  "gate",
+                            "name":  "Nodo de entrada",
+                            "load":  "19%",
+                            "state":  "Comprobación del navegador",
+                            "detail":  "Comprueba si la página está en iPhone Safari y decide si mostrar la guía."
+                        },
+                        {
+                            "id":  "panel",
+                            "name":  "Nodo de control",
+                            "load":  "33%",
+                            "state":  "Esperando un toque",
+                            "detail":  "Recibe pulsaciones de nodos y cambios de pulso, luego escribe el resultado en la barra de estado."
+                        }
+                    ],
+    "energyStats":  [
+                        {
+                            "label":  "Nodos en línea",
+                            "value":  "6 / 6"
+                        },
+                        {
+                            "label":  "Retraso promedio",
+                            "value":  "18 ms"
+                        },
+                        {
+                            "label":  "Éxito de devolución",
+                            "value":  "99.2%"
+                        },
+                        {
+                            "label":  "ciclo de pulso",
+                            "value":  "4,8 segundos"
+                        }
+                    ],
+    "safariLead":  "Abra esta página en Safari para obtener una interacción más fluida y eficiente y una experiencia de colores más rica y vívida.",
+    "safariNote":  "Después de abrir esta página en Safari, el sitio podrá ejecutarse normalmente y este mensaje permanecerá oculto.",
+    "safariBtn":  "Abre esta página en Safari",
+    "safariCopied":  "Enlace copiado. Pégalo en Safari para abrirlo."
 };

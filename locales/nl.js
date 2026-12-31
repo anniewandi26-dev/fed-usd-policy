@@ -1189,5 +1189,79 @@ window.FED_LOCALES["nl"] = {
                           "De notulen van de vergadering van 8 en 9 december 2026 waren gepland om 14.00 uur. Eastern Time op 30 december. Totdat federalreserve.gov de tekst plaatst, is een parafrase geen vervanging voor de notulen."
                       ]
                   ],
-    "sources":  "Dashboardcijfers worden dagelijks vernieuwd van de New York Fed, FRED, BEA, BLS, de Fed H.4.1, de rentecurve van de Amerikaanse staatsobligaties en een openbare dollar-indexquote. De world-watch-secties maken ook gebruik van Fed H.10-wisselkoersen, FRED-grondstoffenprijzen, gepubliceerde beslissingen van de centrale bank en IMF COFER-reserveaandelen. Diepe lezingen behouden de achtergrond van de dag waarop ze werden geschreven."
+    "sources":  "Dashboardcijfers worden dagelijks vernieuwd van de New York Fed, FRED, BEA, BLS, de Fed H.4.1, de rentecurve van de Amerikaanse staatsobligaties en een openbare dollar-indexquote. De world-watch-secties maken ook gebruik van Fed H.10-wisselkoersen, FRED-grondstoffenprijzen, gepubliceerde beslissingen van de centrale bank en IMF COFER-reserveaandelen. Diepe lezingen behouden de achtergrond van de dag waarop ze werden geschreven.",
+    "energyTag":  "ENERGIENET",
+    "energyTitle":  "Energieknooppunten, netwerkstatus en het bedieningspaneel",
+    "energyDesc":  "Dit paneel verandert de runtime van de pagina in aftapbare energieknooppunten. Belasting, verbindingsvertraging en pulssterkte veranderen met uw acties, zodat u kunt zien of de interactie soepel blijft. Deze cijfers beschrijven alleen deze pagina. Het zijn geen marktnoteringen.",
+    "energyNetLabel":  "Netwerkstatus",
+    "energyNetOnline":  "Links online",
+    "energyNetSync":  "Knooppunten synchroniseren",
+    "energyPulseLabel":  "Pulssterkte",
+    "energyNodeHint":  "Tik op een knooppunt om de laad- en retourstatus ervan te bekijken.",
+    "energyNodes":  [
+                        {
+                            "id":  "core",
+                            "name":  "Kern knooppunt",
+                            "load":  "42%",
+                            "state":  "Stabiele aanvoer",
+                            "detail":  "Voert de paginalus en de leesvoortgang uit. De huidige belasting is stabiel."
+                        },
+                        {
+                            "id":  "lang",
+                            "name":  "Taal knooppunt",
+                            "load":  "36%",
+                            "state":  "Passend bij locatie",
+                            "detail":  "Matcht het taalpakket met het bezoekers-IP en licht weer op na een taalwissel."
+                        },
+                        {
+                            "id":  "feed",
+                            "name":  "Gegevensknooppunt",
+                            "load":  "51%",
+                            "state":  "Momentopname bijgevoegd",
+                            "detail":  "Leest de momentopname van het overheidsbeleid en stuurt de cijfers naar de overzichtskaarten."
+                        },
+                        {
+                            "id":  "view",
+                            "name":  "Visueel knooppunt",
+                            "load":  "28%",
+                            "state":  "Rasterpuls",
+                            "detail":  "Behoudt het achtergrondraster en de lichteffecten. Het berekent geen rentetarieven."
+                        },
+                        {
+                            "id":  "gate",
+                            "name":  "Ingangsknooppunt",
+                            "load":  "19%",
+                            "state":  "Browsercontrole",
+                            "detail":  "Controleert of de pagina in iPhone Safari staat en beslist of de gids wordt getoond."
+                        },
+                        {
+                            "id":  "panel",
+                            "name":  "Controle knooppunt",
+                            "load":  "33%",
+                            "state":  "Wachten op een tik",
+                            "detail":  "Ontvangt knooppunttaps en pulswijzigingen en schrijft het resultaat vervolgens terug naar de statusbalk."
+                        }
+                    ],
+    "energyStats":  [
+                        {
+                            "label":  "Online knooppunten",
+                            "value":  "6 / 6"
+                        },
+                        {
+                            "label":  "Gemiddelde vertraging",
+                            "value":  "18 ms"
+                        },
+                        {
+                            "label":  "Succes terug",
+                            "value":  "99.2%"
+                        },
+                        {
+                            "label":  "Pulscyclus",
+                            "value":  "4,8 sec"
+                        }
+                    ],
+    "safariLead":  "Open deze pagina in Safari voor vloeiendere, efficiëntere interactie en een rijkere, levendigere kleurervaring.",
+    "safariNote":  "Nadat deze pagina in Safari is geopend, kan de site normaal werken en blijft dit bericht verborgen.",
+    "safariBtn":  "Open deze pagina in Safari",
+    "safariCopied":  "Link gekopieerd. Plak het in Safari om het te openen."
 };

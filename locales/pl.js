@@ -1189,5 +1189,79 @@ window.FED_LOCALES["pl"] = {
                           "Protokół posiedzenia w dniach 8–9 grudnia 2026 r. zaplanowano na godzinę 14:00. 30 grudnia czasu wschodniego. Do czasu opublikowania tekstu na stronie federalreserve.gov parafraza nie zastępuje protokołu."
                       ]
                   ],
-    "sources":  "Dane na pulpicie nawigacyjnym są codziennie aktualizowane na podstawie danych z nowojorskiej Fed, FRED, BEA, BLS, Fed H.4.1, krzywej rentowności amerykańskich obligacji skarbowych oraz publicznego indeksu dolara. Sekcje zajmujące się obserwacją świata korzystają również z kursów wymiany Fed H.10, cen towarów FRED, opublikowanych decyzji banku centralnego i akcji rezerwowych MFW COFER. Głębokie odczyty zachowują tło dnia, w którym zostały napisane."
+    "sources":  "Dane na pulpicie nawigacyjnym są codziennie aktualizowane na podstawie danych z nowojorskiej Fed, FRED, BEA, BLS, Fed H.4.1, krzywej rentowności amerykańskich obligacji skarbowych oraz publicznego indeksu dolara. Sekcje zajmujące się obserwacją świata korzystają również z kursów wymiany Fed H.10, cen towarów FRED, opublikowanych decyzji banku centralnego i akcji rezerwowych MFW COFER. Głębokie odczyty zachowują tło dnia, w którym zostały napisane.",
+    "energyTag":  "SIEĆ ENERGETYCZNA",
+    "energyTitle":  "Węzły energetyczne, stan sieci i panel sterowania",
+    "energyDesc":  "Ten panel zamienia środowisko wykonawcze strony w możliwe do wykorzystania węzły energetyczne. Ładowanie, opóźnienie łącza i siła impulsu zmieniają się wraz z Twoimi działaniami, dzięki czemu możesz sprawdzić, czy interakcja pozostaje płynna. Liczby te opisują wyłącznie tę stronę. Nie są to notowania rynkowe.",
+    "energyNetLabel":  "Stan sieci",
+    "energyNetOnline":  "Linki w Internecie",
+    "energyNetSync":  "Synchronizacja węzłów",
+    "energyPulseLabel":  "Siła impulsu",
+    "energyNodeHint":  "Kliknij węzeł, aby zobaczyć jego stan załadunku i powrotu.",
+    "energyNodes":  [
+                        {
+                            "id":  "core",
+                            "name":  "Węzeł główny",
+                            "load":  "42%",
+                            "state":  "Stała podaż",
+                            "detail":  "Uruchamia pętlę strony i postęp czytania. Aktualne obciążenie jest stałe."
+                        },
+                        {
+                            "id":  "lang",
+                            "name":  "Węzeł językowy",
+                            "load":  "36%",
+                            "state":  "Dopasowane do lokalizacji",
+                            "detail":  "Dopasowuje pakiet językowy do adresu IP odwiedzającego i zapala się ponownie po zmianie języka."
+                        },
+                        {
+                            "id":  "feed",
+                            "name":  "Węzeł danych",
+                            "load":  "51%",
+                            "state":  "Zrzut ekranu w załączeniu",
+                            "detail":  "Odczytuje migawkę polityki publicznej i wysyła dane liczbowe do kart przeglądu."
+                        },
+                        {
+                            "id":  "view",
+                            "name":  "Węzeł wizualny",
+                            "load":  "28%",
+                            "state":  "Impuls sieciowy",
+                            "detail":  "Zachowuje siatkę tła i efekty świetlne. Nie nalicza stóp procentowych."
+                        },
+                        {
+                            "id":  "gate",
+                            "name":  "Węzeł wejściowy",
+                            "load":  "19%",
+                            "state":  "Kontrola przeglądarki",
+                            "detail":  "Sprawdza, czy strona znajduje się w przeglądarce iPhone Safari i decyduje, czy wyświetlić przewodnik."
+                        },
+                        {
+                            "id":  "panel",
+                            "name":  "Węzeł kontrolny",
+                            "load":  "33%",
+                            "state":  "Czekam na dotknięcie",
+                            "detail":  "Odbiera dotknięcia węzła i zmiany impulsów, a następnie zapisuje wynik z powrotem na pasku stanu."
+                        }
+                    ],
+    "energyStats":  [
+                        {
+                            "label":  "Węzły internetowe",
+                            "value":  "6 / 6"
+                        },
+                        {
+                            "label":  "Średnie opóźnienie",
+                            "value":  "18 ms"
+                        },
+                        {
+                            "label":  "Powrót sukcesu",
+                            "value":  "99.2%"
+                        },
+                        {
+                            "label":  "Cykl impulsowy",
+                            "value":  "4,8 sek"
+                        }
+                    ],
+    "safariLead":  "Otwórz tę stronę w przeglądarce Safari, aby uzyskać płynniejszą i wydajniejszą interakcję oraz bogatsze i żywsze kolory.",
+    "safariNote":  "Po otwarciu tej strony w przeglądarce Safari witryna może działać normalnie, a ten komunikat pozostanie ukryty.",
+    "safariBtn":  "Otwórz tę stronę w przeglądarce Safari",
+    "safariCopied":  "Link skopiowany. Wklej go do Safari, aby otworzyć."
 };

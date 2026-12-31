@@ -1189,5 +1189,79 @@ window.FED_LOCALES["ro"] = {
                           "Procesul-verbal al ședinței din 8-9 decembrie 2026 a fost programat pentru ora 14:00. Ora de Est pe 30 decembrie. Până când federalreserve.gov nu postează textul, o parafrază nu înlocuiește procesul-verbal."
                       ]
                   ],
-    "sources":  "Cifrele tabloului de bord se actualizează zilnic de la Fed din New York, FRED, BEA, BLS, Fed H.4.1, curba randamentelor Trezoreriei SUA și o cotație publică a indicelui dolarului. Secțiunile de supraveghere mondială utilizează, de asemenea, ratele de schimb Fed H.10, prețurile mărfurilor FRED, deciziile publicate ale băncii centrale și acțiunile de rezervă ale FMI COFER. Citirile profunde păstrează fundalul zilei în care au fost scrise."
+    "sources":  "Cifrele tabloului de bord se actualizează zilnic de la Fed din New York, FRED, BEA, BLS, Fed H.4.1, curba randamentelor Trezoreriei SUA și o cotație publică a indicelui dolarului. Secțiunile de supraveghere mondială utilizează, de asemenea, ratele de schimb Fed H.10, prețurile mărfurilor FRED, deciziile publicate ale băncii centrale și acțiunile de rezervă ale FMI COFER. Citirile profunde păstrează fundalul zilei în care au fost scrise.",
+    "energyTag":  "REȚELA ENERGETICĂ",
+    "energyTitle":  "Nodurile energetice, starea rețelei și panoul de control",
+    "energyDesc":  "Acest panou transformă timpul de rulare a paginii în noduri energetice care pot fi accesate. Încărcarea, întârzierea conexiunii și puterea pulsului se modifică odată cu acțiunile dvs., astfel încât să puteți vedea dacă interacțiunea rămâne fluidă. Aceste cifre descriu numai această pagină. Nu sunt cotații de piață.",
+    "energyNetLabel":  "Starea rețelei",
+    "energyNetOnline":  "Link-uri online",
+    "energyNetSync":  "Sincronizarea nodurilor",
+    "energyPulseLabel":  "Puterea pulsului",
+    "energyNodeHint":  "Atingeți un nod pentru a vedea starea de încărcare și revenire.",
+    "energyNodes":  [
+                        {
+                            "id":  "core",
+                            "name":  "Nodul de bază",
+                            "load":  "42%",
+                            "state":  "Aprovizionare constantă",
+                            "detail":  "Rulează bucla paginii și progresul citirii. Sarcina curentă este constantă."
+                        },
+                        {
+                            "id":  "lang",
+                            "name":  "Nodul limbajului",
+                            "load":  "36%",
+                            "state":  "Potrivit locației",
+                            "detail":  "Potrivește pachetul de limbă cu IP-ul vizitatorului și se aprinde din nou după o schimbare de limbă."
+                        },
+                        {
+                            "id":  "feed",
+                            "name":  "Nod de date",
+                            "load":  "51%",
+                            "state":  "Snapshot atașat",
+                            "detail":  "Citește instantaneul politicii publice și trimite cifrele către cardurile de prezentare generală."
+                        },
+                        {
+                            "id":  "view",
+                            "name":  "Nodul vizual",
+                            "load":  "28%",
+                            "state":  "Pulsul grilei",
+                            "detail":  "Păstrează grila de fundal și efectele de lumină. Nu calculează dobânzile."
+                        },
+                        {
+                            "id":  "gate",
+                            "name":  "Nod de intrare",
+                            "load":  "19%",
+                            "state":  "Verificare browser",
+                            "detail":  "Verifică dacă pagina este în iPhone Safari și decide dacă să afișeze ghidul."
+                        },
+                        {
+                            "id":  "panel",
+                            "name":  "Nod de control",
+                            "load":  "33%",
+                            "state":  "Așteptând o atingere",
+                            "detail":  "Primește atingeri de nod și modificări ale pulsului, apoi scrie rezultatul înapoi în bara de stare."
+                        }
+                    ],
+    "energyStats":  [
+                        {
+                            "label":  "Noduri online",
+                            "value":  "6 / 6"
+                        },
+                        {
+                            "label":  "Întârziere medie",
+                            "value":  "18 ms"
+                        },
+                        {
+                            "label":  "Reveniți cu succes",
+                            "value":  "99.2%"
+                        },
+                        {
+                            "label":  "Ciclul pulsului",
+                            "value":  "4,8 s"
+                        }
+                    ],
+    "safariLead":  "Deschideți această pagină în Safari pentru a obține o interacțiune mai fluidă, mai eficientă și o experiență de culoare mai bogată și mai vii.",
+    "safariNote":  "După ce această pagină este deschisă în Safari, site-ul poate rula normal, iar acest mesaj va rămâne ascuns.",
+    "safariBtn":  "Deschideți această pagină în Safari",
+    "safariCopied":  "Link copiat. Lipiți-l în Safari pentru a deschide."
 };

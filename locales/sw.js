@@ -1189,5 +1189,79 @@ window.FED_LOCALES["sw"] = {
                           "Dakika za mkutano wa tarehe 8–9 Des 2026 zilipangwa saa 2:00 asubuhi. Saa za Mashariki tarehe 30 Des. Hadi federalreserve.gov itakapochapisha maandishi, usemi si mbadala wa dakika."
                       ]
                   ],
-    "sources":  "Takwimu za dashibodi husasishwa kila siku kutoka New York Fed, FRED, BEA, BLS, Fed H.4.1, U.S. Treasury yield curve, na nukuu ya faharasa ya dola ya umma. Sehemu za saa za ulimwengu pia hutumia viwango vya ubadilishaji vya Fed H.10, bei za bidhaa za FRED, maamuzi yaliyochapishwa ya benki kuu, na hisa za akiba za IMF COFER. Usomaji wa kina huweka historia ya siku iliyoandikwa."
+    "sources":  "Takwimu za dashibodi husasishwa kila siku kutoka New York Fed, FRED, BEA, BLS, Fed H.4.1, U.S. Treasury yield curve, na nukuu ya faharasa ya dola ya umma. Sehemu za saa za ulimwengu pia hutumia viwango vya ubadilishaji vya Fed H.10, bei za bidhaa za FRED, maamuzi yaliyochapishwa ya benki kuu, na hisa za akiba za IMF COFER. Usomaji wa kina huweka historia ya siku iliyoandikwa.",
+    "energyTag":  "GRID YA NISHATI",
+    "energyTitle":  "Nodi za nishati, hali ya mtandao, na paneli dhibiti",
+    "energyDesc":  "Paneli hii inageuza muda wa utekelezaji wa ukurasa kuwa nodi za nishati zinazoweza kuguswa. Kupakia, kuchelewa kwa kiungo, na nguvu ya mapigo ya moyo hubadilika na matendo yako ili uweze kuona kama mwingiliano utaendelea kuwa sawa. Takwimu hizi zinaelezea ukurasa huu pekee. Sio bei za soko.",
+    "energyNetLabel":  "Hali ya mtandao",
+    "energyNetOnline":  "Viungo mtandaoni",
+    "energyNetSync":  "Usawazishaji wa nodi",
+    "energyPulseLabel":  "Nguvu ya mapigo",
+    "energyNodeHint":  "Gonga nodi ili kuona upakiaji wake na hali ya kurejesha.",
+    "energyNodes":  [
+                        {
+                            "id":  "core",
+                            "name":  "Nodi ya msingi",
+                            "load":  "42%",
+                            "state":  "Ugavi thabiti",
+                            "detail":  "Huendesha kitanzi cha ukurasa na maendeleo ya kusoma. Mzigo wa sasa ni thabiti."
+                        },
+                        {
+                            "id":  "lang",
+                            "name":  "Nodi ya lugha",
+                            "load":  "36%",
+                            "state":  "Inalingana na eneo",
+                            "detail":  "Inalinganisha pakiti ya lugha na IP ya mgeni na kuwaka tena baada ya kubadili lugha."
+                        },
+                        {
+                            "id":  "feed",
+                            "name":  "Nodi ya data",
+                            "load":  "51%",
+                            "state":  "Picha imeambatishwa",
+                            "detail":  "Husoma muhtasari wa sera ya umma na kutuma takwimu kwenye kadi za muhtasari."
+                        },
+                        {
+                            "id":  "view",
+                            "name":  "Nodi ya kuona",
+                            "load":  "28%",
+                            "state":  "Mapigo ya gridi",
+                            "detail":  "Huhifadhi gridi ya usuli na athari za mwanga. Haihesabu viwango vya riba."
+                        },
+                        {
+                            "id":  "gate",
+                            "name":  "Nodi ya kuingia",
+                            "load":  "19%",
+                            "state":  "Angalia kivinjari",
+                            "detail":  "Hukagua ikiwa ukurasa uko kwenye iPhone Safari na huamua kama itaonyesha mwongozo."
+                        },
+                        {
+                            "id":  "panel",
+                            "name":  "Nodi ya kudhibiti",
+                            "load":  "33%",
+                            "state":  "Inasubiri bomba",
+                            "detail":  "Hupokea viguso vya nodi na mabadiliko ya mapigo, kisha huandika matokeo kwenye upau wa hali."
+                        }
+                    ],
+    "energyStats":  [
+                        {
+                            "label":  "Nodi za mtandaoni",
+                            "value":  "6 / 6"
+                        },
+                        {
+                            "label":  "Ucheleweshaji wa wastani",
+                            "value":  "18 ms"
+                        },
+                        {
+                            "label":  "Rudisha mafanikio",
+                            "value":  "99.2%"
+                        },
+                        {
+                            "label":  "Mzunguko wa mapigo",
+                            "value":  "4.8 sekunde"
+                        }
+                    ],
+    "safariLead":  "Fungua ukurasa huu katika Safari ili kupata mwingiliano laini, bora zaidi na utumiaji mzuri wa rangi na wazi zaidi.",
+    "safariNote":  "Baada ya ukurasa huu kufunguliwa katika Safari, tovuti inaweza kufanya kazi kama kawaida, na ujumbe huu utaendelea kufichwa.",
+    "safariBtn":  "Fungua ukurasa huu katika Safari",
+    "safariCopied":  "Kiungo kimenakiliwa. Ibandike kwenye Safari ili kuifungua."
 };

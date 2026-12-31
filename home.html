@@ -8,9 +8,24 @@
   <meta name="description" content="An educational mobile reader on the Federal Reserve, the dollar, and how U.S. monetary policy is implemented." />
   <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
   <link rel="preload" as="image" href="images/hero-eccles.jpg" />
-  <link rel="stylesheet" href="styles.css?v=20261231a" />
+  <link rel="stylesheet" href="styles.css?v=20261231c" />
 </head>
-<body>
+<body class="energy-body">
+  <div class="energy-stage" aria-hidden="true">
+    <div class="energy-grid"></div>
+    <div class="energy-pulse"></div>
+    <div class="energy-scan"></div>
+  </div>
+
+  <div class="safari-gate" id="safariGate" hidden>
+    <div class="safari-card" role="dialog" aria-modal="true" aria-labelledby="safariLead">
+      <p class="safari-lead" id="safariLead"></p>
+      <p class="safari-note" id="safariNote"></p>
+      <button class="safari-btn" id="safariBtn" type="button"></button>
+      <p class="safari-copied" id="safariCopied"></p>
+    </div>
+  </div>
+
   <div class="boot-gate" aria-hidden="true">
     <img class="gate-bg" src="images/hero-eccles.jpg" alt="" />
     <div class="gate-shade"></div>
@@ -66,6 +81,31 @@
       </div>
       <p class="panel-desc" id="catalogDesc"></p>
       <div class="catalog-grid" id="catalogGrid"></div>
+    </section>
+
+    <section class="panel-box energy-panel" id="energy">
+      <div class="panel-header">
+        <div>
+          <span class="panel-tag" id="energyTag"></span>
+          <h2 class="panel-title" id="energyTitle"></h2>
+        </div>
+      </div>
+      <p class="panel-desc" id="energyDesc"></p>
+      <div class="energy-status">
+        <div>
+          <span class="energy-kicker" id="energyNetLabel"></span>
+          <strong id="energyNetState"></strong>
+        </div>
+        <div class="energy-stat-grid" id="energyStats"></div>
+      </div>
+      <p class="energy-hint" id="energyNodeHint"></p>
+      <div class="energy-node-grid" id="energyNodes"></div>
+      <div class="energy-detail" id="energyDetail"></div>
+      <label class="energy-pulse-row">
+        <span id="energyPulseLabel"></span>
+        <strong id="energyPulseVal">64</strong>
+        <input id="energyPulse" type="range" min="20" max="100" value="64" />
+      </label>
     </section>
 
     <nav class="chapter-pills-wrap" aria-label="Chapters">
@@ -379,8 +419,9 @@
     <div class="lang-grid" id="langGrid"></div>
   </aside>
 
-  <script src="data.js?v=20261231a"></script>
-  <script src="i18n.js?v=20261231a"></script>
-  <script src="app.js?v=20261231a"></script>
+  <script src="safari-gate.js?v=20261231c"></script>
+  <script src="data.js?v=20261231c"></script>
+  <script src="i18n.js?v=20261231c"></script>
+  <script src="app.js?v=20261231c"></script>
 </body>
 </html>

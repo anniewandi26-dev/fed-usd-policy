@@ -1189,5 +1189,79 @@ window.FED_LOCALES["it"] = {
                           "Il verbale della riunione dell\u00278-9 dicembre 2026 era previsto per le 14:00. Ora di New York il 30 dicembre. Fino a quando federalreserve.gov non pubblica il testo, una parafrasi non sostituisce i verbali."
                       ]
                   ],
-    "sources":  "I dati del dashboard vengono aggiornati quotidianamente dalla Fed di New York, FRED, BEA, BLS, Fed H.4.1, dalla curva dei rendimenti del Tesoro statunitense e da una quotazione pubblica dell\u0027indice del dollaro. Le sezioni world-watch utilizzano anche i tassi di cambio H.10 della Fed, i prezzi delle materie prime FRED, le decisioni pubblicate dalle banche centrali e le azioni di riserva COFER del FMI. Le letture profonde mantengono lo sfondo del giorno in cui sono state scritte."
+    "sources":  "I dati del dashboard vengono aggiornati quotidianamente dalla Fed di New York, FRED, BEA, BLS, Fed H.4.1, dalla curva dei rendimenti del Tesoro statunitense e da una quotazione pubblica dell\u0027indice del dollaro. Le sezioni world-watch utilizzano anche i tassi di cambio H.10 della Fed, i prezzi delle materie prime FRED, le decisioni pubblicate dalle banche centrali e le azioni di riserva COFER del FMI. Le letture profonde mantengono lo sfondo del giorno in cui sono state scritte.",
+    "energyTag":  "RETE ENERGETICA",
+    "energyTitle":  "Nodi energetici, stato della rete e pannello di controllo",
+    "energyDesc":  "Questo pannello trasforma il runtime della pagina in nodi energetici toccabili. Il caricamento, il ritardo del collegamento e la forza dell\u0027impulso cambiano con le tue azioni, così puoi vedere se l\u0027interazione rimane fluida. Queste cifre descrivono solo questa pagina. Non sono quotazioni di mercato.",
+    "energyNetLabel":  "Stato della rete",
+    "energyNetOnline":  "Collegamenti in linea",
+    "energyNetSync":  "Sincronizzazione dei nodi",
+    "energyPulseLabel":  "Forza del polso",
+    "energyNodeHint":  "Tocca un nodo per visualizzarne lo stato di caricamento e restituzione.",
+    "energyNodes":  [
+                        {
+                            "id":  "core",
+                            "name":  "Nodo centrale",
+                            "load":  "42%",
+                            "state":  "Fornitura costante",
+                            "detail":  "Esegue il ciclo della pagina e l\u0027avanzamento della lettura. Il carico attuale è stabile."
+                        },
+                        {
+                            "id":  "lang",
+                            "name":  "Nodo linguistico",
+                            "load":  "36%",
+                            "state":  "Abbinato alla posizione",
+                            "detail":  "Abbina il pacchetto lingua all\u0027IP del visitatore e si illumina di nuovo dopo un cambio di lingua."
+                        },
+                        {
+                            "id":  "feed",
+                            "name":  "Nodo dati",
+                            "load":  "51%",
+                            "state":  "Istantanea allegata",
+                            "detail":  "Legge l\u0027istantanea delle politiche pubbliche e invia i dati alle schede riassuntive."
+                        },
+                        {
+                            "id":  "view",
+                            "name":  "Nodo visivo",
+                            "load":  "28%",
+                            "state":  "Impulso di rete",
+                            "detail":  "Mantiene la griglia di sfondo e gli effetti di luce. Non calcola i tassi di interesse."
+                        },
+                        {
+                            "id":  "gate",
+                            "name":  "Nodo di ingresso",
+                            "load":  "19%",
+                            "state":  "Controllo del browser",
+                            "detail":  "Controlla se la pagina è su iPhone Safari e decide se mostrare la guida."
+                        },
+                        {
+                            "id":  "panel",
+                            "name":  "Nodo di controllo",
+                            "load":  "33%",
+                            "state":  "In attesa di un tocco",
+                            "detail":  "Riceve le prese dei nodi e le modifiche degli impulsi, quindi riscrive il risultato nella barra di stato."
+                        }
+                    ],
+    "energyStats":  [
+                        {
+                            "label":  "Nodi in linea",
+                            "value":  "6 / 6"
+                        },
+                        {
+                            "label":  "Ritardo medio",
+                            "value":  "18 ms"
+                        },
+                        {
+                            "label":  "Ritorna il successo",
+                            "value":  "99.2%"
+                        },
+                        {
+                            "label":  "Ciclo di impulsi",
+                            "value":  "4,8 secondi"
+                        }
+                    ],
+    "safariLead":  "Apri questa pagina in Safari per ottenere un\u0027interazione più fluida ed efficiente e un\u0027esperienza cromatica più ricca e vivida.",
+    "safariNote":  "Dopo aver aperto questa pagina in Safari, il sito può funzionare normalmente e questo messaggio rimarrà nascosto.",
+    "safariBtn":  "Apri questa pagina in Safari",
+    "safariCopied":  "Collegamento copiato. Incollalo in Safari per aprirlo."
 };

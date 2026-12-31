@@ -139,7 +139,7 @@
     if (window.FED_LOCALES[code]) return Promise.resolve(window.FED_LOCALES[code]);
     return new Promise((resolve, reject) => {
       const script = document.createElement("script");
-      script.src = "locales/" + code + ".js?v=20261231a";
+      script.src = "locales/" + code + ".js?v=20261231c";
       script.onload = () => {
         if (window.FED_LOCALES[code]) resolve(window.FED_LOCALES[code]);
         else reject(new Error("locale"));

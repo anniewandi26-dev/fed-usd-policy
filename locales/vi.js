@@ -1189,5 +1189,79 @@ window.FED_LOCALES["vi"] = {
                           "Biên bản cuộc họp ngày 8-9 tháng 12 năm 2026 được ấn định vào lúc 2 giờ chiều. Giờ miền Đông vào ngày 30 tháng 12. Cho đến khi liên bangreserve.gov đăng văn bản, một cách diễn giải không thể thay thế cho biên bản."
                       ]
                   ],
-    "sources":  "Số liệu trên trang tổng quan được làm mới hàng ngày từ Fed New York, FRED, BEA, BLS, Fed H.4.1, đường cong lãi suất Kho bạc Hoa Kỳ và báo giá chỉ số đô la công khai. Các phần theo dõi thế giới cũng sử dụng tỷ giá hối đoái H.10 của Fed, giá hàng hóa FRED, các quyết định được ngân hàng trung ương công bố và cổ phiếu dự trữ IMF COFER. Những lần đọc sâu giữ lại phông nền của ngày chúng được viết."
+    "sources":  "Số liệu trên trang tổng quan được làm mới hàng ngày từ Fed New York, FRED, BEA, BLS, Fed H.4.1, đường cong lãi suất Kho bạc Hoa Kỳ và báo giá chỉ số đô la công khai. Các phần theo dõi thế giới cũng sử dụng tỷ giá hối đoái H.10 của Fed, giá hàng hóa FRED, các quyết định được ngân hàng trung ương công bố và cổ phiếu dự trữ IMF COFER. Những lần đọc sâu giữ lại phông nền của ngày chúng được viết.",
+    "energyTag":  "LƯỚI NĂNG LƯỢNG",
+    "energyTitle":  "Các nút năng lượng, trạng thái mạng và bảng điều khiển",
+    "energyDesc":  "Bảng điều khiển này biến thời gian chạy của trang thành các nút năng lượng có thể khai thác được. Tải, độ trễ liên kết và cường độ xung thay đổi theo hành động của bạn để bạn có thể biết liệu tương tác có trơn tru hay không. Những số liệu này chỉ mô tả trang này. Chúng không phải là báo giá thị trường.",
+    "energyNetLabel":  "Trạng thái mạng",
+    "energyNetOnline":  "Liên kết trực tuyến",
+    "energyNetSync":  "Đồng bộ hóa các nút",
+    "energyPulseLabel":  "Cường độ xung",
+    "energyNodeHint":  "Nhấn vào một nút để xem trạng thái tải và trả về của nó.",
+    "energyNodes":  [
+                        {
+                            "id":  "core",
+                            "name":  "Nút lõi",
+                            "load":  "42%",
+                            "state":  "Nguồn cung ổn định",
+                            "detail":  "Chạy vòng lặp trang và tiến trình đọc. Tải hiện tại ổn định."
+                        },
+                        {
+                            "id":  "lang",
+                            "name":  "Nút ngôn ngữ",
+                            "load":  "36%",
+                            "state":  "Phù hợp với vị trí",
+                            "detail":  "Khớp gói ngôn ngữ với IP của khách truy cập và sáng trở lại sau khi chuyển đổi ngôn ngữ."
+                        },
+                        {
+                            "id":  "feed",
+                            "name":  "Nút dữ liệu",
+                            "load":  "51%",
+                            "state":  "Đã đính kèm ảnh chụp nhanh",
+                            "detail":  "Đọc ảnh chụp nhanh chính sách công và gửi số liệu đến thẻ tổng quan."
+                        },
+                        {
+                            "id":  "view",
+                            "name":  "Nút trực quan",
+                            "load":  "28%",
+                            "state":  "Xung lưới",
+                            "detail":  "Giữ lưới nền và hiệu ứng ánh sáng. Nó không tính lãi suất."
+                        },
+                        {
+                            "id":  "gate",
+                            "name":  "Nút đầu vào",
+                            "load":  "19%",
+                            "state":  "Kiểm tra trình duyệt",
+                            "detail":  "Kiểm tra xem trang có trong iPhone Safari hay không và quyết định có hiển thị hướng dẫn hay không."
+                        },
+                        {
+                            "id":  "panel",
+                            "name":  "Nút điều khiển",
+                            "load":  "33%",
+                            "state":  "Đang chờ một cú chạm",
+                            "detail":  "Nhận các lần nhấn nút và thay đổi xung, sau đó ghi kết quả trở lại thanh trạng thái."
+                        }
+                    ],
+    "energyStats":  [
+                        {
+                            "label":  "Nút trực tuyến",
+                            "value":  "6 / 6"
+                        },
+                        {
+                            "label":  "Độ trễ trung bình",
+                            "value":  "18 mili giây"
+                        },
+                        {
+                            "label":  "Trả về thành công",
+                            "value":  "99.2%"
+                        },
+                        {
+                            "label":  "Chu kỳ xung",
+                            "value":  "4,8 giây"
+                        }
+                    ],
+    "safariLead":  "Mở trang này trong Safari để tương tác mượt mà hơn, hiệu quả hơn và trải nghiệm màu sắc phong phú hơn, sống động hơn.",
+    "safariNote":  "Sau khi trang này được mở trong Safari, trang web có thể chạy bình thường và thông báo này sẽ bị ẩn.",
+    "safariBtn":  "Mở trang này trong Safari",
+    "safariCopied":  "Đã sao chép liên kết. Dán nó vào Safari để mở."
 };

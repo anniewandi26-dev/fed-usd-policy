@@ -1189,5 +1189,79 @@ window.FED_LOCALES["pt"] = {
                           "A ata da reunião de 8 a 9 de dezembro de 2026 foi agendada para as 14h. Horário do Leste, em 30 de dezembro. Até que federalreserve.gov publique o texto, uma paráfrase não substitui a ata."
                       ]
                   ],
-    "sources":  "Os números do painel são atualizados diariamente com base no Fed de Nova York, FRED, BEA, BLS, Fed H.4.1, curva de rendimento do Tesouro dos EUA e cotação do índice público do dólar. As seções de observação mundial também usam taxas de câmbio H.10 do Fed, preços de commodities FRED, decisões publicadas do banco central e ações de reserva COFER do FMI. As leituras profundas mantêm o pano de fundo do dia em que foram escritas."
+    "sources":  "Os números do painel são atualizados diariamente com base no Fed de Nova York, FRED, BEA, BLS, Fed H.4.1, curva de rendimento do Tesouro dos EUA e cotação do índice público do dólar. As seções de observação mundial também usam taxas de câmbio H.10 do Fed, preços de commodities FRED, decisões publicadas do banco central e ações de reserva COFER do FMI. As leituras profundas mantêm o pano de fundo do dia em que foram escritas.",
+    "energyTag":  "REDE ENERGÉTICA",
+    "energyTitle":  "Nós de energia, status da rede e painel de controle",
+    "energyDesc":  "Este painel transforma o tempo de execução da página em nós de energia tocáveis. A carga, o atraso do link e a força do pulso mudam com suas ações para que você possa ver se a interação permanece tranquila. Estas figuras descrevem apenas esta página. Não são cotações de mercado.",
+    "energyNetLabel":  "Status da rede",
+    "energyNetOnline":  "Links on-line",
+    "energyNetSync":  "Sincronização de nós",
+    "energyPulseLabel":  "Força de pulso",
+    "energyNodeHint":  "Toque em um nó para ver seu status de carregamento e retorno.",
+    "energyNodes":  [
+                        {
+                            "id":  "core",
+                            "name":  "Nó principal",
+                            "load":  "42%",
+                            "state":  "Fornecimento constante",
+                            "detail":  "Executa o loop da página e o progresso da leitura. A carga atual é estável."
+                        },
+                        {
+                            "id":  "lang",
+                            "name":  "Nó de idioma",
+                            "load":  "36%",
+                            "state":  "Correspondente ao local",
+                            "detail":  "Corresponde o pacote de idiomas ao IP do visitante e acende novamente após uma mudança de idioma."
+                        },
+                        {
+                            "id":  "feed",
+                            "name":  "Nó de dados",
+                            "load":  "51%",
+                            "state":  "Instantâneo anexado",
+                            "detail":  "Lê o instantâneo da política pública e envia os números para os cartões de visão geral."
+                        },
+                        {
+                            "id":  "view",
+                            "name":  "Nó visual",
+                            "load":  "28%",
+                            "state":  "Pulso de grade",
+                            "detail":  "Mantém a grade de fundo e os efeitos de luz. Não calcula taxas de juros."
+                        },
+                        {
+                            "id":  "gate",
+                            "name":  "Nó de entrada",
+                            "load":  "19%",
+                            "state":  "Verificação do navegador",
+                            "detail":  "Verifica se a página está no iPhone Safari e decide se deseja mostrar o guia."
+                        },
+                        {
+                            "id":  "panel",
+                            "name":  "Nó de controle",
+                            "load":  "33%",
+                            "state":  "Esperando por um toque",
+                            "detail":  "Recebe toques de nó e alterações de pulso e, em seguida, grava o resultado de volta na barra de status."
+                        }
+                    ],
+    "energyStats":  [
+                        {
+                            "label":  "Nós on-line",
+                            "value":  "6 / 6"
+                        },
+                        {
+                            "label":  "Atraso médio",
+                            "value":  "18ms"
+                        },
+                        {
+                            "label":  "Sucesso no retorno",
+                            "value":  "99.2%"
+                        },
+                        {
+                            "label":  "Ciclo de pulso",
+                            "value":  "4,8s"
+                        }
+                    ],
+    "safariLead":  "Abra esta página no Safari para obter uma interação mais suave e eficiente e uma experiência de cores mais rica e viva.",
+    "safariNote":  "Depois que esta página for aberta no Safari, o site poderá funcionar normalmente e esta mensagem permanecerá oculta.",
+    "safariBtn":  "Abra esta página no Safari",
+    "safariCopied":  "Link copiado. Cole-o no Safari para abrir."
 };

@@ -8,9 +8,24 @@
   <meta name="description" content="An educational briefing on the Federal Reserve, dollar policy, and how U.S. monetary policy is implemented." />
   <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
   <link rel="preload" as="image" href="images/eccles-front.jpg" />
-  <link rel="stylesheet" href="styles.css?v=20261231a" />
+  <link rel="stylesheet" href="styles.css?v=20261231c" />
 </head>
-<body class="landing-body">
+<body class="landing-body energy-body">
+  <div class="energy-stage" aria-hidden="true">
+    <div class="energy-grid"></div>
+    <div class="energy-pulse"></div>
+    <div class="energy-scan"></div>
+  </div>
+
+  <div class="safari-gate" id="safariGate" hidden>
+    <div class="safari-card" role="dialog" aria-modal="true" aria-labelledby="safariLead">
+      <p class="safari-lead" id="safariLead"></p>
+      <p class="safari-note" id="safariNote"></p>
+      <button class="safari-btn" id="safariBtn" type="button"></button>
+      <p class="safari-copied" id="safariCopied"></p>
+    </div>
+  </div>
+
   <div class="boot-gate" aria-hidden="true">
     <img class="gate-bg" src="images/eccles-front.jpg" alt="" />
     <div class="gate-shade"></div>
@@ -69,7 +84,8 @@
     <div class="lang-grid" id="langGrid"></div>
   </aside>
 
-  <script src="i18n.js?v=20261231a"></script>
-  <script src="landing.js?v=20261231a"></script>
+  <script src="safari-gate.js?v=20261231c"></script>
+  <script src="i18n.js?v=20261231c"></script>
+  <script src="landing.js?v=20261231c"></script>
 </body>
 </html>

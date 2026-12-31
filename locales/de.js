@@ -1189,5 +1189,79 @@ window.FED_LOCALES["de"] = {
                           "Das Protokoll der Sitzung vom 8. bis 9. Dezember 2026 war für 14:00 Uhr angesetzt. Eastern Time am 30. Dezember. Bis Federalreserve.gov den Text veröffentlicht, ist eine Paraphrase kein Ersatz für das Protokoll."
                       ]
                   ],
-    "sources":  "Die Dashboard-Zahlen werden täglich aktualisiert und stammen von der New York Fed, FRED, BEA, BLS, dem Fed H.4.1, der Renditekurve des US-Finanzministeriums und einem öffentlichen Dollar-Index-Kurs. Die World-Watch-Abschnitte nutzen außerdem die H.10-Wechselkurse der US-Notenbank Fed, die FRED-Rohstoffpreise, veröffentlichte Entscheidungen der Zentralbanken und die COFER-Reserveaktien des IWF. Tiefe Lektüre bewahrt den Hintergrund des Tages, an dem sie geschrieben wurden."
+    "sources":  "Die Dashboard-Zahlen werden täglich aktualisiert und stammen von der New York Fed, FRED, BEA, BLS, dem Fed H.4.1, der Renditekurve des US-Finanzministeriums und einem öffentlichen Dollar-Index-Kurs. Die World-Watch-Abschnitte nutzen außerdem die H.10-Wechselkurse der US-Notenbank Fed, die FRED-Rohstoffpreise, veröffentlichte Entscheidungen der Zentralbanken und die COFER-Reserveaktien des IWF. Tiefe Lektüre bewahrt den Hintergrund des Tages, an dem sie geschrieben wurden.",
+    "energyTag":  "ENERGIENETZ",
+    "energyTitle":  "Energieknoten, Netzwerkstatus und das Bedienfeld",
+    "energyDesc":  "Dieses Panel verwandelt die Seitenlaufzeit in anzapfbare Energieknoten. Last, Verbindungsverzögerung und Pulsstärke ändern sich mit Ihren Aktionen, sodass Sie sehen können, ob die Interaktion reibungslos verläuft. Diese Abbildungen beschreiben nur diese Seite. Es handelt sich nicht um Marktnotierungen.",
+    "energyNetLabel":  "Netzwerkstatus",
+    "energyNetOnline":  "Links online",
+    "energyNetSync":  "Knoten werden synchronisiert",
+    "energyPulseLabel":  "Pulsstärke",
+    "energyNodeHint":  "Tippen Sie auf einen Knoten, um seinen Lade- und Rückgabestatus anzuzeigen.",
+    "energyNodes":  [
+                        {
+                            "id":  "core",
+                            "name":  "Kernknoten",
+                            "load":  "42%",
+                            "state":  "Stabile Versorgung",
+                            "detail":  "Führt die Seitenschleife und den Lesefortschritt aus. Die aktuelle Last ist stabil."
+                        },
+                        {
+                            "id":  "lang",
+                            "name":  "Sprachknoten",
+                            "load":  "36%",
+                            "state":  "Auf den Standort abgestimmt",
+                            "detail":  "Passt das Sprachpaket an die Besucher-IP an und leuchtet nach einem Sprachwechsel wieder auf."
+                        },
+                        {
+                            "id":  "feed",
+                            "name":  "Datenknoten",
+                            "load":  "51%",
+                            "state":  "Schnappschuss beigefügt",
+                            "detail":  "Liest den Schnappschuss der öffentlichen Ordnung und sendet die Zahlen an die Übersichtskarten."
+                        },
+                        {
+                            "id":  "view",
+                            "name":  "Visueller Knoten",
+                            "load":  "28%",
+                            "state":  "Netzimpuls",
+                            "detail":  "Behält das Hintergrundraster und die Lichteffekte bei. Es werden keine Zinssätze berechnet."
+                        },
+                        {
+                            "id":  "gate",
+                            "name":  "Eintrittsknoten",
+                            "load":  "19%",
+                            "state":  "Browser-Check",
+                            "detail":  "Überprüft, ob sich die Seite in iPhone Safari befindet und entscheidet, ob die Anleitung angezeigt wird."
+                        },
+                        {
+                            "id":  "panel",
+                            "name":  "Kontrollknoten",
+                            "load":  "33%",
+                            "state":  "Warten auf einen Hahn",
+                            "detail":  "Empfängt Knotenabgriffe und Impulsänderungen und schreibt das Ergebnis dann zurück in die Statusleiste."
+                        }
+                    ],
+    "energyStats":  [
+                        {
+                            "label":  "Online-Knoten",
+                            "value":  "6 / 6"
+                        },
+                        {
+                            "label":  "Durchschnittliche Verzögerung",
+                            "value":  "18 ms"
+                        },
+                        {
+                            "label":  "Erfolg zurückgeben",
+                            "value":  "99.2%"
+                        },
+                        {
+                            "label":  "Pulszyklus",
+                            "value":  "4,8 s"
+                        }
+                    ],
+    "safariLead":  "Öffnen Sie diese Seite in Safari, um eine reibungslosere, effizientere Interaktion und ein satteres, lebendigeres Farberlebnis zu erhalten.",
+    "safariNote":  "Nachdem diese Seite in Safari geöffnet wurde, kann die Site normal ausgeführt werden und diese Meldung bleibt ausgeblendet.",
+    "safariBtn":  "Öffnen Sie diese Seite in Safari",
+    "safariCopied":  "Link kopiert. Fügen Sie es zum Öffnen in Safari ein."
 };

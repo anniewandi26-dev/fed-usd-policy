@@ -2,6 +2,8 @@
   const data = window.FED_DATA;
   const state = {
     lang: "en",
+    energyNode: "core",
+    energyPulse: 64,
     expanded: new Set(),
     openPath: 0,
     openYear: "2026",
@@ -192,6 +194,33 @@
         "</div>" +
       "</button>"
     )).join("");
+  }
+
+  function renderEnergy() {
+    const copy = t();
+    if (!$("energyNodes") || !copy.energyNodes) return;
+    $("energyTag").textContent = copy.energyTag;
+    $("energyTitle").textContent = copy.energyTitle;
+    $("energyDesc").textContent = copy.energyDesc;
+    $("energyNetLabel").textContent = copy.energyNetLabel;
+    $("energyNetState").textContent = state.energyPulse >= 50 ? copy.energyNetOnline : copy.energyNetSync;
+    $("energyNodeHint").textContent = copy.energyNodeHint;
+    $("energyPulseLabel").textContent = copy.energyPulseLabel;
+    $("energyPulseVal").textContent = String(state.energyPulse);
+    $("energyPulse").value = String(state.energyPulse);
+    $("energyStats").innerHTML = copy.energyStats.map((item) => (
+      '<article class="energy-stat"><span>' + item.label + "</span><strong>" + item.value + "</strong></article>"
+    )).join("");
+    $("energyNodes").innerHTML = copy.energyNodes.map((node) => (
+      '<button class="energy-node' + (state.energyNode === node.id ? " is-active" : "") + '" type="button" data-node="' + node.id + '">' +
+        '<span class="energy-kicker">' + node.state + "</span>" +
+        "<strong>" + node.name + "</strong>" +
+        "<em>" + node.load + "</em>" +
+      "</button>"
+    )).join("");
+    const current = copy.energyNodes.find((node) => node.id === state.energyNode) || copy.energyNodes[0];
+    $("energyDetail").textContent = current ? current.detail : "";
+    document.documentElement.style.setProperty("--energy-pulse", String(state.energyPulse / 100));
   }
 
   function renderCatalog() {
@@ -595,6 +624,7 @@
     $("glossaryDesc").textContent = copy.glossaryDesc;
     $("sheetKicker").textContent = copy.sheetKicker;
     $("sheetClose").textContent = copy.sheetClose;
+    if (window.FED_SAFARI) window.FED_SAFARI.fill(copy);
     $("footerText").textContent = copy.footer;
     $("sourcesLabel").textContent = copy.sourcesLabel;
     $("sourcesText").textContent = copy.sources;
@@ -607,6 +637,7 @@
     renderPills();
     renderDock();
     renderCatalog();
+    renderEnergy();
     renderWatch("worldCards", copy.worldCards);
     renderFx();
     renderCbanks();
@@ -825,6 +856,17 @@
       if (!btn) return;
       setActivePill(btn.dataset.target);
       scrollToId(btn.dataset.target);
+    });
+
+    $("energyNodes").addEventListener("click", (event) => {
+      const btn = event.target.closest("[data-node]");
+      if (!btn) return;
+      state.energyNode = btn.dataset.node;
+      renderEnergy();
+    });
+    $("energyPulse").addEventListener("input", () => {
+      state.energyPulse = Number($("energyPulse").value);
+      renderEnergy();
     });
 
     $("catalogGrid").addEventListener("click", (event) => {

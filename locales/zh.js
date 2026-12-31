@@ -1189,5 +1189,79 @@ window.FED_LOCALES["zh"] = {
                           "2026年12月8日至9日会议纪要安排在美东12月30日下午发布。在federalreserve.gov放出原文前，任何转述都不能代替纪要本身。"
                       ]
                   ],
-    "sources":  "首页数字每日自动更新，来源包括纽约联储、FRED、BEA、BLS、美联储 H.4.1、美国财政部收益率曲线，以及美元指数公开报价。全球观察另用美联储H.10汇率、FRED商品价格、各央行公开决议，以及IMF COFER储备份额。深读文章保留写作当日的背景。"
+    "sources":  "首页数字每日自动更新，来源包括纽约联储、FRED、BEA、BLS、美联储 H.4.1、美国财政部收益率曲线，以及美元指数公开报价。全球观察另用美联储H.10汇率、FRED商品价格、各央行公开决议，以及IMF COFER储备份额。深读文章保留写作当日的背景。",
+    "safariLead":  "使用 Safari 浏览器打开此页面，可以获得更流畅高效的交互操作以及更佳的丰富色彩观感",
+    "safariNote":  "此页面在 Safari 浏览器中打开后，网站即可正常运行，并且将此信息保持隐藏状态",
+    "safariBtn":  "使用 Safari 浏览器打开",
+    "safariCopied":  "链接已复制，可粘贴到 Safari 打开",
+    "energyTag":  "ENERGY GRID",
+    "energyTitle":  "能量节点、网络状态与交互面板",
+    "energyDesc":  "这一栏把页面运行状态做成可点的能量节点。节点负载、链路延迟和脉冲强度会随你的操作变化，用来观察交互是否顺畅。这些数字只描述本页状态，不是市场报价。",
+    "energyNetLabel":  "网络状态",
+    "energyNetOnline":  "链路在线",
+    "energyNetSync":  "节点同步中",
+    "energyPulseLabel":  "脉冲强度",
+    "energyNodeHint":  "点选一个节点，查看它的负载和回传状态。",
+    "energyNodes":  [
+                        {
+                            "id":  "core",
+                            "name":  "核心节点",
+                            "load":  "42%",
+                            "state":  "稳定供能",
+                            "detail":  "负责页面主循环和阅读进度，当前负载平稳。"
+                        },
+                        {
+                            "id":  "lang",
+                            "name":  "语言节点",
+                            "load":  "36%",
+                            "state":  "已对齐所在地",
+                            "detail":  "按访客 IP 匹配语言包，切换语言后会重新点亮。"
+                        },
+                        {
+                            "id":  "feed",
+                            "name":  "数据节点",
+                            "load":  "51%",
+                            "state":  "快照已接入",
+                            "detail":  "读取公开政策快照，并把数字送到总览卡片。"
+                        },
+                        {
+                            "id":  "view",
+                            "name":  "视效节点",
+                            "load":  "28%",
+                            "state":  "网格脉冲",
+                            "detail":  "维持背景网格和光效，不参与利率计算。"
+                        },
+                        {
+                            "id":  "gate",
+                            "name":  "入口节点",
+                            "load":  "19%",
+                            "state":  "浏览器检测",
+                            "detail":  "检查当前是否为 iPhone 的 Safari，并决定是否显示引导层。"
+                        },
+                        {
+                            "id":  "panel",
+                            "name":  "交互节点",
+                            "load":  "33%",
+                            "state":  "等待点选",
+                            "detail":  "接收节点点选和脉冲调节，把结果写回状态栏。"
+                        }
+                    ],
+    "energyStats":  [
+                        {
+                            "label":  "在线节点",
+                            "value":  "6 / 6"
+                        },
+                        {
+                            "label":  "平均延迟",
+                            "value":  "18 ms"
+                        },
+                        {
+                            "label":  "回传成功率",
+                            "value":  "99.2%"
+                        },
+                        {
+                            "label":  "脉冲周期",
+                            "value":  "4.8 s"
+                        }
+                    ]
 };

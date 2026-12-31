@@ -1189,5 +1189,79 @@ window.FED_LOCALES["ms"] = {
                           "Minit mesyuarat 8–9 Dis 2026 dijadualkan pada jam 2:00 petang. Waktu Timur pada 30 Dis. Sehingga federalreserve.gov menyiarkan teks, parafrasa bukanlah pengganti minit."
                       ]
                   ],
-    "sources":  "Angka papan pemuka dimuat semula setiap hari daripada New York Fed, FRED, BEA, BLS, Fed H.4.1, keluk hasil Perbendaharaan A.S. dan sebut harga indeks dolar awam. Bahagian pemerhati dunia juga menggunakan kadar pertukaran Fed H.10, harga komoditi FRED, keputusan bank pusat yang diterbitkan dan saham rizab IMF COFER. Bacaan mendalam mengekalkan latar belakang hari ia ditulis."
+    "sources":  "Angka papan pemuka dimuat semula setiap hari daripada New York Fed, FRED, BEA, BLS, Fed H.4.1, keluk hasil Perbendaharaan A.S. dan sebut harga indeks dolar awam. Bahagian pemerhati dunia juga menggunakan kadar pertukaran Fed H.10, harga komoditi FRED, keputusan bank pusat yang diterbitkan dan saham rizab IMF COFER. Bacaan mendalam mengekalkan latar belakang hari ia ditulis.",
+    "energyTag":  "GRID TENAGA",
+    "energyTitle":  "Nod tenaga, status rangkaian dan panel kawalan",
+    "energyDesc":  "Panel ini menukar masa jalan halaman menjadi nod tenaga boleh diketuk. Muatkan, kelewatan pautan dan kekuatan nadi berubah dengan tindakan anda supaya anda dapat melihat sama ada interaksi kekal lancar. Angka ini menerangkan halaman ini sahaja. Mereka bukan sebut harga pasaran.",
+    "energyNetLabel":  "Status rangkaian",
+    "energyNetOnline":  "Pautan dalam talian",
+    "energyNetSync":  "Nod menyegerak",
+    "energyPulseLabel":  "Kekuatan nadi",
+    "energyNodeHint":  "Ketik nod untuk melihat status pemuatan dan pengembaliannya.",
+    "energyNodes":  [
+                        {
+                            "id":  "core",
+                            "name":  "Nod teras",
+                            "load":  "42%",
+                            "state":  "Bekalan mantap",
+                            "detail":  "Menjalankan gelung halaman dan kemajuan membaca. Beban semasa adalah stabil."
+                        },
+                        {
+                            "id":  "lang",
+                            "name":  "Nod bahasa",
+                            "load":  "36%",
+                            "state":  "Dipadankan dengan lokasi",
+                            "detail":  "Memadankan pek bahasa dengan IP pelawat dan menyala semula selepas pertukaran bahasa."
+                        },
+                        {
+                            "id":  "feed",
+                            "name":  "Nod data",
+                            "load":  "51%",
+                            "state":  "Gambar dilampirkan",
+                            "detail":  "Membaca petikan dasar awam dan menghantar angka ke kad gambaran keseluruhan."
+                        },
+                        {
+                            "id":  "view",
+                            "name":  "Nod visual",
+                            "load":  "28%",
+                            "state":  "Nadi grid",
+                            "detail":  "Mengekalkan grid latar belakang dan kesan cahaya. Ia tidak mengira kadar faedah."
+                        },
+                        {
+                            "id":  "gate",
+                            "name":  "Nod kemasukan",
+                            "load":  "19%",
+                            "state":  "Semak pelayar",
+                            "detail":  "Menyemak sama ada halaman itu berada dalam Safari iPhone dan memutuskan sama ada untuk menunjukkan panduan itu."
+                        },
+                        {
+                            "id":  "panel",
+                            "name":  "Nod kawalan",
+                            "load":  "33%",
+                            "state":  "Menunggu ketuk",
+                            "detail":  "Menerima ketik nod dan perubahan nadi, kemudian menulis keputusan kembali ke bar status."
+                        }
+                    ],
+    "energyStats":  [
+                        {
+                            "label":  "Nod dalam talian",
+                            "value":  "6 / 6"
+                        },
+                        {
+                            "label":  "Kelewatan purata",
+                            "value":  "18 ms"
+                        },
+                        {
+                            "label":  "Kembalikan kejayaan",
+                            "value":  "99.2%"
+                        },
+                        {
+                            "label":  "Kitaran nadi",
+                            "value":  "4.8 s"
+                        }
+                    ],
+    "safariLead":  "Buka halaman ini dalam Safari untuk mendapatkan interaksi yang lebih lancar, lebih cekap dan pengalaman warna yang lebih kaya dan lebih terang.",
+    "safariNote":  "Selepas halaman ini dibuka dalam Safari, tapak boleh berjalan seperti biasa, dan mesej ini akan kekal tersembunyi.",
+    "safariBtn":  "Buka halaman ini dalam Safari",
+    "safariCopied":  "Pautan disalin. Tampalkannya ke dalam Safari untuk dibuka."
 };

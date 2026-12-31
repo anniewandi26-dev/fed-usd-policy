@@ -1189,5 +1189,79 @@ window.FED_LOCALES["hu"] = {
                           "A 2026. december 8–9-i ülés jegyzőkönyvét 14:00 órára tűzték ki. Keleti idő szerint december 30-án Amíg a federalreserve.gov fel nem küldi a szöveget, a parafrázis nem helyettesíti a jegyzőkönyvet."
                       ]
                   ],
-    "sources":  "Az irányítópult adatai naponta frissülnek a New York-i Fed, a FRED, a BEA, a BLS, a Fed H.4.1, az amerikai kincstári hozamgörbe és egy nyilvános dollár-index alapján. A világfigyelő szekciók a Fed H.10 árfolyamait, a FRED nyersanyagárakat, a közzétett központi banki döntéseket és az IMF COFER tartalékrészvényeit is használják. A mély olvasmányok a megírásuk napjának hátterét képezik."
+    "sources":  "Az irányítópult adatai naponta frissülnek a New York-i Fed, a FRED, a BEA, a BLS, a Fed H.4.1, az amerikai kincstári hozamgörbe és egy nyilvános dollár-index alapján. A világfigyelő szekciók a Fed H.10 árfolyamait, a FRED nyersanyagárakat, a közzétett központi banki döntéseket és az IMF COFER tartalékrészvényeit is használják. A mély olvasmányok a megírásuk napjának hátterét képezik.",
+    "energyTag":  "ENERGIA RÁCS",
+    "energyTitle":  "Energia csomópontok, a hálózat állapota és a vezérlőpult",
+    "energyDesc":  "Ez a panel az oldal futási idejét érinthető energiacsomópontokká alakítja. A terhelés, a linkkésleltetés és az impulzuserősség a műveletekkel együtt változik, így láthatja, hogy az interakció zökkenőmentes marad-e. Ezek az ábrák csak ezt az oldalt írják le. Ezek nem piaci jegyzések.",
+    "energyNetLabel":  "Hálózat állapota",
+    "energyNetOnline":  "Linkek online",
+    "energyNetSync":  "Csomópontok szinkronizálása",
+    "energyPulseLabel":  "Impulzus erőssége",
+    "energyNodeHint":  "Koppintson egy csomópontra a betöltési és visszatérési állapotának megtekintéséhez.",
+    "energyNodes":  [
+                        {
+                            "id":  "core",
+                            "name":  "Core csomópont",
+                            "load":  "42%",
+                            "state":  "Állandó ellátás",
+                            "detail":  "Futtatja az oldalhurkot és az olvasás folyamatát. Az aktuális terhelés állandó."
+                        },
+                        {
+                            "id":  "lang",
+                            "name":  "Nyelvi csomópont",
+                            "load":  "36%",
+                            "state":  "Helyhez igazítva",
+                            "detail":  "A nyelvi csomagot illeszti a látogató IP-jéhez, és nyelvváltás után ismét világít."
+                        },
+                        {
+                            "id":  "feed",
+                            "name":  "Adatcsomópont",
+                            "load":  "51%",
+                            "state":  "Pillanatkép csatolva",
+                            "detail":  "Beolvassa a közpolitikai pillanatképet, és elküldi a számokat az áttekintő kártyákra."
+                        },
+                        {
+                            "id":  "view",
+                            "name":  "Vizuális csomópont",
+                            "load":  "28%",
+                            "state":  "Rács impulzus",
+                            "detail":  "Megtartja a háttérrácsot és a fényeffektusokat. Nem számol kamatokat."
+                        },
+                        {
+                            "id":  "gate",
+                            "name":  "Belépési csomópont",
+                            "load":  "19%",
+                            "state":  "Böngésző ellenőrzése",
+                            "detail":  "Ellenőrzi, hogy az oldal az iPhone Safari alkalmazásban van-e, és eldönti, hogy megjelenik-e az útmutató."
+                        },
+                        {
+                            "id":  "panel",
+                            "name":  "Vezérlő csomópont",
+                            "load":  "33%",
+                            "state":  "Koppintásra vár",
+                            "detail":  "Fogadja a csomópontleütéseket és az impulzusváltozásokat, majd visszaírja az eredményt az állapotsorba."
+                        }
+                    ],
+    "energyStats":  [
+                        {
+                            "label":  "Online csomópontok",
+                            "value":  "6 / 6"
+                        },
+                        {
+                            "label":  "Átlagos késés",
+                            "value":  "18 ms"
+                        },
+                        {
+                            "label":  "Visszatérő siker",
+                            "value":  "99.2%"
+                        },
+                        {
+                            "label":  "Impulzus ciklus",
+                            "value":  "4,8 s"
+                        }
+                    ],
+    "safariLead":  "Nyissa meg ezt az oldalt a Safariban, hogy simább, hatékonyabb interakciót és gazdagabb, élénkebb színélményt kapjon.",
+    "safariNote":  "Miután ez az oldal Safariban megnyílik, a webhely normálisan futhat, és ez az üzenet rejtve marad.",
+    "safariBtn":  "Nyissa meg ezt az oldalt a Safariban",
+    "safariCopied":  "Link másolva. Illessze be a Safariba a megnyitáshoz."
 };

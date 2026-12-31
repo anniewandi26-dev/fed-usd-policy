@@ -1189,5 +1189,79 @@ window.FED_LOCALES["fi"] = {
                           "Pöytäkirja 8.–9.12.2026 pidetystä kokouksesta laadittiin klo 14.00. Itäinen aika 30. joulukuuta. Ennen kuin federalreserve.gov lähettää tekstin, parafraasi ei korvaa pöytäkirjaa."
                       ]
                   ],
-    "sources":  "Dashboardin luvut päivittyvät päivittäin New Yorkin keskuspankista, FRED:stä, BEA:sta, BLS:stä, Fed H.4.1:stä, Yhdysvaltain valtiovarainministeriön tuottokäyrästä ja julkisesta dollari-indeksinoteerauksesta. Maailmanvalvontaosiot käyttävät myös Fed H.10 -valuuttakursseja, FRED-hyödykkeiden hintoja, julkaistuja keskuspankin päätöksiä ja IMF:n COFER-varaosakkeita. Syvät lukemat pitävät taustana kirjoittamispäivänä."
+    "sources":  "Dashboardin luvut päivittyvät päivittäin New Yorkin keskuspankista, FRED:stä, BEA:sta, BLS:stä, Fed H.4.1:stä, Yhdysvaltain valtiovarainministeriön tuottokäyrästä ja julkisesta dollari-indeksinoteerauksesta. Maailmanvalvontaosiot käyttävät myös Fed H.10 -valuuttakursseja, FRED-hyödykkeiden hintoja, julkaistuja keskuspankin päätöksiä ja IMF:n COFER-varaosakkeita. Syvät lukemat pitävät taustana kirjoittamispäivänä.",
+    "energyTag":  "ENERGIAVERKKO",
+    "energyTitle":  "Energiasolmut, verkon tila ja ohjauspaneeli",
+    "energyDesc":  "Tämä paneeli muuttaa sivun suoritusajan napautettaviksi energiasolmuiksi. Kuorma, linkin viive ja pulssin voimakkuus muuttuvat toimintojesi myötä, jotta näet, pysyykö vuorovaikutus sujuvana. Nämä luvut kuvaavat vain tätä sivua. Ne eivät ole markkinanoteerauksia.",
+    "energyNetLabel":  "Verkon tila",
+    "energyNetOnline":  "Linkkejä netissä",
+    "energyNetSync":  "Solmut synkronoidaan",
+    "energyPulseLabel":  "Pulssin voimakkuus",
+    "energyNodeHint":  "Napauta solmua nähdäksesi sen lataus- ja palautustilan.",
+    "energyNodes":  [
+                        {
+                            "id":  "core",
+                            "name":  "Ydinsolmu",
+                            "load":  "42%",
+                            "state":  "Tasainen tarjonta",
+                            "detail":  "Suorittaa sivusilmukan ja lukemisen edistymisen. Nykyinen kuormitus on tasainen."
+                        },
+                        {
+                            "id":  "lang",
+                            "name":  "Kielisolmu",
+                            "load":  "36%",
+                            "state":  "Sovitettu sijaintiin",
+                            "detail":  "Yhdistää kielipaketin vierailijan IP-osoitteeseen ja syttyy uudelleen kielenvaihdon jälkeen."
+                        },
+                        {
+                            "id":  "feed",
+                            "name":  "Datasolmu",
+                            "load":  "51%",
+                            "state":  "Tilannekuva liitteenä",
+                            "detail":  "Lukee julkisen politiikan tilannekuvan ja lähettää luvut yleiskatsauskortteihin."
+                        },
+                        {
+                            "id":  "view",
+                            "name":  "Visuaalinen solmu",
+                            "load":  "28%",
+                            "state":  "Grid pulssi",
+                            "detail":  "Säilyttää taustaruudukon ja valotehosteet. Se ei laske korkoja."
+                        },
+                        {
+                            "id":  "gate",
+                            "name":  "Sisääntulosolmu",
+                            "load":  "19%",
+                            "state":  "Selaimen tarkistus",
+                            "detail":  "Tarkistaa, onko sivu iPhone Safarissa, ja päättää, näytetäänkö opas."
+                        },
+                        {
+                            "id":  "panel",
+                            "name":  "Ohjaussolmu",
+                            "load":  "33%",
+                            "state":  "Hanaa odotellessa",
+                            "detail":  "Vastaanottaa solmunapautukset ja pulssimuutokset ja kirjoittaa sitten tuloksen takaisin tilapalkkiin."
+                        }
+                    ],
+    "energyStats":  [
+                        {
+                            "label":  "Online-solmut",
+                            "value":  "6 / 6"
+                        },
+                        {
+                            "label":  "Keskimääräinen viive",
+                            "value":  "18 ms"
+                        },
+                        {
+                            "label":  "Menestyksen paluu",
+                            "value":  "99.2%"
+                        },
+                        {
+                            "label":  "Pulssijakso",
+                            "value":  "4,8 s"
+                        }
+                    ],
+    "safariLead":  "Avaa tämä sivu Safarissa saadaksesi sujuvamman, tehokkaamman vuorovaikutuksen ja rikkaamman, eloisamman värikokemuksen.",
+    "safariNote":  "Kun tämä sivu on avattu Safarissa, sivusto voi toimia normaalisti, ja tämä viesti pysyy piilossa.",
+    "safariBtn":  "Avaa tämä sivu Safarissa",
+    "safariCopied":  "Linkki kopioitu. Avaa liittämällä se Safariin."
 };

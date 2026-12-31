@@ -1189,5 +1189,79 @@ window.FED_LOCALES["no"] = {
                           "Referat fra møtet 8.–9. desember 2026 var berammet til kl. 14.00. Eastern Time den 30. desember. Inntil federalreserve.gov legger ut teksten, er en omskrivning ikke en erstatning for referatet."
                       ]
                   ],
-    "sources":  "Dashboard-tall oppdateres daglig fra New York Fed, FRED, BEA, BLS, Fed H.4.1, US Treasury yield-kurven og en offentlig dollarindekskurs. World-watch-seksjonene bruker også Fed H.10-valutakurser, FRED-råvarepriser, publiserte sentralbankbeslutninger og IMF COFER-reserveandeler. Dype lesninger holder bakteppet for dagen de ble skrevet."
+    "sources":  "Dashboard-tall oppdateres daglig fra New York Fed, FRED, BEA, BLS, Fed H.4.1, US Treasury yield-kurven og en offentlig dollarindekskurs. World-watch-seksjonene bruker også Fed H.10-valutakurser, FRED-råvarepriser, publiserte sentralbankbeslutninger og IMF COFER-reserveandeler. Dype lesninger holder bakteppet for dagen de ble skrevet.",
+    "energyTag":  "ENERGINETT",
+    "energyTitle":  "Energinoder, nettverksstatus og kontrollpanelet",
+    "energyDesc":  "Dette panelet gjør sidekjøringstid til trykkbare energinoder. Last, koblingsforsinkelse og pulsstyrke endres med handlingene dine, slik at du kan se om interaksjonen forblir jevn. Disse tallene beskriver kun denne siden. De er ikke markedskurser.",
+    "energyNetLabel":  "Nettverksstatus",
+    "energyNetOnline":  "Lenker på nettet",
+    "energyNetSync":  "Noder synkroniseres",
+    "energyPulseLabel":  "Pulsstyrke",
+    "energyNodeHint":  "Trykk på en node for å se dens laste- og returstatus.",
+    "energyNodes":  [
+                        {
+                            "id":  "core",
+                            "name":  "Kjernenode",
+                            "load":  "42%",
+                            "state":  "Jevn tilførsel",
+                            "detail":  "Kjører sideløkken og lesefremgang. Nåværende belastning er jevn."
+                        },
+                        {
+                            "id":  "lang",
+                            "name":  "Språknode",
+                            "load":  "36%",
+                            "state":  "Tilpasset plassering",
+                            "detail":  "Matcher språkpakken til den besøkendes IP og lyser igjen etter en språkbytte."
+                        },
+                        {
+                            "id":  "feed",
+                            "name":  "Data node",
+                            "load":  "51%",
+                            "state":  "Øyeblikksbilde vedlagt",
+                            "detail":  "Leser det offentlige politiske øyeblikksbildet og sender tallene til oversiktskortene."
+                        },
+                        {
+                            "id":  "view",
+                            "name":  "Visuell node",
+                            "load":  "28%",
+                            "state":  "Rutenettpuls",
+                            "detail":  "Beholder bakgrunnsnettet og lyseffektene. Den beregner ikke renter."
+                        },
+                        {
+                            "id":  "gate",
+                            "name":  "Entry node",
+                            "load":  "19%",
+                            "state":  "Nettlesersjekk",
+                            "detail":  "Sjekker om siden er i iPhone Safari og bestemmer om veiledningen skal vises."
+                        },
+                        {
+                            "id":  "panel",
+                            "name":  "Kontrollnode",
+                            "load":  "33%",
+                            "state":  "Venter på et trykk",
+                            "detail":  "Mottar nodetrykk og pulsendringer, og skriver deretter resultatet tilbake til statuslinjen."
+                        }
+                    ],
+    "energyStats":  [
+                        {
+                            "label":  "Online noder",
+                            "value":  "6 / 6"
+                        },
+                        {
+                            "label":  "Gjennomsnittlig forsinkelse",
+                            "value":  "18 ms"
+                        },
+                        {
+                            "label":  "Retur suksess",
+                            "value":  "99.2%"
+                        },
+                        {
+                            "label":  "Pulssyklus",
+                            "value":  "4,8 s"
+                        }
+                    ],
+    "safariLead":  "Åpne denne siden i Safari for å få jevnere, mer effektiv interaksjon og en rikere og mer levende fargeopplevelse.",
+    "safariNote":  "Etter at denne siden er åpnet i Safari, kan nettstedet kjøre normalt, og denne meldingen forblir skjult.",
+    "safariBtn":  "Åpne denne siden i Safari",
+    "safariCopied":  "Linken er kopiert. Lim den inn i Safari for å åpne."
 };
