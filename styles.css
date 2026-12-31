@@ -1750,6 +1750,10 @@ html.safari-locked body {
   overflow: hidden;
 }
 
+html.safari-locked .landing-cta {
+  display: none;
+}
+
 .energy-panel {
   border-color: rgba(56, 189, 248, 0.28);
   background:
