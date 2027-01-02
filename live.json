@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:51:48Z",
+  "updatedAt": "2027-01-02T03:33:21Z",
   "asOf": "2026-12-31",
   "fundsLow": 4.0,
   "fundsHigh": 4.25,
@@ -18,7 +18,7 @@
   "unemploymentMonth": "2026-11",
   "dxy": 107.45,
   "dxyDate": "2026-12-31",
-  "dxyHigh21m": 107.45,
+  "dxyHigh21m": 107.44,
   "ust10y": 5.06,
   "ust10yDate": "2026-12-30",
   "balanceSheetT": 6.751,
